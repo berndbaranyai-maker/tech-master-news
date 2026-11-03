@@ -1,0 +1,42 @@
+name: Tech-Master tägliche News-Entwürfe
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 7 * * *'
+      timezone: 'Europe/Vienna'
+permissions:
+  contents: write
+concurrency:
+  group: tech-master-news
+  cancel-in-progress: false
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: News analysieren und Entwurf ablegen
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: gpt-5.4-mini
+        run: python -m tech_master.pipeline --mode daily
+      - name: Testergebnisse prüfen
+        run: python -m unittest discover -s tests -v
+      - name: Entwurf und Historie im privaten Repository sichern
+        run: |
+          git config user.name 'tech-master-bot'
+          git config user.email 'tech-master-bot@users.noreply.github.com'
+          git add data/state.json output/
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: Kfz-News-Entwurf speichern [skip ci]'
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tech-master-daily-${{ github.run_number }}
+          path: output/
+          if-no-files-found: ignore

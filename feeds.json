@@ -1,0 +1,10 @@
+{
+  "rss": [
+    "https://www.electrive.net/feed/",
+    "https://news.google.com/rss/search?q=Automobiltechnik%20Elektromobilit%C3%A4t%20Fahrzeugdiagnose%20when%3A2d&hl=de&gl=AT&ceid=AT:de",
+    "https://news.google.com/rss/search?q=Bosch%20ZF%20Volkswagen%20BMW%20Mercedes%20Technologie%20when%3A2d&hl=de&gl=DE&ceid=DE:de"
+  ],
+  "max_age_hours": 72,
+  "max_items_per_feed": 35,
+  "topics": ["Batterie", "Laden", "Hochvolt", "Elektro", "Diagnose", "ADAS", "Assistenz", "Software", "Motor", "Hybrid", "Rückruf", "Technik", "Sensor", "Werkstatt", "automatisiert", "Fahrzeug", "Automobil"]
+}

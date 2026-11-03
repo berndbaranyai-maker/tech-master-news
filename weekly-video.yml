@@ -1,0 +1,31 @@
+name: Tech-Master wöchentliches Video-Konzept
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 7 * * 6'
+      timezone: 'Europe/Vienna'
+permissions:
+  contents: write
+concurrency:
+  group: tech-master-news
+  cancel-in-progress: false
+jobs:
+  concept:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m tech_master.pipeline --mode weekly
+      - name: Konzept sichern
+        run: |
+          git config user.name 'tech-master-bot'
+          git config user.email 'tech-master-bot@users.noreply.github.com'
+          git add output/
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: Wochenvideo-Konzept speichern [skip ci]'
+            git push
+          fi
