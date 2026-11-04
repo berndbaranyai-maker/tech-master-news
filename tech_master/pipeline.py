@@ -22,10 +22,53 @@ OUT = ROOT / "output"
 CONFIG = ROOT / "config" / "feeds.json"
 LOCAL_TIMEZONE = ZoneInfo("Europe/Vienna")
 
+EDITORIAL_PRIORITY = {
+    "rückruf": 10,
+    "fahrstopp": 10,
+    "brandgefahr": 9,
+    "batteriebrand": 9,
+    "softwarefehler": 8,
+    "sicherheitsrisiko": 8,
+    "airbag": 7,
+    "brems": 7,
+    "hauptuntersuchung": 7,
+    "tüv": 7,
+    "werkstatt": 6,
+    "diagnose": 6,
+    "reparatur": 5,
+    "defekt": 5,
+    "störanfällig": 5,
+    "warnleuchte": 5,
+}
+
+EDITORIAL_PENALTIES = {
+    "flotte": -4,
+    "ladeangebot": -4,
+    "förderprogramm": -3,
+    "marktanteil": -3,
+    "ladepark": -3,
+    "schiff": -4,
+    "bus": -2,
+    "steuer": -2,
+    "stellen": -2,
+    "finanzierung": -2,
+}
+
+TITLE_STOPWORDS = {
+    "als", "aus", "bei", "das", "der", "die", "ein", "eine", "einer", "erneut",
+    "für", "gilt", "mehr", "mit", "nach", "noch", "und", "von", "was", "wegen",
+}
+
 
 def clean_text(value: str, limit: int = 1000) -> str:
     value = re.sub(r"<[^>]*>", " ", value or "")
     return re.sub(r"\s+", " ", html.unescape(value)).strip()[:limit]
+
+
+def strip_publisher_suffix(title: str, publisher: str) -> str:
+    if not publisher:
+        return title
+    return re.sub(rf"\s+-\s+{re.escape(publisher)}$", "", title, flags=re.IGNORECASE).strip()
 
 
 def stable_key(article: dict) -> str:
@@ -34,9 +77,61 @@ def stable_key(article: dict) -> str:
     return hashlib.sha256(basis.encode("utf-8")).hexdigest()
 
 
+def editorial_signals(article: dict) -> list[str]:
+    title = article.get("title", "").casefold()
+    return [term for term in EDITORIAL_PRIORITY if term in title]
+
+
 def rank(article: dict, topics: list[str]) -> int:
     text = (article["title"] + " " + article["summary"]).casefold()
-    return sum(3 for term in topics if term.casefold() in text) + (2 if article.get("published") else 0)
+    title = article["title"].casefold()
+    topic_score = sum(1 for term in topics if term.casefold() in text)
+    priority_score = sum(weight for term, weight in EDITORIAL_PRIORITY.items() if term in title)
+    penalty_score = sum(weight for term, weight in EDITORIAL_PENALTIES.items() if term in title)
+    return topic_score + priority_score + penalty_score + (2 if article.get("published") else 0)
+
+
+def story_key(article: dict) -> str:
+    """Gleiche Meldungen aus Direktfeed und Google News zusammenführen."""
+    title = strip_publisher_suffix(article.get("title", ""), article.get("publisher", ""))
+    normalized = re.sub(r"[^a-z0-9äöüß]+", " ", title.casefold()).strip()
+    return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+
+
+def story_tokens(article: dict) -> set[str]:
+    title = strip_publisher_suffix(article.get("title", ""), article.get("publisher", ""))
+    tokens = re.findall(r"[a-z0-9äöüß]+", title.casefold())
+    normalized = {token[:-1] if token.endswith("s") and len(token) > 5 else token for token in tokens}
+    return {token for token in normalized if len(token) > 2 and token not in TITLE_STOPWORDS}
+
+
+def stories_similar(left: dict, right: dict) -> bool:
+    if story_key(left) == story_key(right):
+        return True
+    left_tokens, right_tokens = story_tokens(left), story_tokens(right)
+    shared = left_tokens & right_tokens
+    union = left_tokens | right_tokens
+    return len(shared) >= 3 and bool(union) and len(shared) / len(union) >= 0.4
+
+
+def select_shortlist(articles: list[dict], limit: int = 5) -> list[dict]:
+    """Neben dem Sieger möglichst verschiedene redaktionelle Blickwinkel zeigen."""
+    selected = []
+    themes = set()
+    for article in articles:
+        signals = editorial_signals(article)
+        theme = next((signal for signal in signals if signal != "rückruf"), "allgemein")
+        if not selected or theme not in themes:
+            selected.append(article)
+            themes.add(theme)
+        if len(selected) == limit:
+            return selected
+    for article in articles:
+        if article not in selected:
+            selected.append(article)
+        if len(selected) == limit:
+            break
+    return selected
 
 
 def load_state() -> dict:
@@ -73,24 +168,37 @@ def read_feeds(config: dict) -> list[dict]:
                 published = datetime.fromtimestamp(timegm(published_tm), tz=timezone.utc).isoformat() if published_tm else None
                 if published_tm and (now - timegm(published_tm)) / 3600 > config.get("max_age_hours", 72):
                     continue
-                title = clean_text(entry.get("title", ""), 220)
                 target = entry.get("link", "")
+                publisher = clean_text(entry.get("source", {}).get("title", ""), 120) if isinstance(entry.get("source"), dict) else ""
+                publisher = publisher or clean_text(parsed.feed.get("title", "Unbekannt"), 120)
+                title = strip_publisher_suffix(clean_text(entry.get("title", ""), 220), publisher)
                 if not title or not target.startswith("https://"):
                     continue
-                publisher = clean_text(entry.get("source", {}).get("title", ""), 120) if isinstance(entry.get("source"), dict) else ""
                 articles.append({
                     "title": title,
                     "url": target,
                     "summary": clean_text(entry.get("summary", "")),
                     "published": published,
-                    "publisher": publisher or clean_text(parsed.feed.get("title", "Unbekannt"), 120),
+                    "publisher": publisher,
                     "rss_feed": url,
                 })
         except Exception as exc:
             print(f"WARNUNG: RSS-Feed nicht erreichbar ({url}): {exc}")
-    # Priorität nach Technikbezug; bei gleichem Score neuere Nachrichten zuerst.
-    unique = {stable_key(a): a for a in articles}
-    return sorted(unique.values(), key=lambda a: (rank(a, config["topics"]), a.get("published") or ""), reverse=True)
+    # Zuerst nach redaktionellem Nutzen sortieren, dann nahe Dubletten entfernen.
+    ranked = sorted(
+        articles,
+        key=lambda a: (
+            rank(a, config["topics"]),
+            not a["url"].startswith("https://news.google.com/"),
+            a.get("published") or "",
+        ),
+        reverse=True,
+    )
+    unique = []
+    for article in ranked:
+        if not any(stories_similar(article, existing) for existing in unique):
+            unique.append(article)
+    return unique
 
 
 def draft_post(article: dict) -> dict:
@@ -98,15 +206,25 @@ def draft_post(article: dict) -> dict:
 
     Kein Artikelvolltext, kein unabhängiger Quellenabgleich: Freigabe ist Pflicht.
     """
+    signals = editorial_signals(article)
+    focus = ", ".join(signal.capitalize() for signal in signals[:3]) if signals else "Kfz-Technik"
+    hook = (
+        f"{signals[0].capitalize()}: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+        if signals
+        else "Was bedeutet diese Meldung konkret für Werkstätten und Autofahrer?"
+    )
     draft = {
-        "headline": article["title"],
+        "headline": article["title"][:100],
         "caption": (
             "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\n"
             f"{article['title']}\n\n"
+            f"{hook}\n\n"
+            f"Redaktioneller Fokus: {focus}. Details, betroffene Modelle und technische Folgen "
+            "müssen anhand der Originalquelle geprüft werden.\n\n"
             f"Originalmeldung prüfen: {article['url']}\n"
             f"Quelle: {article['publisher']}"
         ),
-        "video_hook": article["title"],
+        "video_hook": hook,
     }
     if not os.getenv("OPENAI_API_KEY"):
         print("OPENAI_API_KEY fehlt: Nur einfacher Quellen-Entwurf erstellt.")
@@ -137,6 +255,29 @@ def draft_post(article: dict) -> dict:
     except Exception as exc:
         print(f"WARNUNG: KI-Aufbereitung fehlgeschlagen ({exc}); Basisentwurf verwendet.")
     return draft
+
+
+def create_shortlist(articles: list[dict], topics: list[str], destination: Path) -> None:
+    """Die stärksten Themen mit Auswahlgrund für die redaktionelle Prüfung notieren."""
+    lines = [
+        "# Themenauswahl",
+        "",
+        "**Status:** Automatisch priorisiert – Originalquellen und technische Aussagen prüfen.",
+        "",
+    ]
+    for index, article in enumerate(articles, 1):
+        signals = editorial_signals(article)
+        focus = ", ".join(signal.capitalize() for signal in signals) if signals else "allgemeiner Technikbezug"
+        lines.extend([
+            f"## {index}. {article['title']}",
+            "",
+            f"- **Quelle:** {article['publisher']}",
+            f"- **Auswahlgrund:** {focus}",
+            f"- **Priorität:** {rank(article, topics)}",
+            f"- **Originalmeldung:** {article['url']}",
+            "",
+        ])
+    destination.write_text("\n".join(lines), encoding="utf-8")
 
 
 def create_card(title: str, destination: Path) -> None:
@@ -227,7 +368,17 @@ def run(mode: str) -> bool:
     draft = draft_post(candidate)
     path = OUT / datetime.now(LOCAL_TIMEZONE).strftime("%Y-%m-%d")
     path.mkdir(parents=True, exist_ok=True)
-    (path / "news-entwurf.json").write_text(json.dumps({"status": "PENDING_REVIEW", "article": candidate, "draft": draft}, indent=2, ensure_ascii=False), encoding="utf-8")
+    shortlist = select_shortlist(novel)
+    create_shortlist(shortlist, config["topics"], path / "themenauswahl.md")
+    selection = {
+        "score": rank(candidate, config["topics"]),
+        "signals": editorial_signals(candidate),
+        "alternatives": [
+            {"title": article["title"], "url": article["url"], "publisher": article["publisher"]}
+            for article in shortlist[1:]
+        ],
+    }
+    (path / "news-entwurf.json").write_text(json.dumps({"status": "PENDING_REVIEW", "selection": selection, "article": candidate, "draft": draft}, indent=2, ensure_ascii=False), encoding="utf-8")
     (path / "caption.txt").write_text(draft["caption"], encoding="utf-8")
     create_card(draft["headline"], path / "beitrag-entwurf.png")
     state["seen"] = (list(state.get("seen", [])) + [stable_key(candidate)])[-2000:]

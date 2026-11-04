@@ -4,6 +4,7 @@ Automatisierte **Recherche und Entwurfserstellung** für @woo.tech.master.
 
 ## Was bereits funktioniert
 - Feeds für Kfz-Technik/Elektromobilität einsammeln, Alter prüfen, Neuigkeiten priorisieren
+- Sicherheits-, Rückruf-, Diagnose- und Werkstattthemen bevorzugen; fünf Alternativen in `themenauswahl.md` ausgeben
 - Bereits berücksichtigte Meldungen über `data/state.json` nicht erneut auswählen
 - Optional KI-Entwurf mit OpenAI API, sonst einfacher Recherche-Entwurf
 - Eigene Instagram-Grafik (1080 × 1350) erzeugen – ausdrücklich als ENTWURF gekennzeichnet
