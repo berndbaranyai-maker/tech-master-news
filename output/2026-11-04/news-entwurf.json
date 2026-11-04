@@ -1,0 +1,16 @@
+{
+  "status": "PENDING_REVIEW",
+  "article": {
+    "title": "Mercedes Power Converter entkoppelt Hochvolt-Spannung von Akkuzustand",
+    "url": "https://www.electrive.net/2026/11/04/mercedes-power-converter-entkoppelt-hochvolt-spannung-von-akkuzustand/",
+    "summary": "Mercedes arbeitet an neuer Technologie zur konstanten Bereitstellung einer Spannung von 800 Volt in E-Autos. Mit aktueller Technik ist die Systemspannung direkt abhängig von dem Zustand der Batteriezellen. Mercedes möchte künftig einen sogenannten Power Converter einsetzen, der diese Abhängigkeit durch einzelne Mikrowandler pro Zelleinheit umgeht.",
+    "published": "2026-11-04T11:30:00+00:00",
+    "publisher": "electrive.net",
+    "rss_feed": "https://www.electrive.net/feed/"
+  },
+  "draft": {
+    "headline": "Mercedes Power Converter entkoppelt Hochvolt-Spannung von Akkuzustand",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nMercedes Power Converter entkoppelt Hochvolt-Spannung von Akkuzustand\n\nOriginalmeldung prüfen: https://www.electrive.net/2026/11/04/mercedes-power-converter-entkoppelt-hochvolt-spannung-von-akkuzustand/\nQuelle: electrive.net",
+    "video_hook": "Mercedes Power Converter entkoppelt Hochvolt-Spannung von Akkuzustand"
+  }
+}
