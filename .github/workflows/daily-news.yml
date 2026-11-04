@@ -2,15 +2,40 @@ name: Tech-Master tägliche News-Entwürfe
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 7 * * *'
-      timezone: 'Europe/Vienna'
+    # GitHub-Cron läuft in UTC. Der Gate-Job wählt je nach Sommerzeit einen Lauf aus.
+    - cron: '30 5 * * *'
+    - cron: '30 6 * * *'
 permissions:
   contents: write
 concurrency:
   group: tech-master-news
   cancel-in-progress: false
 jobs:
+  schedule_gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Wiener Ausführungszeit auswählen
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          vienna_offset="$(TZ=Europe/Vienna date +%z)"
+          should_run=false
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            should_run=true
+          elif [[ "$SCHEDULE" == "30 5 * * *" && "$vienna_offset" == "+0200" ]]; then
+            should_run=true
+          elif [[ "$SCHEDULE" == "30 6 * * *" && "$vienna_offset" == "+0100" ]]; then
+            should_run=true
+          fi
+          echo "run=$should_run" >> "$GITHUB_OUTPUT"
+
   draft:
+    needs: schedule_gate
+    if: needs.schedule_gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

@@ -1,3 +1,4 @@
+# Lokale Entwicklungsdateien
 .env
 .venv/
 __pycache__/
