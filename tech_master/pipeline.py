@@ -13,12 +13,14 @@ import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / "data" / "state.json"
 OUT = ROOT / "output"
 CONFIG = ROOT / "config" / "feeds.json"
+LOCAL_TIMEZONE = ZoneInfo("Europe/Vienna")
 
 
 def clean_text(value: str, limit: int = 1000) -> str:
@@ -51,7 +53,18 @@ def read_feeds(config: dict) -> list[dict]:
     articles = []
     for url in config["rss"]:
         try:
-            parsed = feedparser.parse(url, agent="TechMasterNews/0.1 (independent draft research)")
+            parsed = feedparser.parse(
+                url,
+                agent=config.get("user_agent", "TechMasterNews/0.2 (independent draft research)"),
+            )
+            status = getattr(parsed, "status", None)
+            if isinstance(status, int) and status >= 400:
+                print(f"WARNUNG: RSS-Feed antwortet mit HTTP {status} ({url})")
+                continue
+            if getattr(parsed, "bozo", False):
+                raw_error = str(getattr(parsed, "bozo_exception", "unbekannter Parsefehler"))
+                error = re.sub(r"\s+", " ", raw_error).strip()[:240] or "unbekannter Parsefehler"
+                print(f"WARNUNG: RSS-Feed ist fehlerhaft ({url}): {error}")
             if not parsed.entries:
                 print(f"WARNUNG: Keine Beiträge aus {url}")
                 continue
@@ -198,7 +211,7 @@ def run(mode: str) -> bool:
             return False
         article = state["latest"]["article"]
         draft = state["latest"]["draft"]
-        day_dir = OUT / datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        day_dir = OUT / datetime.now(LOCAL_TIMEZONE).strftime("%Y-%m-%d")
         day_dir.mkdir(parents=True, exist_ok=True)
         create_video_script(article, draft, day_dir / "wochenvideo-skript.md")
         print(f"Video-Konzept erstellt: {day_dir}")
@@ -212,7 +225,7 @@ def run(mode: str) -> bool:
         return False
     candidate = novel[0]
     draft = draft_post(candidate)
-    path = OUT / datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    path = OUT / datetime.now(LOCAL_TIMEZONE).strftime("%Y-%m-%d")
     path.mkdir(parents=True, exist_ok=True)
     (path / "news-entwurf.json").write_text(json.dumps({"status": "PENDING_REVIEW", "article": candidate, "draft": draft}, indent=2, ensure_ascii=False), encoding="utf-8")
     (path / "caption.txt").write_text(draft["caption"], encoding="utf-8")

@@ -1,0 +1,11 @@
+{
+  "user_agent": "TechMasterNews/0.2 (independent draft research)",
+  "rss": [
+    "https://www.electrive.net/feed/",
+    "https://news.google.com/rss/search?q=%28Automobiltechnik%20OR%20Elektromobilit%C3%A4t%20OR%20Fahrzeugdiagnose%29%20when%3A2d&hl=de&gl=AT&ceid=AT:de",
+    "https://news.google.com/rss/search?q=%28Bosch%20OR%20ZF%20OR%20Volkswagen%20OR%20BMW%20OR%20Mercedes%29%20%28Technologie%20OR%20Technik%29%20when%3A2d&hl=de&gl=DE&ceid=DE:de"
+  ],
+  "max_age_hours": 72,
+  "max_items_per_feed": 35,
+  "topics": ["Batterie", "Laden", "Hochvolt", "Elektro", "Diagnose", "ADAS", "Assistenz", "Software", "Motor", "Hybrid", "Rückruf", "Technik", "Sensor", "Werkstatt", "automatisiert", "Fahrzeug", "Automobil"]
+}
