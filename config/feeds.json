@@ -1,9 +1,11 @@
 {
-  "user_agent": "TechMasterNews/0.2 (independent draft research)",
+  "user_agent": "TechMasterNews/0.3 (independent draft research)",
   "rss": [
     "https://www.electrive.net/feed/",
     "https://news.google.com/rss/search?q=%28Automobiltechnik%20OR%20Elektromobilit%C3%A4t%20OR%20Fahrzeugdiagnose%29%20when%3A2d&hl=de&gl=AT&ceid=AT:de",
-    "https://news.google.com/rss/search?q=%28Bosch%20OR%20ZF%20OR%20Volkswagen%20OR%20BMW%20OR%20Mercedes%29%20%28Technologie%20OR%20Technik%29%20when%3A2d&hl=de&gl=DE&ceid=DE:de"
+    "https://news.google.com/rss/search?q=%28Bosch%20OR%20ZF%20OR%20Volkswagen%20OR%20BMW%20OR%20Mercedes%29%20%28Technologie%20OR%20Technik%29%20when%3A2d&hl=de&gl=DE&ceid=DE:de",
+    "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade",
+    "https://news.google.com/rss/search?q=%28Werkstatt+OR+Fahrzeugdiagnose+OR+OBD+OR+ADAS+OR+Hauptuntersuchung%29+%28Auto+OR+Pkw%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
   ],
   "max_age_hours": 72,
   "max_items_per_feed": 35,
