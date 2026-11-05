@@ -1,20 +1,21 @@
 {
   "seen": [
-    "a3037d151e133553b945d6de33cce24881431f861ce7389d45e1ed5826015bc9"
+    "a3037d151e133553b945d6de33cce24881431f861ce7389d45e1ed5826015bc9",
+    "56af1d02810da030efdac864aff8f4777a762509ce10f19b1fb95fbd31074503"
   ],
   "latest": {
     "article": {
-      "title": "Mercedes Power Converter entkoppelt Hochvolt-Spannung von Akkuzustand",
-      "url": "https://www.electrive.net/2026/11/04/mercedes-power-converter-entkoppelt-hochvolt-spannung-von-akkuzustand/",
-      "summary": "Mercedes arbeitet an neuer Technologie zur konstanten Bereitstellung einer Spannung von 800 Volt in E-Autos. Mit aktueller Technik ist die Systemspannung direkt abhängig von dem Zustand der Batteriezellen. Mercedes möchte künftig einen sogenannten Power Converter einsetzen, der diese Abhängigkeit durch einzelne Mikrowandler pro Zelleinheit umgeht.",
-      "published": "2026-11-04T11:30:00+00:00",
-      "publisher": "electrive.net",
-      "rss_feed": "https://www.electrive.net/feed/"
+      "title": "Rückruf wegen Takata-Airbag: Opel weitet Fahrstopp aus",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmozLVBfN3hrdW84eTNtVkZaTDNJZUVjUmV5Z203VEVDLTYzemMyd2p6VUxZZlhhMkhJZEtMXy04ejlqX3JrYks3Sm1DdTV3ZnRtRmI1YVVtamJyVG9faHZyeWVMY3dIZkFadDVMRlpBMmZsNVVqQVJaak12MTExY3p4ZzJLbklsUmtLSjNINlV2ai02QWdTZGtBNnZ5VkNzUDhvWnRn?oc=5",
+      "summary": "Rückruf wegen Takata-Airbag: Opel weitet Fahrstopp aus Auto Motor und Sport",
+      "published": "2026-11-02T13:05:03+00:00",
+      "publisher": "Auto Motor und Sport",
+      "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
     },
     "draft": {
-      "headline": "Mercedes Power Converter entkoppelt Hochvolt-Spannung von Akkuzustand",
-      "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nMercedes Power Converter entkoppelt Hochvolt-Spannung von Akkuzustand\n\nOriginalmeldung prüfen: https://www.electrive.net/2026/11/04/mercedes-power-converter-entkoppelt-hochvolt-spannung-von-akkuzustand/\nQuelle: electrive.net",
-      "video_hook": "Mercedes Power Converter entkoppelt Hochvolt-Spannung von Akkuzustand"
+      "headline": "Rückruf wegen Takata-Airbag: Opel weitet Fahrstopp aus",
+      "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nRückruf wegen Takata-Airbag: Opel weitet Fahrstopp aus\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Fahrstopp, Airbag. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmozLVBfN3hrdW84eTNtVkZaTDNJZUVjUmV5Z203VEVDLTYzemMyd2p6VUxZZlhhMkhJZEtMXy04ejlqX3JrYks3Sm1DdTV3ZnRtRmI1YVVtamJyVG9faHZyeWVMY3dIZkFadDVMRlpBMmZsNVVqQVJaak12MTExY3p4ZzJLbklsUmtLSjNINlV2ai02QWdTZGtBNnZ5VkNzUDhvWnRn?oc=5\nQuelle: Auto Motor und Sport",
+      "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
     }
   }
 }

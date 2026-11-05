@@ -1,0 +1,46 @@
+{
+  "status": "PENDING_REVIEW",
+  "selection": {
+    "score": 31,
+    "signals": [
+      "rückruf",
+      "fahrstopp",
+      "airbag"
+    ],
+    "alternatives": [
+      {
+        "title": "VW-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos weltweit betroffen",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYW0xNldKdV9rYkZmTXQ0Z1ZzbkcyeWVMalpFMTM1U3ZlUDF3Z0lpQ1hxMkg4LVg0d3Z3MkFPVm9CVDlPX2xXY1YzQm1JQWdadGxiaHhyb2pKYWNWYUNZSXZtaUlucVpTN0RobmR0bW5HbS1hRmsyZkFWWUFoam9vbW5Zc3ZpeUVyQy1LLXNTSFl4cklxUm51SlVpU21CZk1OZGozNS1sOUpKS0xIZ2c1TGFKUzVZRXYwR3EtWndB?oc=5",
+        "publisher": "Ruhr Nachrichten"
+      },
+      {
+        "title": "Cadillac-Rückruf: Bremssoftware kann zeitweise Bremswirkung verhindern",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWExCSnB6aTJDUDY0SXgzdHdzN2RkdldTQ2g1YWJSY3Bvc2xVWEM4UFRlZlhjdUVuZHlKbjF5MmRqNTJCV180SEtZSVY1UFEzQmdqbEFlQ09ESDFSREdVUV8yZHJCT0xRUXVjQ0NpbDR5cVZQX0k0Z0NNZVoyMlY2aFA0bEdvZGhiYVJvYW9uTQ?oc=5",
+        "publisher": "Tuningblog"
+      },
+      {
+        "title": "Skoda-Airbag-Rückruf: Noch mehr Ärger mit Takata-Airbags",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTi16TjdhdTZYb09aRWFlVmV0dVNMclZNTFN6T0pobHlUM1k4eDFmb2NEWXBFdXV5THhYdkN2b0sxZkExMVBNZGIyUVJkRzVielZWbk5hUXZnVm5YalJSRWtzYktfWmRYZkFZQU5JX1Rzd0tOcFktNUREUGgya0FkUWIxQzB6enNkUlVYZUl3bkhJUnIta1Rxem9fOC1pNXRHVjlGYw?oc=5",
+        "publisher": "Auto Motor und Sport"
+      },
+      {
+        "title": "Neue HU-Regeln: Offener Auto-Rückruf könnte TÜV-Plakette kosten",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQVVGZVpuTVN6ZDN1WU5pa01mYVF1aXdGUlJDdnRVa0lkd0FSZkFaOTAtUkV0amw0MkR2QnRXNUpKWkIxU3BTQ0ZKUUZ6UWc2dWZmeUQxOFVMcEQxTUR5NWVDLUwzZ2ZWOUhwc0xUS1dYd2lXMDhQZ1NSM210RExHWGhiaWpYTW9NZ1RWbVNKSXpOOXRxTUg3ci1WNzlsQQ?oc=5",
+        "publisher": "Berliner Kurier"
+      }
+    ]
+  },
+  "article": {
+    "title": "Rückruf wegen Takata-Airbag: Opel weitet Fahrstopp aus",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmozLVBfN3hrdW84eTNtVkZaTDNJZUVjUmV5Z203VEVDLTYzemMyd2p6VUxZZlhhMkhJZEtMXy04ejlqX3JrYks3Sm1DdTV3ZnRtRmI1YVVtamJyVG9faHZyeWVMY3dIZkFadDVMRlpBMmZsNVVqQVJaak12MTExY3p4ZzJLbklsUmtLSjNINlV2ai02QWdTZGtBNnZ5VkNzUDhvWnRn?oc=5",
+    "summary": "Rückruf wegen Takata-Airbag: Opel weitet Fahrstopp aus Auto Motor und Sport",
+    "published": "2026-11-02T13:05:03+00:00",
+    "publisher": "Auto Motor und Sport",
+    "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  "draft": {
+    "headline": "Rückruf wegen Takata-Airbag: Opel weitet Fahrstopp aus",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nRückruf wegen Takata-Airbag: Opel weitet Fahrstopp aus\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Fahrstopp, Airbag. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmozLVBfN3hrdW84eTNtVkZaTDNJZUVjUmV5Z203VEVDLTYzemMyd2p6VUxZZlhhMkhJZEtMXy04ejlqX3JrYks3Sm1DdTV3ZnRtRmI1YVVtamJyVG9faHZyeWVMY3dIZkFadDVMRlpBMmZsNVVqQVJaak12MTExY3p4ZzJLbklsUmtLSjNINlV2ai02QWdTZGtBNnZ5VkNzUDhvWnRn?oc=5\nQuelle: Auto Motor und Sport",
+    "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+  }
+}
