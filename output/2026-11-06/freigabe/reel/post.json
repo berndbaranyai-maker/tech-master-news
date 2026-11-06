@@ -1,0 +1,58 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-06",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag, keine Eilmeldung",
+  "headline": "Warum E-Autos bei Kälte langsamer laden können",
+  "caption": "In 35 Sekunden erklärt: Warum Kälte deinen Ladestopp verlängern kann. ❄️🔋\n\nEine starke Ladesäule allein garantiert noch keine hohe Ladeleistung: Ist die Batterie zu kalt, kann das Auto die Leistungsaufnahme begrenzen.\n\nWas helfen kann: die Akku-Vorkonditionierung deines Modells nutzen. Je nach Fahrzeug wird sie manuell oder über die Navigation zu einem Schnelllader aktiviert. Nur den Innenraum aufzuheizen ist nicht automatisch dasselbe.\n\nVor der Abfahrt kann Vorwärmen am Ladekabel den Energiebedarf aus der Batterie reduzieren. Beachte die Hinweise deines Herstellers und plane eine passende Reichweitenreserve ein.\n\nKann dein Auto den Akku gezielt vorwärmen – und nutzt du die Funktion?\n\nQuellen: ADAC, „E-Auto schnellladen leicht gemacht“ (07.08.2025); U.S. Department of Energy, „Winterizing Your Electric Vehicle“ (30.01.2024); Tesla Model-S-Handbuch als modellspezifisches Beispiel. Redaktioneller Technik-Erklärbeitrag, keine aktuelle Produktmeldung. Geprüft am 06.11.2026.\n\n#Elektromobilität #Autotechnik #EAuto #Laden #TechMasterNews",
+  "sources": [
+    {
+      "title": "ADAC: E-Auto schnellladen leicht gemacht",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-tipps-zum-schnellladen/",
+      "published": "2025-08-07",
+      "supports": "Temperaturabhängige Ladeleistung; Vorkonditionierung je nach Modell manuell oder per Lade-Navigation."
+    },
+    {
+      "title": "U.S. Department of Energy: Winterizing Your Electric Vehicle",
+      "url": "https://www.energy.gov/articles/winterizing-your-electric-vehicle",
+      "published": "2024-01-30",
+      "supports": "Vorwärmen am Ladekabel; Ladeleistung nimmt bei vielen Batterien zwischen 80 und 100 Prozent ab."
+    },
+    {
+      "title": "Tesla Model S: Cold Weather Best Practices",
+      "url": "https://www.tesla.com/ownersmanual/models/en_be/GUID-F907200E-A619-4A95-A0CF-94E0D03BEBEF.html",
+      "published": null,
+      "supports": "Modellspezifisches Beispiel: Lade-Navigation kann Batterievorwärmung auslösen. Keine Übertragung auf alle Fahrzeuge."
+    }
+  ],
+  "slides": [
+    {
+      "title": "Kalte Batterie. Längerer Ladestopp.",
+      "text": "Warum dein E-Auto im Winter trotz Schnellladesäule langsamer laden kann."
+    },
+    {
+      "title": "Die Säule ist nur ein Teil.",
+      "text": "Eine kalte Batterie kann weniger Ladeleistung aufnehmen. Auch der Ladestand und die Bedingungen an der Säule spielen mit."
+    },
+    {
+      "title": "Vorwärmen kann helfen.",
+      "text": "Prüfe die Akku-Vorkonditionierung deines Modells. Manche Autos starten sie über die Navigation zum Schnelllader."
+    },
+    {
+      "title": "Warm sitzen ist nicht alles.",
+      "text": "Innenraumheizung und Akku-Vorkonditionierung sind unterschiedliche Funktionen. Was dein Auto unterstützt, steht im Handbuch."
+    },
+    {
+      "title": "Dein nächster Ladestopp?",
+      "text": "Herstellerhinweise prüfen, Lader einplanen, Reichweitenreserve lassen. Mehr Technik verstehen: @woo.tech.master"
+    }
+  ],
+  "media": [
+    "reel.mp4"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Batteriezeichnung; keine Fremdfotos, Musik oder Logos.",
+  "format": "REEL",
+  "audio": "Bewusst ohne Sprache und Musik; alle Inhalte als lesbarer Text im Video."
+}
