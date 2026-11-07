@@ -29,7 +29,7 @@ def lines(draw, text, font, width):
     return result + ([line] if line else [])
 
 
-def card(title, body, index, total, height=1350):
+def card(title, body, index, total, height=1350, illustration="battery"):
     image = Image.new("RGB", (1080, height), INK)
     draw = ImageDraw.Draw(image)
     offset = 220 if height == 1920 else 0
@@ -48,13 +48,18 @@ def card(title, body, index, total, height=1350):
         y += 57
     if y > height - 230:
         raise ValueError("Text exceeds safe card area; shorten copy")
-    # Original battery diagram, schematic rather than measured data.
+    # Original schematic, not a reproduction of a source image or measured data.
     by = height - 405
-    draw.rounded_rectangle((70, by, 940, by + 100), 18, outline="#33465c", width=4)
-    draw.rectangle((945, by + 30, 965, by + 70), fill="#33465c")
-    for n in range(5):
-        draw.rounded_rectangle((90 + n * 166, by + 17, 235 + n * 166, by + 83), 9,
-                               fill=MINT if n < index else "#24344a")
+    if illustration == "tread":
+        draw.rounded_rectangle((70, by, 965, by + 100), 18, fill="#24344a")
+        for x in range(90, 940, 85):
+            draw.line((x, by + 8, x + 27, by + 50, x, by + 92), fill=MINT, width=7)
+    else:
+        draw.rounded_rectangle((70, by, 940, by + 100), 18, outline="#33465c", width=4)
+        draw.rectangle((945, by + 30, 965, by + 70), fill="#33465c")
+        for n in range(5):
+            draw.rounded_rectangle((90 + n * 166, by + 17, 235 + n * 166, by + 83), 9,
+                                   fill=MINT if n < index else "#24344a")
     draw.text((65, height - 250), "Schematische Grafik • keine Messwerte", fill="#758ba2", font=ImageFont.truetype(FONT, 22))
     draw.line((65, height - 185, 1015, height - 185), fill="#33465c", width=2)
     draw.text((65, height - 150), "@woo.tech.master", fill=WHITE, font=ImageFont.truetype(BOLD, 25))
@@ -69,7 +74,7 @@ def render(path: Path, video=False):
     media = []
     for i, slide in enumerate(post["slides"], 1):
         name = f"slide-{i:02}.png"
-        card(slide["title"], slide["text"], i, len(post["slides"])).save(path.parent / name)
+        card(slide["title"], slide["text"], i, len(post["slides"]), illustration=post.get("illustration", "battery")).save(path.parent / name)
         media.append(name)
     if video:
         for i, slide in enumerate(post["slides"], 1):
