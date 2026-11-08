@@ -1,0 +1,45 @@
+{
+  "status": "PENDING_REVIEW",
+  "selection": {
+    "score": 20,
+    "signals": [
+      "rückruf",
+      "airbag"
+    ],
+    "alternatives": [
+      {
+        "title": "XPENG-Rückruf: G6 und G9 müssen in die Werkstatt",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZGlWMEJZeTVXVU01QWo3S1NGbTdpZF9yajg1anAwaVhvaHo2d2gyTExJUHhvbWNLZWttZ3drQU5LV0xYQkYxTE92Rll0UlhHalBmZ2tlNF9CWEQwREdNSjA0bEx1cXFfME95amdlaDZaS3V5RUdEWWNWUExSWUk?oc=5",
+        "publisher": "Netz Trends"
+      },
+      {
+        "title": "Chevrolet Blazer EV: Rückruf wegen möglichem Bremsausfall",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRkRUR1RBczZ6akFHZ0xUYWcxMEZacURaekdoZkNRMEJ0VUZnX01hNDFrWFptNXJQWFJuS2N0VUhMTjJpZXBTWTFIRk1lNGpubmFWaXAyVHV5S0FOa002ZUlaMGpJdXJIbHpSZ1M0RXpLTElLZ0tpaHFXSlFQa0VBSE9zRllzT3llbElIcWVaRHE2Y0Z1cGc?oc=5",
+        "publisher": "Tuningblog"
+      },
+      {
+        "title": "Brandgefahr bei E-Autos: 72.700 E-Autos müssen in die Werkstatt",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNnpwN01NVWtuSnZlbjdrUC1KWmpJdG1aZWNZTUZZZ2dQNDR0U3AxbUtrYTNJd1dhcDdic3Qwa2g3Zy1FSGpnYWVLNXoya2xya2xMQVM0SjN6US13RU5ELTBNb1pPQUhxRUN2N1VRcmQyZE4zcDZwR2VGZWNsbUFVVC1EcTZTc3N1bXJ0dE1ZN2EwcTNZX2FrNE00OUZwNUY5SjdSQjNSaFhkQS0ycUJncUN5c1E?oc=5",
+        "publisher": "Karlsruhe Insider᠋"
+      },
+      {
+        "title": "BMW R 18: Rückruf wegen möglichem Defekt am Scheinwerfer",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUdYdTFqeXhuOW1GdHRkaEZMRlBhMTZTZklYTHV6Z3RWSlVNQlVwRnZ3ZGpIOF90d0pKU21DUFpyLVBFdGVPRkMzSVJVMzB1NzFsRlBPLTlUWVZxR2V0cFoxN2NnYWt1eTJGSTROd0lBQUlySEppLUhPX242dWRHWktLMXlKYzhpWjNYbw?oc=5",
+        "publisher": "Tuningblog"
+      }
+    ]
+  },
+  "article": {
+    "title": "Opel-Rückruf: Takata-Airbag per FIN prüfen",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUQ2ZEJuNXZwSERPdlV5N05DOWo5eWdqY1dmeFRuTzdlM2cxakx6YW5TZTdCRGVqaFNXNjU1Nk1QVDItNGNQV2YzaVFzMno2a2xna0tEaVpPU0d1cnBmbmk0cFNrSjBvNURqQzA4UFE1NUwtSTA1RW1uRnplS0wzNXBB?oc=5",
+    "summary": "Opel-Rückruf: Takata-Airbag per FIN prüfen Netz Trends",
+    "published": "2026-11-07T22:19:00+00:00",
+    "publisher": "Netz Trends",
+    "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  "draft": {
+    "headline": "Opel-Rückruf: Takata-Airbag per FIN prüfen",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nOpel-Rückruf: Takata-Airbag per FIN prüfen\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Airbag. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUQ2ZEJuNXZwSERPdlV5N05DOWo5eWdqY1dmeFRuTzdlM2cxakx6YW5TZTdCRGVqaFNXNjU1Nk1QVDItNGNQV2YzaVFzMno2a2xna0tEaVpPU0d1cnBmbmk0cFNrSjBvNURqQzA4UFE1NUwtSTA1RW1uRnplS0wzNXBB?oc=5\nQuelle: Netz Trends",
+    "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+  }
+}
