@@ -50,7 +50,12 @@ def card(title, body, index, total, height=1350, illustration="battery"):
         raise ValueError("Text exceeds safe card area; shorten copy")
     # Original schematic, not a reproduction of a source image or measured data.
     by = height - 405
-    if illustration == "tread":
+    if illustration == "engine":
+        draw.rounded_rectangle((70, by, 965, by + 100), 18, outline="#33465c", width=4)
+        for x in (210, 470, 730):
+            draw.rectangle((x, by + 20, x + 90, by + 55), outline=MINT, width=4)
+            draw.line((x + 45, by + 55, x + 45, by + 82), fill=MINT, width=5)
+    elif illustration == "tread":
         draw.rounded_rectangle((70, by, 965, by + 100), 18, fill="#24344a")
         for x in range(90, 940, 85):
             draw.line((x, by + 8, x + 27, by + 50, x, by + 92), fill=MINT, width=7)

@@ -1,0 +1,47 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-08",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag, keine neue Testmeldung",
+  "headline": "Kaltstart: Schonend warmfahren statt minutenlang im Stand warten",
+  "illustration": "engine",
+  "caption": "Kaltstart: Erst mal minutenlang im Stand warmlaufen lassen? Lieber schonend warmfahren. ❄️⚙️\n\nIm Stand erreicht ein Benzin- oder Dieselmotor seine Betriebstemperatur langsamer. Die Phase mit erhöhter Reibung und erhöhtem Verschleiß dauert dadurch länger, erklärt der ADAC in seinem am 30.10.2026 aktualisierten Ratgeber.\n\nTÜV SÜD empfiehlt: Nach dem Start kurz warten, bis sich die Drehzahl stabilisiert hat. Anschließend schonend fahren und den kalten Motor nicht mit hohen Drehzahlen belasten.\n\nUnser Praxis-Tipp: Scheiben vor dem Start freimachen, erst mit freier Sicht losfahren und die Vorgaben im Fahrzeughandbuch beachten. Für Motoröl zählt die Herstellerfreigabe – nicht irgendeine vermeintliche Winter-Faustregel.\n\nSaisonaler Technik-Erklärbeitrag, keine neue Testmeldung. Die Hinweise beziehen sich auf Verbrennungsmotoren.\n\nWie hältst du es beim Kaltstart: direkt behutsam los oder erst warten?\n\nQuellen: ADAC „Motor warmlaufen lassen“ (30.10.2026); TÜV SÜD „Motoren sind Morgenmuffel“ (16.01.2025).\n\n#Verbrennungsmotor #Autotechnik #Kaltstart #Motoröl #TechMasterNews",
+  "sources": [
+    {
+      "title": "ADAC: Motor warmlaufen lassen",
+      "published": "2026-10-30",
+      "url": "https://www.adac.de/verkehr/verkehrssicherheit/wetter/motor-warmlaufen-lassen/",
+      "supports": "Im Stand längere Erwärmungsphase mit erhöhter Reibung und Verschleiß. Aktualisierungsdatum ist kein neues Testdatum."
+    },
+    {
+      "title": "TÜV SÜD: Motoren sind Morgenmuffel",
+      "published": "2025-01-16",
+      "url": "https://www.tuvsud.com/de-de/presse-und-medien/2025/januar/motoren-sind-morgenmuffel",
+      "supports": "Drehzahl kurz stabilisieren lassen, kein längeres Warmlaufen im Stand; schonende Belastung bei kaltem Motor; Herstellerfreigabe fürs Öl."
+    }
+  ],
+  "slides": [
+    {
+      "title": "Kaltstart? Nicht minutenlang warten.",
+      "text": "Benziner und Diesel: Im Stand dauert die Erwärmung länger. Schonendes Warmfahren ist die bessere Routine."
+    },
+    {
+      "title": "Kurz stabilisieren. Sanft losfahren.",
+      "text": "TÜV SÜD rät: Nach dem Start kurz die Drehzahl stabilisieren lassen. Dann behutsam fahren und hohe Drehzahlen bei kaltem Motor vermeiden."
+    },
+    {
+      "title": "Freie Sicht. Passendes Öl.",
+      "text": "Scheiben vor dem Start freimachen. Beim Öl die Herstellerfreigabe beachten. Wie startest du an kalten Tagen? Quellen in der Caption."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Kolbenzeichnung; keine Fremdfotos oder Markenlogos.",
+  "publication_blocker": "Medienupload zu Metricool nicht verifiziert. Ohne individuelle Nutzerfreigabe keine Veröffentlichung."
+}
