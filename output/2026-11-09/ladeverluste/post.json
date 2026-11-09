@@ -1,0 +1,46 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-09",
+  "editorial_type": "Technik-Erklärbeitrag; keine neue Testmeldung",
+  "headline": "Ladeverluste: Nicht jede bezahlte Kilowattstunde landet im Akku",
+  "caption": "Du bezahlst Ladestrom – aber nicht alles landet im Akku. 🔌🔋\n\nBeim AC-Laden entstehen unter anderem Verluste bei der Umwandlung von Wechselstrom in Gleichstrom. Zusätzlich benötigen aktive Bordsysteme Energie.\n\nDer ADAC verglich fünf E-Autos: An der Haushaltssteckdose mit 2,3 kW waren die Verluste bei allen getesteten Fahrzeugen am höchsten. An der Wallbox mit der jeweils höchsten untersuchten Ladeleistung von 11 oder 22 kW lagen sie bei allen unter 7 Prozent.\n\nWichtig: Das sind Ergebnisse dieses Tests, keine Garantie für jedes Auto und jede Ladesituation. Fahrzeug, Ladetechnik, Akkuzustand und Wetter beeinflussen die Verluste.\n\nUnser Tipp: Für deine Ladekosten zählt die bezogene Energie – nicht nur der Zuwachs im Akku. Ladeverluste deshalb in die Kostenrechnung einbeziehen.\n\nHast du schon einmal Stromzähler und nachgeladene Akkuenergie verglichen?\n\nTechnik-Erklärbeitrag auf Basis veröffentlichter Untersuchungen, keine neue Testmeldung.\nQuellen: ADAC „Strom, der verpufft“ (06.08.2026); DOE/EPA „Where the Energy Goes: Electric Cars“ (ohne ausgewiesenes Veröffentlichungsdatum).\n\n#Elektromobilität #Ladeverluste #Wallbox #Autotechnik #TechMasterNews",
+  "slides": [
+    {
+      "title": "Bezahlt. Aber nicht im Akku.",
+      "text": "Beim Laden wird nicht die gesamte bezogene Energie gespeichert. Umwandlung und aktive Bordsysteme brauchen ebenfalls Strom."
+    },
+    {
+      "title": "Wallbox: im Test unter 7 %.",
+      "text": "ADAC-Vergleich mit fünf E-Autos: Unter 7 % Verlust bei jeweils 11 oder 22 kW. An der Haushaltssteckdose mit 2,3 kW waren die Verluste am höchsten."
+    },
+    {
+      "title": "Kosten richtig rechnen.",
+      "text": "Für deine Ladekosten zählt die bezogene Energie. Die Verluste hängen von Auto und Ladebedingungen ab. Quellen und Einordnung in der Caption."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADAC: Strom, der verpufft",
+      "url": "https://presse.adac.de/meldungen/adac-ev/technik/strom-der-verpufft.html",
+      "published": "2026-08-06",
+      "supports": "Fünf Fahrzeuge, Haushaltssteckdose 2,3 kW höchste Verluste, maximale untersuchte Wallbox-Leistung 11 oder 22 kW jeweils unter 7 Prozent. Keine Übertragung auf alle E-Autos."
+    },
+    {
+      "title": "DOE/EPA: Where the Energy Goes: Electric Cars",
+      "url": "https://www.fueleconomy.gov/feg/atv-ev.shtml",
+      "published": null,
+      "supports": "Unabhängiger Abgleich des technischen Prinzips: AC/DC-Umwandlung und Abhängigkeit von Fahrzeug, Ladesystem, Akkuzustand, Wetter. Keine unabhängige Replikation der ADAC-Messwerte. Zahlen dieser älteren Hintergrundquelle nicht übernommen."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Batteriezeichnung; keine fremden Fotos, Diagramme oder Logos.",
+  "publication_blocker": "Medienupload zu Metricool nicht verifiziert. Individuelle Nutzerfreigabe fehlt."
+}
