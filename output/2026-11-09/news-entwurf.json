@@ -1,0 +1,45 @@
+{
+  "status": "PENDING_REVIEW",
+  "selection": {
+    "score": 22,
+    "signals": [
+      "rückruf",
+      "brandgefahr"
+    ],
+    "alternatives": [
+      {
+        "title": "Wieder Rückrufe bei Opel und Škoda: Fehlerhafte Takata-Airbags bergen Lebensgefahr",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYldNM0hoaVVVVWlVbDFfTVZldTR3YlRDcHJETl9kZTQzN19qVlc3NExLTHNQakMxeF8ySUNJejlVWHdjb3phS3lpOTZiZVFaN2ZCX3RaR2RUMTh0MWRNQlFucm9rWC1rSFA0TEJqaVVXRzlFeElEdzN3Nmg0ODU1Mm9mR3ZybGhGdUhXY0xzSWZtczFYN2xndE9wMUNoUFVldEZWenl5Ym0ydFl4a1dwYnFlVGVnU09ObkpDamFzMkQ3dUU0MkZB?oc=5",
+        "publisher": "Ruhr Nachrichten"
+      },
+      {
+        "title": "General Motors-Aktie: Rückruf betrifft 67.380 Elektrofahrzeuge",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMFJscWhIM3ZIR1RuU0RqUkRGSFZZeHgyRTUtZHpPMmgwbnZ1dmFzUDMwSTNZX2JRVngzOXd0OS1NYzZBcDRjZXpDbFdKdjBCc3ZQU3ExYWJJd0pvRUhEdnBRam9lNnF3MmVGLXh0dk13aWNkbEZEVHpzcWhuTEk1TlV0N2ZHZ192dzJZb1czT24tSkdiN2dvZlU1ZnFUbkRsUVlCU1FhWWw1UVlxaWVkRFhGbzl3TmhnNHlFeGNfSzhrQm8?oc=5",
+        "publisher": "ad-hoc-news.de"
+      },
+      {
+        "title": "Bei Reparatur eines Autos: Brand bricht in Werkstatt aus - Gebäude ist einsturzgefährdet",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZE01bWFkM09aQVMyTUlreFMwZHFMWW1ieWNBT0VxV0dBRE5RdXJMMnRLRk1IdXNhTUtpWnVTS0lxMjhJT2pyZlIwZEN4WHBaTmpZTGdzc1pSU3FNNnIzR1hRVDJJRk9lVXRFWm5sQTlTcDlRMTVGclNYRkNvV1dfeEJZU1Ffd0E4QmJiZlhMWnNTQWpGZUppdDViWUJoUVVDQ0I1b09SMkN1bnZJaTVjODV6Y09BWmlfQTlOaXVvNnY3NThlTzJ2V3lzanFEODRmZ1JnWHowUzRMVHljbnNiOVFLbE5xRkItaTRrbmhB?oc=5",
+        "publisher": "NDR.de"
+      },
+      {
+        "title": "TÜV-Plakette im November 2026: Welche Farbe muss jetzt zur HU?",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeVgzd045dFpOeGR1V2xzbFVfOE9tVml5U2JIMnB5dmdBRzc2M0tHUkhuN2ZvWno5RW1zMlcyM0NuNFU1Wm16RXdhRUdzcC01MXlLc0doT19zdG1ueU1NeEMzUklPLS1hWXFqM2NMei1KRTNvaC1WLUczWGNMdFpHaElrMVotOXBnWi11czZaSDNMbXRaNmtya2RmYVFER0RyU0I0bzZn?oc=5",
+        "publisher": "ka-news"
+      }
+    ]
+  },
+  "article": {
+    "title": "VW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos betroffen",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONFRla0pUZE92MHZ4cDJzN0dUWFp0WThhOGN5YkR4by1QTk9ITlJHamFJTFplLVZNY1hSdmJEeUoyS3hvd0hPdGFMci1ib2I0TURlVUswcGJCdlZSTWNEUGVmN05iU2tiQkx0bVVaUkhuRUpscm9EeFExSTh6a0phRGI2STAwTV9sOXd4UUxGQ21ZUEpybW55ck9ZOWk3b1h4Vmk5cjl3NU5qdEJUZEVsUmlFd1ZqM1BQY0l3eEt5bTNxSmhjaF81WmdidWw0UQ?oc=5",
+    "summary": "VW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos betroffen Ruhr Nachrichten",
+    "published": "2026-11-08T09:09:00+00:00",
+    "publisher": "Ruhr Nachrichten",
+    "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  "draft": {
+    "headline": "VW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos betroffen",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nVW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos betroffen\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Brandgefahr. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMizgFBVV95cUxONFRla0pUZE92MHZ4cDJzN0dUWFp0WThhOGN5YkR4by1QTk9ITlJHamFJTFplLVZNY1hSdmJEeUoyS3hvd0hPdGFMci1ib2I0TURlVUswcGJCdlZSTWNEUGVmN05iU2tiQkx0bVVaUkhuRUpscm9EeFExSTh6a0phRGI2STAwTV9sOXd4UUxGQ21ZUEpybW55ck9ZOWk3b1h4Vmk5cjl3NU5qdEJUZEVsUmlFd1ZqM1BQY0l3eEt5bTNxSmhjaF81WmdidWw0UQ?oc=5\nQuelle: Ruhr Nachrichten",
+    "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+  }
+}
