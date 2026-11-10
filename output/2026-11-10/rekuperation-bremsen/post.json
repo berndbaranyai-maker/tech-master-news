@@ -1,0 +1,49 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-10",
+  "editorial_type": "Technik-Erklärbeitrag; keine neue Test- oder Rückrufmeldung",
+  "headline": "Rekuperation entlastet die Bremse – ersetzt aber keine Wartung",
+  "illustration": "brake",
+  "caption": "Weniger bremsen heißt nicht: Bremsen vergessen. ⚡🛞\n\nBeim Rekuperieren wird Bewegungsenergie in elektrische Energie zurückgewandelt. Dadurch werden die mechanischen Bremsen im E-Auto oft seltener beansprucht.\n\nDer Haken: Wenig genutzte Bremsscheiben können Rost ansetzen. TÜV NORD weist darauf hin, dass dadurch auch die Bremswirkung nachlassen kann. Polestar nennt im Handbuch des Polestar 2 ebenfalls Rost und Schmutz als mögliche Folgen inaktiver Reibungsbremsen.\n\nUnsere Einordnung: Rekuperation ist sinnvoll – sie ersetzt aber weder Wartung noch die Kontrolle der Bremsanlage. Besonders beim Gebrauchtkauf die Bremsen fachkundig prüfen lassen. Für Pflege und Nutzung gelten die Hinweise deines konkreten Fahrzeugmodells.\n\nIst der Bremsencheck bei deinem E-Auto schon Teil der Routine?\n\nTechnik-Erklärbeitrag, keine neue Test- oder Rückrufmeldung.\nQuellen: TÜV NORD „Elektroauto gebraucht kaufen“; Polestar-2-Handbuch, Modelljahr 2025. Beide Seiten ohne eindeutig ausgewiesenes Veröffentlichungsdatum.\n\n#Elektromobilität #Rekuperation #Bremsen #Autotechnik #TechMasterNews",
+  "slides": [
+    {
+      "title": "Wenig genutzt. Trotzdem prüfen.",
+      "text": "Rekuperation entlastet die mechanischen Bremsen. Wartungsfrei werden sie dadurch nicht."
+    },
+    {
+      "title": "Weniger Reibung. Mögliches Rostproblem.",
+      "text": "Selten genutzte Bremsscheiben können Rost ansetzen. TÜV NORD warnt: Dadurch kann auch die Bremswirkung nachlassen."
+    },
+    {
+      "title": "Bremsencheck gehört dazu.",
+      "text": "Beim Gebrauchtkauf fachkundig prüfen lassen. Für Pflege und Nutzung die Hinweise deines Modells beachten. Quellen in der Caption."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TÜV NORD: Elektroauto gebraucht kaufen",
+      "published": null,
+      "date_note": "Kein eindeutiges Veröffentlichungsdatum für den Artikel; September 2026 ist nur als Stand eines anderen Unterabschnitts ausgewiesen.",
+      "url": "https://www.tuev-nord.de/de/wissen/ratgeber-und-tipps-mobilitaet/elektroauto-gebraucht-kaufen/",
+      "supports": "Rekuperation, seltenere mechanische Bremsnutzung, Rost und möglicherweise nachlassende Bremswirkung; Prüfung beim Gebrauchtkauf."
+    },
+    {
+      "title": "Polestar 2: Energierückgewinnung beim Bremsen",
+      "published": null,
+      "model_year": "2025",
+      "url": "https://www.polestar.com/de/manual/polestar-2/2025/article/4599de1c75734bf0c0a801514c6a7d30/",
+      "supports": "Primärquelle des Herstellers: Energierückgewinnung; mögliche Rost- und Schmutzprobleme durch Inaktivität. Keine universelle Handlungsanweisung aus modellspezifischer Anleitung abgeleitet."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Bremsscheibenzeichnung; keine fremden Abbildungen oder Logos.",
+  "publication_blocker": "Individuelle Freigabe fehlt; Medienupload zu Metricool nicht verifiziert."
+}
