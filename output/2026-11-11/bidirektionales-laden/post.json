@@ -1,0 +1,46 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-11",
+  "editorial_type": "Nachricht mit Einordnung; technische Produktdaten sind Herstellerangaben",
+  "headline": "Bidirektionales Laden: E3/DC meldet Bestellstart der edsn",
+  "caption": "Das E-Auto versorgt dein Haus? Neue Wallbox, wichtige Voraussetzungen. 🔌🏠\n\nE3/DC meldet den Bestellstart der bidirektionalen DC-Wallbox „edsn“. Laut Hersteller sind bis zu 11 kW möglich. Zusammen mit einem passenden E3/DC-Hauskraftwerk kann die Fahrzeugbatterie als zusätzlicher Speicher dienen.\n\nAber: Das Auto muss kompatibel und vom Fahrzeughersteller freigegeben sein. Ein CCS-Anschluss allein reicht nicht.\n\nWichtig: Die vollständige Ersatzstromintegration bei Netzausfall ist noch geplant. Auch Vehicle-to-Grid wird als Zukunftsperspektive beschrieben. Hausversorgung und öffentliche Netzeinspeisung sind unterschiedliche Anwendungen.\n\nUnsere Einordnung: Vor dem Kauf das konkrete Zusammenspiel von Auto, Software und Hausanlage prüfen lassen. Die Leistungsangabe ist kein unabhängiger Messwert.\n\nWürdest du deinen Autoakku auch fürs Haus nutzen?\n\nQuellen: E3/DC (05.11.2026), electrive (09.11.2026).\n\n#BidirektionalesLaden #V2H #Elektromobilität #Wallbox #TechMasterNews",
+  "slides": [
+    {
+      "title": "Dein Auto als Hausspeicher?",
+      "text": "E3/DC meldet den Bestellstart der DC-Wallbox edsn. Bis zu 11 kW laut Hersteller – kein unabhängiger Messwert."
+    },
+    {
+      "title": "CCS allein reicht nicht.",
+      "text": "Das konkrete Fahrzeug braucht Kompatibilität und Herstellerfreigabe. Auch das Hausenergiesystem muss passen."
+    },
+    {
+      "title": "Hausversorgung ist nicht V2G.",
+      "text": "Vollständige Ersatzstromintegration ist noch geplant. Öffentliche Netzeinspeisung bleibt eine Perspektive. Details und Quellen in der Caption."
+    }
+  ],
+  "sources": [
+    {
+      "title": "E3/DC: Bidi-Wallbox – Verkauf der edsn",
+      "published": "2026-11-05",
+      "url": "https://www.e3dc.com/bidi-wallbox-e3-dc-startet-verkauf-der-edsn/",
+      "supports": "Bestellbarkeit über Fachpartner, bis zu 11 kW als Herstellerangabe, Kompatibilität und Fahrzeugherstellerfreigabe, Kombination Hauskraftwerk, Ersatzstromintegration geplant und V2G perspektivisch."
+    },
+    {
+      "title": "electrive: E3/DC bringt bidirektionale DC-Wallbox edsn",
+      "published": "2026-11-09",
+      "url": "https://www.electrive.net/2026/11/09/e3-dc-bidirektionale-wallbox/",
+      "supports": "Journalistischer Abgleich des Bestellstarts und der Einschränkungen. Beruht auf Herstellerinformationen, keine unabhängige Messbestätigung."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Batteriezeichnung; keine Produktfotos oder Logos übernommen.",
+  "publication_blocker": "Individuelle Nutzerfreigabe fehlt; Medienupload zu Metricool nicht verifiziert."
+}
