@@ -1,0 +1,47 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-12",
+  "editorial_type": "Technik-Erklärbeitrag; historische Testergebnisse eindeutig datiert",
+  "headline": "Keyless: Komfort ist nicht automatisch guter Diebstahlschutz",
+  "illustration": "key",
+  "caption": "Keyless ist bequem. Aber wie gut ist dein Auto geschützt? 🔑🚗\n\nDer ADAC berichtete am 18.08.2026 über mehr als 850 untersuchte Fahrzeuge: Fast die Hälfte ließ sich im Test per Funkverlängerung öffnen, rund ein Drittel auch starten. Das ist der damalige Stand der Testdatenbank – keine Diebstahlquote und keine Aussage über jedes aktuelle Modell.\n\nTechnik macht einen Unterschied: Der ADAC nennt Ultra-Wideband (UWB) als besser abgesicherte Lösung gegen die untersuchte Methode. Das bedeutet keine Garantie gegen jede Form von Autodiebstahl.\n\nDie Polizei rät: Schlüssel nicht nahe der Haustür ablegen und beim Hersteller oder in der Fachwerkstatt klären, ob sich der Komfortzugang deaktivieren lässt.\n\nUnser Tipp: Beim nächsten Autokauf gezielt nach dem Schutz des konkreten Schließsystems fragen.\n\nWeißt du, welche Technik dein Schlüssel nutzt?\n\nTechnik-Erklärbeitrag, keine neue Testmeldung.\nQuellen: ADAC (18.08.2026); Polizeiliche Kriminalprävention, „Autodiebstahl“ (ohne ausgewiesenes Veröffentlichungsdatum).\n\n#Autotechnik #Keyless #Diebstahlschutz #UWB #TechMasterNews",
+  "slides": [
+    {
+      "title": "Keyless? Schutz prüfen.",
+      "text": "Komfort beim Öffnen sagt wenig über die Sicherheit aus. Entscheidend ist das konkrete Schließsystem."
+    },
+    {
+      "title": "ADAC-Teststand: August 2026.",
+      "text": "Über 850 Fahrzeuge untersucht. Fast die Hälfte ließ sich per Funkverlängerung öffnen. Das ist keine Diebstahlquote."
+    },
+    {
+      "title": "Dein Schlüssel braucht Abstand.",
+      "text": "Polizei-Tipp: Nicht nahe der Haustür ablegen. In der Fachwerkstatt nach Abschaltmöglichkeiten des Komfortzugangs fragen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADAC: Zehn Jahre Keyless-Test – Oft noch unsicher",
+      "published": "2026-08-18",
+      "url": "https://presse.adac.de/meldungen/adac-ev/technik/zehn-jahre-keyless-test-oft-noch-unsicher.html",
+      "supports": "Über 850 untersuchte Fahrzeuge; fast die Hälfte geöffnet, rund ein Drittel gestartet; UWB als besserer Schutz gegen untersuchte Methode. Historischer Testdatenbankstand, keine repräsentative Diebstahlstatistik."
+    },
+    {
+      "title": "Polizeiliche Kriminalprävention: Autodiebstahl",
+      "published": null,
+      "url": "https://www.polizei-beratung.de/themen-und-tipps/diebstahl/sicherheit-rund-ums-fahrzeug/",
+      "supports": "Unabhängige Präventionsquelle: Schlüssel nicht nahe Haustür, Deaktivierung des Komfortzugangs modellspezifisch beim Hersteller oder Fachwerkstatt erfragen. Keine unabhängige Replikation der ADAC-Testergebnisse."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Schlüsselzeichnung; keine fremden Abbildungen oder Markenlogos.",
+  "publication_blocker": "Nutzerfreigabe fehlt. Medienupload zu Metricool nicht verifiziert."
+}
