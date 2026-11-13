@@ -1,0 +1,30 @@
+1
+00:00:00,000 --> 00:00:07,000
+800 Volt klingt nach doppelt so schnell. Doch
+die Spannung allein verrät dir nicht, wie kurz
+dein Ladestopp wird.
+
+2
+00:00:07,000 --> 00:00:14,000
+Bei gleicher elektrischer Leistung braucht
+doppelte Spannung nur die halbe Stromstärke.
+Das ist Physik, keine gemessene Ladezeit.
+
+3
+00:00:14,000 --> 00:00:21,000
+Für die Pause zählt die Leistung über den
+gesamten Ladevorgang. Ein hoher Spitzenwert
+wird nicht dauerhaft gehalten.
+
+4
+00:00:21,000 --> 00:00:28,000
+Batterie, Temperatur und Ladesäule
+beeinflussen das Ergebnis. Auch die
+Kompatibilität mit der Ladestation hängt vom
+konkreten Modell ab.
+
+5
+00:00:28,000 --> 00:00:35,000
+Unser Tipp: Vergleiche gemessene Ladezeiten
+für denselben Ladebereich. Was zählt für dich
+mehr: Reichweite oder kurze Ladepausen?
