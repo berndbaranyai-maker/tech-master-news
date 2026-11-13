@@ -1,0 +1,52 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-13",
+  "editorial_type": "Technik-Erklärbeitrag; keine neue Testmeldung",
+  "headline": "Fahrakku geladen, Bordbatterie schwach: Warum auch E-Autos liegenbleiben",
+  "caption": "Fahrakku geladen – und das E-Auto bleibt trotzdem stehen? 🔋🚗\n\nNeben dem großen Fahrakku besitzen viele E-Autos eine 12-Volt-Bordbatterie. Sie versorgt unter anderem Steuergeräte und hilft dabei, das Hochvoltsystem zu aktivieren. Ist sie zu schwach, kann das Auto trotz Energie im Fahrakku ausfallen.\n\nDie ADAC-Pannenstatistik 2026 nennt Defekte der 12-Volt-Batterie als häufigste Ursache für Pannenhilfeeinsätze – unabhängig vom Antrieb. Wichtig: Daraus folgt nicht, dass jedes E-Auto besonders pannenanfällig ist.\n\nUnser Tipp: Auch die Bordbatterie beim Fahrzeugcheck ansprechen. Bei Warnmeldungen die Anleitung beachten und die Ursache fachkundig prüfen lassen. Starthilfe richtet sich nach dem konkreten Modell und seiner Betriebsanleitung.\n\nNicht jedes E-Auto nutzt dieselbe Bordnetzspannung oder Batterietechnik.\n\nHattest du schon einmal eine Panne wegen der kleinen Batterie?\n\nTechnik-Erklärbeitrag, keine neue Testmeldung.\nQuellen: ADAC-Pannenstatistik 2026 (23.04.2026); VARTA „Elektrofahrzeuge und die 12-V-Batterie“; Tesla Model-Y-Werkstatthandbuch 2025+ (beide ohne ausgewiesenes Veröffentlichungsdatum).\n\n#Elektromobilität #Bordbatterie #Autotechnik #Pannenhilfe #TechMasterNews",
+  "slides": [
+    {
+      "title": "Fahrakku voll. Trotzdem Panne?",
+      "text": "Viele E-Autos haben zusätzlich eine 12-Volt-Bordbatterie. Auch sie ist für die Fahrbereitschaft wichtig."
+    },
+    {
+      "title": "Kleine Batterie. Wichtige Aufgabe.",
+      "text": "Sie versorgt Steuergeräte und hilft, das Hochvoltsystem zu aktivieren. Zu wenig Energie im Bordnetz kann das Auto lahmlegen."
+    },
+    {
+      "title": "Beim Check mitdenken.",
+      "text": "Bordbatterie und Warnmeldungen prüfen lassen. Starthilfe nur nach den Vorgaben deines Modells. Nicht jedes E-Auto hat ein 12-Volt-Bordnetz."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADAC Pannenstatistik 2026",
+      "published": "2026-04-23",
+      "url": "https://presse.adac.de/meldungen/adac-ev/technik/adac-pannenstatistik-2026.html",
+      "supports": "Defekt der 12V-Batterie antriebsunabhängig häufigste Ursache für Pannenhilfeeinsätze; Auswertung 2025, keine neue November-Pannenmeldung und keine Vollerhebung aller Pannen."
+    },
+    {
+      "title": "VARTA: Elektrofahrzeuge und die 12-V-Batterie",
+      "published": null,
+      "url": "https://www.varta-automotive.com/de-de/knowledge/articles/article-details/elektrofahrzeuge-und-die-12-v-batterie",
+      "supports": "Herstellererklärung: Bordbatterie versorgt Steuergeräte und leitet Aktivierung des Hochvoltsystems ein. Nicht als universelle Festlegung der Spannung aller heutigen EV-Architekturen verwendet."
+    },
+    {
+      "title": "Tesla: Electrical Precautions – 2025+ Model Y",
+      "published": null,
+      "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-cn/GUID-811147DD-7EEB-4FA2-A0C9-A52C91F95B0C.html",
+      "supports": "16V-Lithium-Ionen-Bordbatterie als Gegenbeispiel zur universellen 12V-Annahme; Quelle über Websuche geprüft."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Batteriezeichnung; keine Fremdfotos, Diagramme oder Markenlogos.",
+  "publication_blocker": "Individuelle Nutzerfreigabe fehlt; Medienupload zu Metricool nicht verifiziert."
+}
