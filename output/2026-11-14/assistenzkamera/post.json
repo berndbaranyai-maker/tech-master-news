@@ -1,0 +1,49 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-14",
+  "headline": "Assistenzkamera: Freie Sicht ist auch für die Technik wichtig",
+  "illustration": "camera",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag; keine neue Testmeldung",
+  "caption": "Dein Spurhalteassistent braucht freie Sicht – genau wie du. 🚗👀\n\nSchnee oder Schmutz vor der Frontkamera können die Erkennung beeinträchtigen. Hyundai beschreibt in seiner Online-Anleitung für 2026, dass der Spurhalteassistent dann eingeschränkt oder deaktiviert sein kann. Auch ohne Warnmeldung kann die Funktion beeinträchtigt sein.\n\nDer Carglass-Ratgeber mit Stand Oktober 2026 bestätigt: Schon dünne Verschmutzungen im Kamerasichtfeld können stören.\n\nUnser Tipp: Vor der Fahrt auch den Scheibenbereich vor der Kamera kontrollieren. Zum Reinigen die Hinweise deines Fahrzeugs beachten. Gereinigt wird die Scheibenaußenseite – nicht das Kameramodul hinter der Abdeckung. Bleibt eine Störung bestehen, fachkundig prüfen lassen.\n\nWichtig: Das konkrete Verhalten hängt vom Fahrzeug ab. Die Verantwortung fürs Fahren bleibt bei dir.\n\nHattest du schon die Meldung „Kamera verdeckt“?\n\nSaisonaler Technik-Erklärbeitrag, keine neue Testmeldung.\nQuellen: Hyundai Online-Betriebsanleitung 2026 (Veröffentlichungsdatum nicht ausgewiesen); Carglass (Stand Oktober 2026).\n\n#Autotechnik #Fahrerassistenz #Spurhalteassistent #Wintercheck #TechMasterNews",
+  "slides": [
+    {
+      "title": "Auch dein Assistent muss sehen.",
+      "text": "Schnee oder Schmutz vor der Frontkamera können die Erkennung stören. Der Spurhalteassistent kann eingeschränkt oder deaktiviert sein."
+    },
+    {
+      "title": "Keine Meldung? Keine Garantie.",
+      "text": "Hyundai weist darauf hin: Die Funktion kann auch ohne Warnmeldung beeinträchtigt sein. Hinweise gelten modellabhängig."
+    },
+    {
+      "title": "Scheibe reinigen. Kamera in Ruhe lassen.",
+      "text": "Den Scheibenbereich vor der Kamera prüfen und nach Fahrzeuganleitung reinigen. Keine Abdeckung demontieren. Bleibt eine Störung, Fachbetrieb fragen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hyundai: Fehlfunktion und Einschränkungen des Spurhalteassistenten",
+      "published": null,
+      "edition": "Online-Anleitung AXEV 2026, keine Datumsangabe auf der Seite",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/AXEV/2026/de_DE/id967b1c2c00e.html",
+      "supports": "Verdeckte Kamera kann Erkennung verschlechtern und Spurhaltefunktion deaktivieren; auch ohne Warnung mögliche Fehlfunktion; Verantwortung Fahrer; persistierende Fehlfunktion fachkundig prüfen."
+    },
+    {
+      "title": "Carglass: Kamerasichtfeld reinigen",
+      "published": null,
+      "updated": "2026-10",
+      "url": "https://www.carglass.de/ratgeber/adas-fahrerassistenzsysteme/wie-reinige-ich-kamerasensoren-ohne-sie-zu-beschaedigen",
+      "supports": "Vom Fahrzeughersteller unabhängiger Fachanbieter: dünne Verschmutzungen können ADAS beeinträchtigen; Außenscheibe vor Kamera reinigen, nicht Sensor selbst; Kamerainnenseite Fachpersonal. Aktualisierungsstand Oktober 2026, kein genauer Veröffentlichungstag."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Kamerazeichnung; keine fremden Bilder oder Logos.",
+  "publication_blocker": "Nutzerfreigabe fehlt. Medienupload zu Metricool nicht verifiziert."
+}
