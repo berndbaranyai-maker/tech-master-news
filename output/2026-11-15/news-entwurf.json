@@ -1,0 +1,45 @@
+{
+  "status": "PENDING_REVIEW",
+  "selection": {
+    "score": 22,
+    "signals": [
+      "rückruf",
+      "brandgefahr"
+    ],
+    "alternatives": [
+      {
+        "title": "a-Airbag-Rückruf: Das müssen Sie jetzt tun",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2hTZTVuNDJTamc0S0lXaGViMHhUNW16dk9UQnYxbXJrZkwzTURlaEJFMmZyTk9aSWVnZlAtRU5lVC1WY1ZKYVFiRkthRExudjA3U25BOEgtN0Nlc2U3RHBNdXpPbm9UcXFpeEFnVEJpOGhjamZPZVFWWUh6VzBYNDNHR0tETVd6OVJDVWt2WDVfQ081RUM4?oc=5",
+        "publisher": "Auto Motor und Sport"
+      },
+      {
+        "title": "Rückruf wegen möglichem Antriebsverlust: Toyota C-HR muss in die Werkstatt",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdnlwVVJZYWxFZzRHRjlMOWozWTk2Uzg2ZnlxMTZzaGo3dXE5YXluZ0dCWENUNHhZMVBGWUFtUU9razhiNjhHVktZZ0F3OE5aRDdqOTRQLUM3Q3hOQy1HcTBoSHIzaE0tb2hoSlJIbjA3S0dqcVR4T0NDdnpYNTlxdG5UZS1xZEFzUzBadGJEZ3VMWFBaWmtoYnItTjRQRFVZbDZGN3RpV0UtVmx5UG9GOEk1ZC1ScGVqaHVaSGVVTVdpUEJ2LUVkNHNPYTE4akE?oc=5",
+        "publisher": "autoservicepraxis.de"
+      },
+      {
+        "title": "Ford Kuga Plug-in-Hybrid: Safety Gate weitet Rückruf 25SC4 auf weitere Länder aus",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2M2VktYRWNURzBzS0kwSG9vQ3FSZWZONW0tc1NldktObEVfNWZobVB4RnZROHRyTXRNX0FvUmhxN3VQanJfVVNIQUx1UW11TlJBNHAzZXBwOUV5YkYyZWNGejR6bUl6Y0tESGdQalZkLXRqUEZRQTRxTFo2ODRieVJKanBkRUNUUE9xR1hIa2k2OFhMVldGc2pyMlhWbFRsTHFneWJkM1FXZERuZ0M4ZGRRbk9xUUhzTXRUUlRLaUtZcldicndV?oc=5",
+        "publisher": "Anwalt.de"
+      },
+      {
+        "title": "TÜV-Plakette im November 2026: Welche Farbe muss jetzt zur HU?",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmIzeDNLaWt3STRaaldsRWZvTjdLci1FNXVIdkhTQWpCaW5EVlNzUjdOdHBEZktYMlQ4a0VzZTZHZGpMNEtWcnA0b1RDLWh0ek1iTEJCVUVpWHlkc29velFqZTJ1Smctczl0OHlVaUhYTThuUHF4TXRPLXlGSzItNVRtRWNBaldraWFPNnBfOGN4alpuRy1VbVR5QUNDaWtPTi1Wa0l3?oc=5",
+        "publisher": "ka-news"
+      }
+    ]
+  },
+  "article": {
+    "title": "VW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos betroffen",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZjh5Q1FPam00RnJhZG9sdVYtYldmRHNQQzd2M0NfUGJZS3FiaDdMVXBGOUdSVTV2MWhYd3VHMFNhd3JEYTR2ZklhT0JMMFFQTkZ5U0xpenlRakszM2g0YloyclU4YVNRbHo0NHlOMEM2X1lCdE9jZXJZcEZmZThBeXQtVzVRZFlVVmpBb3ZrRWxZUEU5cXdyaGZDRDZWZVk3dE1TRWRGVzZwd1hsa0JBdFhvMTNseHYwY1ZkWDJQa0hIUTNr?oc=5",
+    "summary": "VW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos betroffen Ruhr Nachrichten",
+    "published": "2026-11-14T07:20:00+00:00",
+    "publisher": "Ruhr Nachrichten",
+    "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  "draft": {
+    "headline": "VW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos betroffen",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nVW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos betroffen\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Brandgefahr. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMixAFBVV95cUxPZjh5Q1FPam00RnJhZG9sdVYtYldmRHNQQzd2M0NfUGJZS3FiaDdMVXBGOUdSVTV2MWhYd3VHMFNhd3JEYTR2ZklhT0JMMFFQTkZ5U0xpenlRakszM2g0YloyclU4YVNRbHo0NHlOMEM2X1lCdE9jZXJZcEZmZThBeXQtVzVRZFlVVmpBb3ZrRWxZUEU5cXdyaGZDRDZWZVk3dE1TRWRGVzZwd1hsa0JBdFhvMTNseHYwY1ZkWDJQa0hIUTNr?oc=5\nQuelle: Ruhr Nachrichten",
+    "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+  }
+}
