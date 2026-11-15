@@ -1,0 +1,48 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-15",
+  "editorial_type": "Technik-Erklärbeitrag, keine neue Testmeldung",
+  "headline": "Diesel-Partikelfilter: Warum Kurzstrecken die Regeneration erschweren können",
+  "illustration": "engine",
+  "caption": "Nur Kurzstrecke mit dem Diesel? Dein Partikelfilter braucht mehr als gute Absichten. 🚗⚙️\n\nDer Diesel-Partikelfilter sammelt Ruß. Bei der Regeneration wird dieser verbrannt. Häufige kurze Fahrten können den Vorgang beeinträchtigen, wenn die nötige Abgastemperatur nicht erreicht wird, erklärt der ADAC.\n\nWichtig: Ruß ist nicht Asche. Ascherückstände lassen sich durch Regeneration nicht beseitigen. Eine zusätzliche Fahrt löst deshalb nicht jedes Filterproblem.\n\nUnser Tipp: Bei einer Filter-Warnmeldung zuerst die Betriebsanleitung beachten und die Ursache bei Bedarf fachkundig abklären lassen. Ob eine Regenerationsfahrt vorgesehen ist und wie sie abläuft, hängt vom Fahrzeug und der Warnmeldung ab. Stopp-Anweisungen haben Vorrang.\n\nDacia beschreibt in seiner Duster-Anleitung ausdrücklich unterschiedliche Schritte je nach Warnzustand – keine Universalregel für alle Diesel.\n\nPasst ein Diesel zu deinem täglichen Streckenprofil?\n\nTechnik-Erklärbeitrag, keine neue Testmeldung.\nQuellen: ADAC (09.09.2025); Dacia Duster Online-Handbuch (Fahrzeugzeitraum 2024–2025, Veröffentlichungsdatum nicht ausgewiesen).\n\n#Diesel #Partikelfilter #Autotechnik #Kurzstrecke #TechMasterNews",
+  "slides": [
+    {
+      "title": "Kurzstrecke? Filter mitdenken.",
+      "text": "Erreicht das Abgas nicht die nötige Temperatur, kann die Regeneration des Diesel-Partikelfilters beeinträchtigt werden."
+    },
+    {
+      "title": "Ruß verbrennt. Asche bleibt.",
+      "text": "Regeneration beseitigt Ruß, aber keine Aschebeladung. Eine zusätzliche Fahrt löst deshalb nicht jedes Filterproblem."
+    },
+    {
+      "title": "Warnmeldung statt Faustregel.",
+      "text": "Betriebsanleitung beachten und Ursache bei Bedarf prüfen lassen. Regenerationsfahrt nur nach Fahrzeugvorgaben. Stopp-Anweisungen haben Vorrang."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADAC: Diesel-Partikelfilter – Funktion, Reinigung, Tausch",
+      "published": "2025-09-09",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/diesel-partikelfilter-reinigung/",
+      "supports": "Kurzstrecke kann Regeneration durch unzureichende Abgastemperatur beeinträchtigen; Rußabbrennen, Asche nicht regenerierbar; Ursache prüfen und Herstellervorgaben beachten."
+    },
+    {
+      "title": "Dacia Duster: Besonderheiten bei Fahrzeugen mit Dieselmotor",
+      "published": null,
+      "edition": "Auf der Seite genannter Fahrzeugzeitraum 13.01.2024 bis 14.09.2025, kein Veröffentlichungsdatum",
+      "url": "https://www.user-manual.dacia.com/de/content/duster/driving/besonderheiten-bei-fahrzeugen-mit-dieselmotor",
+      "supports": "Hersteller-Primärquelle: Filterwarnung mit modellspezifischer Regenerationsfahrt; bei anderen Warnzuständen Werkstatt bzw. Anhalten. Keine Übernahme von Drehzahl-/Zeitvorgaben als universelle Empfehlung."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Kolbenzeichnung; keine fremden Fotos, Logos oder Diagramme.",
+  "publication_blocker": "Individuelle Nutzerfreigabe fehlt. Medienupload zu Metricool nicht verifiziert."
+}
