@@ -1,0 +1,45 @@
+{
+  "status": "PENDING_REVIEW",
+  "selection": {
+    "score": 22,
+    "signals": [
+      "rückruf",
+      "brandgefahr"
+    ],
+    "alternatives": [
+      {
+        "title": "a-Airbag-Rückruf: Das müssen Sie jetzt tun",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2hTZTVuNDJTamc0S0lXaGViMHhUNW16dk9UQnYxbXJrZkwzTURlaEJFMmZyTk9aSWVnZlAtRU5lVC1WY1ZKYVFiRkthRExudjA3U25BOEgtN0Nlc2U3RHBNdXpPbm9UcXFpeEFnVEJpOGhjamZPZVFWWUh6VzBYNDNHR0tETVd6OVJDVWt2WDVfQ081RUM4?oc=5",
+        "publisher": "Auto Motor und Sport"
+      },
+      {
+        "title": "Rückruf wegen möglichem Antriebsverlust: Toyota C-HR muss in die Werkstatt",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdnlwVVJZYWxFZzRHRjlMOWozWTk2Uzg2ZnlxMTZzaGo3dXE5YXluZ0dCWENUNHhZMVBGWUFtUU9razhiNjhHVktZZ0F3OE5aRDdqOTRQLUM3Q3hOQy1HcTBoSHIzaE0tb2hoSlJIbjA3S0dqcVR4T0NDdnpYNTlxdG5UZS1xZEFzUzBadGJEZ3VMWFBaWmtoYnItTjRQRFVZbDZGN3RpV0UtVmx5UG9GOEk1ZC1ScGVqaHVaSGVVTVdpUEJ2LUVkNHNPYTE4akE?oc=5",
+        "publisher": "autoservicepraxis.de"
+      },
+      {
+        "title": "Ford Kuga Plug-in-Hybrid: Safety Gate weitet Rückruf 25SC4 auf weitere Länder aus",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2M2VktYRWNURzBzS0kwSG9vQ3FSZWZONW0tc1NldktObEVfNWZobVB4RnZROHRyTXRNX0FvUmhxN3VQanJfVVNIQUx1UW11TlJBNHAzZXBwOUV5YkYyZWNGejR6bUl6Y0tESGdQalZkLXRqUEZRQTRxTFo2ODRieVJKanBkRUNUUE9xR1hIa2k2OFhMVldGc2pyMlhWbFRsTHFneWJkM1FXZERuZ0M4ZGRRbk9xUUhzTXRUUlRLaUtZcldicndV?oc=5",
+        "publisher": "Anwalt.de"
+      },
+      {
+        "title": "Blaue HU-Plakette: Wer jetzt noch zur Hauptuntersuchung muss",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmh0MVRmT1pDdTBBSGlkYmotTmk5d3M2YkxRUm40cVV0a255RWJqUFRrVUZRT3NleEVnSXREWDlJRFVzYkZOWlB3Z3lKMnlTMUxHVVRRaWRUcWl6ZzFuUnQ1eEtwRVI1bzRpZm03VEdKUm01N1hSMmRQMjBSelA1cGRoZw?oc=5",
+        "publisher": "AutoScout24"
+      }
+    ]
+  },
+  "article": {
+    "title": "BMW-Rückrufe in den USA: Brandgefahr und mögliches Stromschlagrisiko",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdmdfVHFNYjVva2pNbVc2QWVzSzJ5bldLczQwTTBEX0hvV1Q0RVlLOVhYTFhJN1c5OUczMjEwMGFoNENDaHBmRWxfLUZSR0ZkaE9Xd2l0Slp4bDVDTzYwVkttRG5mZ3dKMk9xUFFjRTg3QlZhNkEtcG1GcGRPN1BFVV9nYUF3SWhSakZoVkxXUGJNazJfSXlWVmwtei1wcjlH?oc=5",
+    "summary": "BMW-Rückrufe in den USA: Brandgefahr und mögliches Stromschlagrisiko Tuningblog",
+    "published": "2026-11-13T21:14:10+00:00",
+    "publisher": "Tuningblog",
+    "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  "draft": {
+    "headline": "BMW-Rückrufe in den USA: Brandgefahr und mögliches Stromschlagrisiko",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nBMW-Rückrufe in den USA: Brandgefahr und mögliches Stromschlagrisiko\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Brandgefahr. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMioAFBVV95cUxOdmdfVHFNYjVva2pNbVc2QWVzSzJ5bldLczQwTTBEX0hvV1Q0RVlLOVhYTFhJN1c5OUczMjEwMGFoNENDaHBmRWxfLUZSR0ZkaE9Xd2l0Slp4bDVDTzYwVkttRG5mZ3dKMk9xUFFjRTg3QlZhNkEtcG1GcGRPN1BFVV9nYUF3SWhSakZoVkxXUGJNazJfSXlWVmwtei1wcjlH?oc=5\nQuelle: Tuningblog",
+    "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+  }
+}
