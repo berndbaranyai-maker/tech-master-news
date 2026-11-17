@@ -1,0 +1,46 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-17",
+  "headline": "100 Prozent geladen heißt nicht: Akku wie neu",
+  "editorial_type": "Technik-Erklärbeitrag; keine neue Testmeldung",
+  "caption": "100 Prozent geladen heißt nicht: Akku wie neu. 🔋🔎\n\nDie Ladeanzeige beschreibt den aktuellen Ladezustand. Der State of Health, kurz SoH, beschreibt dagegen den Gesundheitszustand der Batterie. Für die kapazitätsbezogene Bewertung geht es darum, wie viel der ursprünglichen Kapazität noch verfügbar ist.\n\nBeim gebrauchten E-Auto deshalb nicht nur auf Kilometerstand und Reichweitenanzeige schauen. Der ADAC empfiehlt, sich den Batteriezustand möglichst genau nachweisen zu lassen. TÜV NORD bietet dafür beispielsweise eine Zustandsbewertung auf Basis ausgelesener Fahrzeugdaten an.\n\nUnser Tipp: Einen aktuellen, nachvollziehbaren Prüfbericht anfordern und nach Prüfverfahren sowie Einordnung fragen. Ein einzelner Prozentwert ersetzt nicht die Prüfung des ganzen Fahrzeugs oder der Garantiebedingungen.\n\nWürdest du ein gebrauchtes E-Auto ohne Batteriecheck kaufen?\n\nTechnik-Erklärbeitrag, keine neue Testmeldung.\nQuellen: ADAC Gebrauchtwagen-Ratgeber (20.10.2026); TÜV NORD BatterieCheck (Veröffentlichungsdatum nicht ausgewiesen).\n\n#Elektromobilität #Gebrauchtwagen #Batteriecheck #Akkugesundheit #TechMasterNews",
+  "slides": [
+    {
+      "title": "100 % geladen. Akku wie neu?",
+      "text": "Die Ladeanzeige beschreibt den aktuellen Ladezustand. Sie ist kein Nachweis über die ursprüngliche Kapazität."
+    },
+    {
+      "title": "SoH: Wie gesund ist der Akku?",
+      "text": "Bei der kapazitätsbezogenen Bewertung zeigt der State of Health, wie viel der ursprünglichen Kapazität noch verfügbar ist."
+    },
+    {
+      "title": "Gebrauchtkauf? Bericht anfordern.",
+      "text": "Batteriezustand nachvollziehbar prüfen lassen. Nach Verfahren und Einordnung fragen. Ein Prozentwert ersetzt keinen vollständigen Fahrzeugcheck."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADAC: Gebrauchte Elektroautos kaufen",
+      "published": "2026-10-20",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/elektroauto/elektroautos-gebraucht-kaufen-2026/",
+      "supports": "Batteriezustand/SoH möglichst genau vom Verkäufer nachweisen lassen; Prozentwerte beziehen sich auf ursprüngliche Kapazität. Keine Alters-/Kilometergrenzwerte als universelle Anforderungen übernommen."
+    },
+    {
+      "title": "TÜV NORD: BatterieCheck für Privatkunden",
+      "published": null,
+      "url": "https://www.tuev-nord.de/de/dienstleistungen/pruefung-und-gutachten/onboard-car-diagnosis/fahrzeugdiagnose-fuer-privatkunden/batteriecheck-fuer-privatkunden/",
+      "supports": "Primärquelle des Prüfdienstleisters: Zustandsbewertung aus Diagnosedaten, SoH, nutzbare Kapazität und Prüfbericht. Kein eigener Test des beworbenen Verfahrens. Praktische Empfehlung zur nachvollziehbaren Prüfung ist redaktionelle Einordnung."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Batteriezeichnung; keine fremden Bilder oder Logos.",
+  "publication_blocker": "Individuelle Nutzerfreigabe fehlt. Medienupload zu Metricool nicht verifiziert."
+}
