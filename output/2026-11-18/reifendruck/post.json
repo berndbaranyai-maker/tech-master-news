@@ -1,0 +1,53 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-18",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag; keine neue Testmeldung",
+  "headline": "Kälte und Reifendruck: Kalt messen, Fahrzeugvorgaben beachten",
+  "illustration": "tread",
+  "caption": "Kälter draußen? Auch der Reifendruck verändert sich. 🛞❄️\n\nBei sinkender Temperatur kann der Druck im Reifen abnehmen. Continental empfiehlt deshalb regelmäßige Kontrollen – auch mit Reifendruckkontrollsystem.\n\nWichtig: An kalten Reifen messen und den Sollwert für dein Fahrzeug verwenden. Den findest du je nach Modell etwa im Türrahmen, an der Tankklappe oder in der Betriebsanleitung. Einen Bar-Wert für alle Autos gibt es nicht.\n\nAuch der ADAC rät zur regelmäßigen Kontrolle. In seinem Wintercheck-Ratgeber vom 03.11.2026 hebt er die Prüfung bei kalten Temperaturen besonders hervor.\n\nUnser Tipp: Die Kontrolle in die Winterroutine aufnehmen. Eine Druckwarnung nicht einfach zurücksetzen oder nur der Kälte zuschreiben, sondern den Druck und mögliche Ursachen prüfen lassen, wenn etwas auffällig ist.\n\nWann hast du zuletzt nachgemessen?\n\nSaisonaler Technik-Erklärbeitrag, keine neue Testmeldung.\nQuellen: Continental „Reifendruck im Winter“ (Datum nicht ausgewiesen); ADAC Reifendruck-Ratgeber (02.06.2025), Wintercheck (03.11.2026).\n\n#Autotechnik #Reifendruck #Wintercheck #Reifensicherheit #TechMasterNews",
+  "slides": [
+    {
+      "title": "Kälte verändert den Druck.",
+      "text": "Bei sinkender Temperatur kann der Reifendruck abnehmen. Regelmäßig prüfen – auch mit Reifendruckkontrollsystem."
+    },
+    {
+      "title": "Kalt messen. Sollwert nachsehen.",
+      "text": "Den Druck an kalten Reifen prüfen. Maßgeblich sind die Vorgaben für dein Fahrzeug. Es gibt keinen Bar-Wert für alle Autos."
+    },
+    {
+      "title": "Warnung nicht wegdrücken.",
+      "text": "Druckwarnungen prüfen statt einfach zurücksetzen. Auffälligen Druckverlust fachkundig abklären lassen. Wann hast du zuletzt nachgemessen?"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Continental: Reifendruck im Winter",
+      "published": null,
+      "url": "https://www.continental-reifen.de/tire-knowledge/tire-pressure-in-winter/",
+      "supports": "Temperaturabhängiger Druck, kalte Reifen messen, regelmäßige Kontrolle auch mit RDKS, Fahrzeugherstellerwerte beachten."
+    },
+    {
+      "title": "ADAC: Der richtige Reifendruck",
+      "published": "2025-06-02",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifendruck/",
+      "supports": "Regelmäßige Kontrolle, Fahrzeughersteller gibt Fülldruck vor. Keine universellen Bar-Werte übernommen."
+    },
+    {
+      "title": "ADAC Württemberg: Wintercheck",
+      "published": "2026-11-03",
+      "url": "https://www.adac.de/der-adac/regionalclubs/wuerttemberg/adac-auto-winterfit-machen-2026/",
+      "supports": "Saisonaler Anlass, Reifendruckkontrolle bei kalten Temperaturen. Praktischer Hinweis zur Prüfung von Warnungen ist redaktionelle Einordnung."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Profilzeichnung; keine Fremdfotos oder Logos.",
+  "publication_blocker": "Individuelle Nutzerfreigabe fehlt. Medienupload zu Metricool nicht verifiziert."
+}
