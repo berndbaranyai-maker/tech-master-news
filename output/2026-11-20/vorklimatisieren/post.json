@@ -1,0 +1,48 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-20",
+  "headline": "Vorklimatisieren am Ladekabel: Wärme vor der Abfahrt",
+  "editorial_type": "Saisonaler Erklärbeitrag, keine neue Testmeldung",
+  "caption": "Warm einsteigen – und den Fahrakku schonen? ❄️🔌\n\nEin kalter Innenraum braucht Heizenergie. Beim E-Auto geht die sonst auch von der Energie ab, die fürs Fahren verfügbar ist.\n\nHerstellerangabe: Volkswagen erklärt, dass Vorklimatisieren am Stromnetz den Energiebedarf aus dem Akku für die Innenraumheizung vor der Abfahrt reduzieren kann. Wie viel das bringt, hängt vom Fahrzeug und den Bedingungen ab.\n\nUnabhängiger Abgleich: Auch der ADAC empfiehlt in seiner Heizungsuntersuchung von 2022 das Vorheizen am Ladeanschluss. Wichtig: Das ist kein kostenloses Heizen – die Energie kommt aus dem Netz.\n\nUnser Praxis-Tipp: Wenn dein Auto es unterstützt, Abfahrtszeit und Vorklimatisierung einstellen und die Hinweise in der Betriebsanleitung beachten. Netzanschluss, Ladeleistung und Fahrzeugsteuerung beeinflussen das Ergebnis. Eine feste Zahl zusätzlicher Kilometer lässt sich daraus nicht ableiten.\n\nInnenraum vorheizen ist außerdem nicht automatisch dasselbe wie den Akku für einen Schnellladestopp vorzubereiten.\n\nNutzt du die Abfahrtszeit-Funktion – oder heizt du erst nach dem Losfahren?\n\nSaisonaler Technik-Erklärbeitrag, keine neue Testmeldung. Quellen: Volkswagen, 22.09.2026; ADAC, 16.12.2022. Keine eigenen Messwerte.\n\n#Elektromobilität #Vorklimatisieren #EAutoImWinter #Autotechnik #TechMasterNews",
+  "illustration": "battery",
+  "slides": [
+    {
+      "title": "Warm starten. Am Ladekabel.",
+      "text": "Innenraumheizung braucht Energie. Vorheizen am Stromnetz kann den Fahrakku entlasten. Die Wirkung hängt von Fahrzeug und Bedingungen ab."
+    },
+    {
+      "title": "Netzstrom statt Gratiswärme.",
+      "text": "Auch Vorheizen verbraucht Strom. Es kann den Energiebedarf aus dem Akku vor der Abfahrt reduzieren. Eine feste Kilometer-Ersparnis gibt es nicht."
+    },
+    {
+      "title": "Abfahrtszeit einstellen.",
+      "text": "Falls unterstützt: Vorklimatisierung nach Betriebsanleitung nutzen. Innenraum vorheizen ist nicht automatisch Akku-Vorbereitung fürs Schnellladen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Volkswagen: Reichweite im Winter",
+      "published": "2026-09-22",
+      "url": "https://www.volkswagen.de/de/elektromobilitaet/reichweite/reichweite-im-winter.html",
+      "supports": "Herstellerinformation: Vorklimatisierung am Netz kann Energiebedarf aus der Batterie für Innenraumheizung vor Abfahrt reduzieren, bedingungsabhängig."
+    },
+    {
+      "title": "ADAC: Elektroautos heizen im Winter",
+      "published": "2022-12-16",
+      "url": "https://presse.adac.de/meldungen/adac-ev/technik/elektroautos-heizen-im-winter.html",
+      "supports": "Unabhängige Untersuchung als historischer Hintergrund: Heizen braucht Energie, Vorheizen am Ladeanschluss empfohlen. Keine alten Modellwerte als aktuelle Messwerte übernommen."
+    }
+  ],
+  "editorial_notes": "Keine pauschale Netzstromgarantie: Einschränkungen durch Netzanschluss, Ladeleistung und Fahrzeugsteuerung redaktionell klargestellt. Abgrenzung Innenraumheizung/Schnelllade-Akkuvorbereitung ohne Funktionsversprechen.",
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und selbst gezeichnete schematische Batterie, keine Fremdmedien.",
+  "publication_blocker": "Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool unverifiziert."
+}
