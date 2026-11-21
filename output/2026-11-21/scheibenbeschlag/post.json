@@ -1,0 +1,48 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-21",
+  "headline": "Beschlagene Scheiben: Wärme, Luftstrom und Entfeuchtung",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag",
+  "illustration": "light",
+  "caption": "Scheibe dicht? Wärme allein löst nicht jedes Feuchtigkeitsproblem. 🌫️💨\n\nWarme, feuchte Innenraumluft kann an kalten Scheiben kondensieren. Nasse Jacken und Fußmatten liefern zusätzliche Feuchtigkeit.\n\nDer ADAC empfiehlt: Warmen, kräftigen Luftstrom auf die Frontscheibe richten – bei entsprechender Ausstattung hilft die Defrost-Funktion. Auch das Verbraucherportal Hessen empfiehlt die Kombination aus Heizen und Lüften.\n\nDie Klimaanlage kann die Luft zusätzlich entfeuchten, sofern ihr Kühlbetrieb bei der Außentemperatur verfügbar ist. Gerade bei Kälte gelten fahrzeugabhängige Grenzen: Ein leuchtendes A/C-Symbol garantiert nicht, dass der Kompressor arbeitet.\n\nUnser Praxis-Tipp: Defrost nach Betriebsanleitung nutzen, nasse Gegenstände herausnehmen und die Scheiben innen sauber halten. Dauerhafte Umluft beseitigt die Feuchtigkeit im Innenraum nicht durch Luftaustausch.\n\nErst mit freier Sicht losfahren. Kommt der Beschlag ständig wieder, lohnt sich die Suche nach der Feuchtigkeitsquelle.\n\nWas hilft bei deinem Auto am schnellsten gegen beschlagene Scheiben?\n\nSaisonaler Technik-Erklärbeitrag, keine eigenen Messwerte. Quellen: ADAC, 12.11.2026; VerbraucherFenster Hessen, Stand Oktober 2026.\n\n#Autotechnik #Scheibenbeschlag #Klimaanlage #Wintercheck #TechMasterNews",
+  "slides": [
+    {
+      "title": "Scheibe dicht? Luft gezielt lenken.",
+      "text": "Warme, feuchte Luft kondensiert an kalten Scheiben. Kräftigen warmen Luftstrom auf die Frontscheibe richten; Defrost nach Betriebsanleitung nutzen."
+    },
+    {
+      "title": "A/C hilft – mit Grenzen.",
+      "text": "Die Klimaanlage kann Luft entfeuchten. Bei Kälte ist ihr Kühlbetrieb fahrzeugabhängig begrenzt. Die A/C-Anzeige allein garantiert keine Entfeuchtung."
+    },
+    {
+      "title": "Feuchtigkeit an der Quelle stoppen.",
+      "text": "Nasse Gegenstände herausnehmen, Scheiben innen sauber halten. Erst mit freier Sicht starten. Kommt der Beschlag immer wieder: Ursache prüfen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADAC: Beschlagene Autoscheiben",
+      "published": "2026-11-12",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/beschlagene-autoscheiben/",
+      "supports": "Kondensation, Feuchtigkeitseintrag, warmer Luftstrom und Defrost, Entfeuchtung durch A/C mit Kältegrenze, Umluft und Reinigung."
+    },
+    {
+      "title": "VerbraucherFenster Hessen: Beschlagene Autoscheiben im Winter",
+      "published": "2026-10",
+      "url": "https://verbraucherfenster.hessen.de/nachhaltigkeit/mobilitaet/beschlagene-autoscheiben-im-winter-tipps-fuer-klare-sicht",
+      "supports": "Behördennahes Verbraucherportal als Abgleich: Kondensation, Heizen und Luftstrom zur Scheibe, A/C-Entfeuchtung, nasse Gegenstände vermeiden. Datum nur monatsgenau angegeben. Hausmittel und pauschale Filterintervalle nicht übernommen."
+    }
+  ],
+  "editorial_notes": "Keine pauschale Temperaturgrenze über alle Klimasysteme übertragen. A/C-Anzeige ist kein Nachweis des Kompressorbetriebs; Betriebsanleitung maßgeblich. Praxistipp und Sichtkontrolle als eigene Einordnung.",
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Liniengrafik; keine fremden Fotos oder Logos.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool unverifiziert."
+}
