@@ -1,0 +1,45 @@
+{
+  "status": "PENDING_REVIEW",
+  "selection": {
+    "score": 22,
+    "signals": [
+      "rückruf",
+      "brandgefahr"
+    ],
+    "alternatives": [
+      {
+        "title": "Airbags können explodieren: Rückruf bei japanischen Autoherstellern",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0hoYlJWbHNmT0F2QTYzVnUzcEZva05RZzU1cnhZMkM5NFVfdFdNcWZOVzhLUGkyQmhyRjVOekJqd3NfWWRXb3NjSXdvYWhVanBya1U0MzhLY3pVMC1lWGhJRGJENmdvaW0tSVRMM3VWaXNBR2N2Xy1GM3BNd21HYnZxSTZCZWdwQ3Vudy1fZFB3ZlhXamJhdHJjRmJOczZQZDlUazd6d2h3dUxWTmJReXdxSQ?oc=5",
+        "publisher": "T-Online"
+      },
+      {
+        "title": "Tüv-Bilanz in Kleve: Mehr als jedes dritte Fahrzeug fällt in der Hauptuntersuchung durch",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV9nVUxLMGMtR011UGUwUVhENHdTTXNnNVVmcjJUVVQ4UU9kdmlhMi0td1d4eUs3b3AzbEpMUWNhbFJtRHEteDUyVWhLSHZnZjhqUjJ1MVJHUDNTQmNuZzRnMGQ4Y2NpMVBkMWloc2RackN5ZjQ3X3NseEJTQUhVY3ZXbEhPamJDdnpROUNwUzBvUXI2TWdNeEVUendybC16WlNhYXZkRjV1LVhBNkV1LXFDdXU?oc=5",
+        "publisher": "RP Online"
+      },
+      {
+        "title": "Toyota Motor-Aktie: Rückruf betrifft 314.029 US-Fahrzeuge",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVXJESzVVOHg0Z2Z4VVo0OTZpVEhKZU5KSTFsQzJaNExHOUlMZDU0R2M4N2xva0FoRXNDcXhTazZsVTZnRVIxTHB6N0VlQ2FIaUdPTGtzeHJpWFY5cUpkLUZNTWVVczhTNnJ4ZDl0RlJTdThPenNzMDkzaG42cVEza3BBM1pCNHp2QmRIdUY3dldiZC1meENSSjloUDAzWWJSMTY0a2ZJMnlhSFM0eGxiT3Q3MzNIZUFkZUdZUg?oc=5",
+        "publisher": "ad-hoc-news.de"
+      },
+      {
+        "title": "Nicht der Preis: Was E-Autos laut 29.500 Fahrern am stärksten ausbremst",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRWkJ3R195QWZleTFGcGcwVWF4UHlkMDdBMm5yTGlDV3FQb3BVTDd1bE9IMk9Zc2RhN3p5VE1HZU9mdjVYOUpNQ0tuaWpEbEFzYTRwT2hiV1Q3QnRVLUhBaWM0cGhzalBqNHdleVZqVktiUW9jQld2VU1uV1BUQjg?oc=5",
+        "publisher": "Elektroauto-News"
+      }
+    ]
+  },
+  "article": {
+    "title": "VW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos weltweit betroffen",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN1ZNR0tFMzlOTGxUYTJuX0V6cExVRi10TXdQNkVIeWl4LTRSbGJWTmVyY1BvU1FZN1VHWDczdEV6YmEyMEFUZ3psaTQwVTZhLVZDZzlqNEczanBQNWhiVnllRndHYkM4a09oNjItYWtnWFYzNGxERnhDUXV1MEJDNFhlM0dJS0dYclo2SVNubUtIM1hSWTNXUjVTdU5aVGFsUTdKdm92ZHhhRzFNLVhDaDRQdWhTMnRuMGRUbjdBR0RCcHhxeUxENzFfX0dvRzg?oc=5",
+    "summary": "VW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos weltweit betroffen Ruhr Nachrichten",
+    "published": "2026-11-21T07:20:00+00:00",
+    "publisher": "Ruhr Nachrichten",
+    "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  "draft": {
+    "headline": "VW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos weltweit betroffen",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nVW- und Cupra-Rückruf wegen Brandgefahr: Mehr als 70.000 Autos weltweit betroffen\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Brandgefahr. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMizwFBVV95cUxQN1ZNR0tFMzlOTGxUYTJuX0V6cExVRi10TXdQNkVIeWl4LTRSbGJWTmVyY1BvU1FZN1VHWDczdEV6YmEyMEFUZ3psaTQwVTZhLVZDZzlqNEczanBQNWhiVnllRndHYkM4a09oNjItYWtnWFYzNGxERnhDUXV1MEJDNFhlM0dJS0dYclo2SVNubUtIM1hSWTNXUjVTdU5aVGFsUTdKdm92ZHhhRzFNLVhDaDRQdWhTMnRuMGRUbjdBR0RCcHhxeUxENzFfX0dvRzg?oc=5\nQuelle: Ruhr Nachrichten",
+    "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+  }
+}
