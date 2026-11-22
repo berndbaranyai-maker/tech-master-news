@@ -1,0 +1,48 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-22",
+  "headline": "Drehmoment: Die größte Nm-Zahl entscheidet nicht allein",
+  "editorial_type": "Zeitloser Technik-Erklärbeitrag; keine aktuelle Testmeldung",
+  "illustration": "engine",
+  "caption": "Mehr Newtonmeter = automatisch mehr Durchzug? So einfach ist es nicht. ⚙️🚗\n\nDrehmoment beschreibt die Drehwirkung einer Kraft und wird in Newtonmetern (Nm) angegeben. Beim Motor ist wichtig, bei welchen Drehzahlen es zur Verfügung steht – nicht nur, wie hoch der Spitzenwert ist.\n\nDas SEAT-Techniklexikon erklärt: Ein breites Drehmomentangebot schon bei niedrigen Drehzahlen kann eine schaltarme Fahrweise ermöglichen. Die Übersetzung des Getriebes spielt bei der Umsetzung in Antriebskraft mit hinein.\n\nDer unabhängige Abgleich beim ADAC: Auch die reine PS- oder kW-Zahl beschreibt die Fahrleistungen nicht ausreichend. Der Club misst deshalb unter anderem den Zwischenspurt von 60 auf 100 km/h.\n\nUnser Tipp beim Autovergleich: Drehmomentverlauf, Fahrzeuggewicht und gemessene Fahrleistungen gemeinsam ansehen. Eine Probefahrt zeigt außerdem, wie Motor und Getriebe zu deinem Alltag passen. Ein einzelner Spitzenwert ersetzt diesen Vergleich nicht.\n\nWas zählt für dich mehr: entspanntes Beschleunigen ohne Zurückschalten oder maximale Leistung?\n\nTechnik-Erklärbeitrag, keine neue Testmeldung und keine eigenen Messwerte. Quellen: SEAT Techniklexikon (ohne Veröffentlichungsdatum); ADAC, 16.04.2026.\n\n#Autotechnik #Drehmoment #Motorentechnik #Autowissen #TechMasterNews",
+  "slides": [
+    {
+      "title": "Mehr Nm. Immer mehr Durchzug?",
+      "text": "Drehmoment ist eine Drehwirkung, gemessen in Newtonmetern. Wichtig ist auch, bei welchen Drehzahlen es anliegt."
+    },
+    {
+      "title": "Der Verlauf zählt mit.",
+      "text": "Ein breites Drehmomentangebot kann schaltarmes Fahren ermöglichen. Doch Getriebeübersetzung und Fahrzeuggewicht beeinflussen das Ergebnis."
+    },
+    {
+      "title": "Vergleiche das ganze Auto.",
+      "text": "Unser Tipp: Drehmomentverlauf und gemessene Fahrleistungen gemeinsam ansehen. Der ADAC misst unter anderem den Zwischenspurt von 60 auf 100 km/h."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SEAT Techniklexikon: Drehmoment",
+      "published": null,
+      "url": "https://www.seat.de/service-zubehoer/technik-lexikon/d/drehmoment",
+      "supports": "Definition und Nm-Einheit, Drehzahlbereich, breites Drehmomentangebot und schaltarme Fahrweise, Umsetzung durch Getriebe. Keine Werbeaussagen zu einzelnen SEAT-Modellen übernommen."
+    },
+    {
+      "title": "ADAC: Wie viel PS braucht ein Auto?",
+      "published": "2026-04-16",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/autotest/schnellste-beschleunigung-auto/",
+      "supports": "Unabhängiger Abgleich: Drehmomentverlauf, Gewicht, Einsatzzweck, begrenzte Aussage einzelner Leistungszahlen; gemessener Zwischenspurt 60–100 km/h als Testkriterium. Keine Modellmesswerte übernommen."
+    }
+  ],
+  "editorial_notes": "Probefahrt und Kombination mehrerer Vergleichskriterien sind eigene redaktionelle Einordnung. Keine Aussage, dass hohes Drehmoment allein Effizienz oder Sicherheit garantiert.",
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Motorzeichnung; keine Fremdfotos, Logos oder kopierten Diagramme.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt. Öffentlicher Medienupload zu Metricool nicht verifiziert."
+}
