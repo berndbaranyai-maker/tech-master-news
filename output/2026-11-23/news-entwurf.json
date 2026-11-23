@@ -1,0 +1,45 @@
+{
+  "status": "PENDING_REVIEW",
+  "selection": {
+    "score": 24,
+    "signals": [
+      "rückruf",
+      "brandgefahr"
+    ],
+    "alternatives": [
+      {
+        "title": "Rückruf wegen gefährlicher Takata-Airbags Tausende Opel- und Škoda-Fahrzeuge betroffen",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOXQ0NXBWcXhZeldzeEw1UmthNTZDUmJXRm15Q3RZdWI3dTJsLWFYNXQ1RmFKWXNiMktNdFBVN3JLUzNfRjRURXBpWFpIejlfNnZ5ckx0MGN3U2hoTW1tMHBPcHYwVHhYSlRKOFhROVR1NjREeTZ2NkdONndDWURLMlNBUHhlQXFxaUlLczNxR2MwS1phRjhIVnJGcUFmdjBMSERlSklPRmhRQnJmMm5PYmtrTTBOUlY0Rkt5cjZ1NDY0b0VvNXk3QmQzU3FGckpPeFN1YVdzT0ZtWnYyMU53ZUdVZw?oc=5",
+        "publisher": "Ruhr Nachrichten"
+      },
+      {
+        "title": "Tüv-Bilanz in Kleve: Mehr als jedes dritte Fahrzeug fällt in der Hauptuntersuchung durch",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV9nVUxLMGMtR011UGUwUVhENHdTTXNnNVVmcjJUVVQ4UU9kdmlhMi0td1d4eUs3b3AzbEpMUWNhbFJtRHEteDUyVWhLSHZnZjhqUjJ1MVJHUDNTQmNuZzRnMGQ4Y2NpMVBkMWloc2RackN5ZjQ3X3NseEJTQUhVY3ZXbEhPamJDdnpROUNwUzBvUXI2TWdNeEVUendybC16WlNhYXZkRjV1LVhBNkV1LXFDdXU?oc=5",
+        "publisher": "RP Online"
+      },
+      {
+        "title": "Ram 1500 Classic: Rückruf wegen fehlerhafter ABS-Software",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNczBYZlBYUllZdzY1ODFDRVVCekd4UGl6THE5Z0lYSzl1OVV6NjY2WlVKb1FxYUhOb1RFbFhVYzh1NzJZTGc3RjRFVzlLa1J0T1dheUFHeHlMd2k3dkQ3dDJqNVgxY2hBY3lnMUdnZ2Q3SXRZclNJWUVTX1lyNS1jNkRUOHNRaXpSV3ZlMw?oc=5",
+        "publisher": "Tuningblog"
+      },
+      {
+        "title": "E-Lkw in Europa: Warum die Hersteller bremsen und das ICCT optimistisch bleibt",
+        "url": "https://www.electrive.net/2026/11/22/e-lkw-in-europa-warum-die-hersteller-bremsen-und-das-icct-optimistisch-bleibt/",
+        "publisher": "electrive.net"
+      }
+    ]
+  },
+  "article": {
+    "title": "Renault Zoe: Drei Rückrufe wegen Brandgefahr an der Hochvoltbatterie",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oaHNOTXdXaklYc3VGOGJpYS1FbHRoTE5jbXVwbDlQV0lxbm5GVEdjc2JWWEFfSjVpRWdJNlVSenNUVEZ5QU5RRXBTb1B2UVZlMlVVUnFicDc?oc=5",
+    "summary": "Renault Zoe: Drei Rückrufe wegen Brandgefahr an der Hochvoltbatterie Presseportal",
+    "published": "2026-11-22T08:00:15+00:00",
+    "publisher": "Presseportal",
+    "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  "draft": {
+    "headline": "Renault Zoe: Drei Rückrufe wegen Brandgefahr an der Hochvoltbatterie",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nRenault Zoe: Drei Rückrufe wegen Brandgefahr an der Hochvoltbatterie\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Brandgefahr. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oaHNOTXdXaklYc3VGOGJpYS1FbHRoTE5jbXVwbDlQV0lxbm5GVEdjc2JWWEFfSjVpRWdJNlVSenNUVEZ5QU5RRXBTb1B2UVZlMlVVUnFicDc?oc=5\nQuelle: Presseportal",
+    "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+  }
+}
