@@ -1,0 +1,48 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-23",
+  "headline": "E10 und Oktanzahl: Zwei Angaben getrennt prüfen",
+  "editorial_type": "Technik-Erklärbeitrag; keine neue Testmeldung",
+  "illustration": "engine",
+  "caption": "E10 und 95 Oktan: zwei Angaben, zwei verschiedene Fragen. ⛽🔎\n\nE10 bedeutet: Der Benzinkraftstoff darf bis zu zehn Prozent Ethanol enthalten. Die Kennzeichnung sagt nicht, welche Oktanzahl dein Motor benötigt.\n\nDeshalb sind beim Tanken zwei Dinge zu prüfen: Ist das Fahrzeug für E10 freigegeben? Und erfüllt der gewählte Kraftstoff die vorgeschriebene Oktanzahl?\n\nHerstellerhinweis: Audi unterscheidet in seinen E10-FAQ ausdrücklich zwischen Ethanol-Verträglichkeit und ROZ-Vorgaben. Eine E10-Freigabe ersetzt die Kraftstoffvorgaben der Betriebsanleitung nicht.\n\nUnabhängiger Abgleich: Der ADAC empfiehlt für die E10-Prüfung Tankdeckel, Betriebsanleitung, Herstellerinformation oder die Verträglichkeitsliste der DAT.\n\nUnser Praxis-Tipp: Vor dem nächsten Tanken beide Angaben nachsehen. Bei Unklarheiten für das konkrete Modell beim Hersteller nachfragen – besonders bei älteren Fahrzeugen.\n\nHast du die E10-Freigabe deines Autos geprüft oder tankst du aus Gewohnheit?\n\nTechnik-Erklärbeitrag, keine neue Testmeldung und keine eigenen Messwerte. Quellen: Audi Technik-FAQ (ohne Veröffentlichungsdatum); ADAC, 06.11.2026.\n\n#Autotechnik #E10 #Benzin #Motorentechnik #TechMasterNews",
+  "slides": [
+    {
+      "title": "E10 ist keine Oktanzahl.",
+      "text": "E10 kennzeichnet Benzin mit bis zu zehn Prozent Ethanol. Welche Oktanzahl dein Motor braucht, ist eine andere Angabe."
+    },
+    {
+      "title": "Zwei Fragen vor dem Tanken.",
+      "text": "Ist dein Fahrzeug E10-verträglich? Erfüllt der Kraftstoff die vorgeschriebene Oktanzahl? Beides muss zu den Herstellerangaben passen."
+    },
+    {
+      "title": "Nachsehen statt vermuten.",
+      "text": "Unser Tipp: Tankdeckel und Betriebsanleitung prüfen. Bei unklarer E10-Freigabe Herstellerinformation oder DAT-Liste nutzen. Was tankst du aus Gewohnheit?"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Audi Deutschland: FAQ Technik & Service, E10 Kraftstoff",
+      "published": null,
+      "url": "https://www.audi.de/de/kundenservice/haeufige-fragen/technik-und-service/",
+      "supports": "Hersteller-Primärquelle: E10-Freigaben mit Ausnahmen und Betriebsanleitung; gesonderte FAQ zur ROZ95/98. Keine pauschale Audi-Freigabe und keine Übertragung auf andere Hersteller."
+    },
+    {
+      "title": "ADAC: Darf mein Auto Super E10 tanken?",
+      "published": "2026-11-06",
+      "url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/e10-tanken/",
+      "supports": "Unabhängiger Abgleich: maximal zehn Prozent Ethanol, Freigabe prüfen über Tankdeckel, Anleitung, DAT oder Hersteller. Keine Verbrauchs-, Preis- oder Klimazahlen übernommen."
+    }
+  ],
+  "editorial_notes": "Eigene Einordnung: Ethanol-Verträglichkeit und Oktanzahl als getrennte Prüfpunkte. E10-Kennzeichnung nicht mit genereller ROZ95-Festlegung gleichgesetzt. Keine Modellfreigabe behauptet.",
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Motorzeichnung; keine fremden Fotos, Markenlogos oder Diagramme.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool nicht verifiziert."
+}
