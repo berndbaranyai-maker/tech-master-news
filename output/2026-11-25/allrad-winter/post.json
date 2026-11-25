@@ -1,0 +1,54 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-25",
+  "headline": "Allrad im Winter: Vortrieb ist kein Bremswegversprechen",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag; keine neue Testmeldung",
+  "illustration": "tread",
+  "caption": "Allrad zieht dich den Schneeberg hoch. Aber wie kommst du wieder zum Stehen? ❄️🚗\n\nVier angetriebene Räder können beim Anfahren auf rutschigem Untergrund helfen. Daraus folgt aber nicht automatisch ein kürzerer Bremsweg.\n\nHerstellerhinweise: Continental betont, dass die Wirkung des Allradantriebs von der Kraftübertragung durch die Reifen abhängt. Auch Subaru warnt im eigenen Magazin davor, den guten Vortrieb mit einem Vorteil beim Bremsen gleichzusetzen.\n\nUnabhängiger Abgleich: Der ADAC empfiehlt im Winter passende Bereifung, angepasste Geschwindigkeit und genügend Abstand – auch moderne Traktionskontrolle ersetzt behutsames Gasgeben nicht.\n\nUnser Praxis-Tipp: Lass dich von einem mühelosen Start nicht zu höherem Tempo verleiten. Plane Bremsweg und Abstand nach den Straßenverhältnissen, nicht nach dem AWD-Schriftzug am Heck.\n\nFährst du im Winter mit Front-, Heck- oder Allradantrieb?\n\nSaisonaler Technik-Erklärbeitrag, keine eigenen Bremsmessungen. Quellen: Continental 4x4-Reifen und Subaru DRIVE (jeweils ohne Veröffentlichungsdatum); ADAC, 17.11.2026.\n\n#Allrad #Autotechnik #Winterfahren #Fahrsicherheit #TechMasterNews",
+  "slides": [
+    {
+      "title": "Allrad hilft beim Losfahren.",
+      "text": "Vier angetriebene Räder können auf rutschigem Untergrund den Vortrieb verbessern. Entscheidend bleibt, was die Reifen übertragen können."
+    },
+    {
+      "title": "Vortrieb ist kein Bremsweg.",
+      "text": "Ein müheloser Start bedeutet nicht automatisch einen kurzen Bremsweg. Allrad ersetzt weder passende Reifen noch angepasstes Tempo."
+    },
+    {
+      "title": "Abstand nach Wetter wählen.",
+      "text": "Unser Tipp: Nicht vom guten Anfahren täuschen lassen. Tempo und Abstand an die Straßenverhältnisse anpassen. Welche Antriebsart fährst du?"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Continental: 4x4-Reifen",
+      "published": null,
+      "url": "https://www.continental-reifen.de/products/car/discover/by-vehicle-type/4x4/",
+      "supports": "Hersteller-Primärquelle: erhöhte Traktion und Abhängigkeit der Allradwirkung von Kraftübertragung durch Reifen."
+    },
+    {
+      "title": "Subaru DRIVE: Filmreifes Wintervergnügen",
+      "published": null,
+      "url": "https://subaru-drive.de/story/filmreifes-wintervergnuegen",
+      "supports": "Herstellerhinweis zu Allrad-Vortrieb und Grenzen beim Bremsen sowie Reifenwahl. Werbeversprechen und pauschal identische Bremsleistung nicht übernommen."
+    },
+    {
+      "title": "ADAC: Autofahren im Winter",
+      "published": "2026-11-17",
+      "url": "https://www.adac.de/verkehr/verkehrssicherheit/wetter/fahren-im-winter/",
+      "supports": "Unabhängiger Abgleich zu Bereifung, angepasstem Tempo, Abstand und behutsamem Gasgeben trotz Traktionskontrolle. Keine pauschalen Bremswegzahlen übernommen."
+    }
+  ],
+  "editorial_notes": "Kein Testvergleich von Allrad und Zweiradantrieb. Aussage bewusst: kein automatischer kürzerer Bremsweg; keine pauschale Gleichheit aller Bremswege. Praxistipp eigene Einordnung.",
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Profilzeichnung; keine Fremdfotos, Logos oder Messdiagramme.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool unverifiziert."
+}
