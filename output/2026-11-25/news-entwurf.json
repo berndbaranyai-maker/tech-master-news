@@ -1,0 +1,45 @@
+{
+  "status": "PENDING_REVIEW",
+  "selection": {
+    "score": 21,
+    "signals": [
+      "rückruf",
+      "airbag"
+    ],
+    "alternatives": [
+      {
+        "title": "PACCAR-Aktie: Rückruf betrifft 6.185 Lkw wegen Bremsrisiko",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZzJDd3ZNUXBXb3B0Nm5rTVZyM0o3T2pYLWdmMU9wMnFSaU5IRUhWWDY4NHo5QnBjZHdra0JFbmZ6WEw0bWx5VnZsa0wzdlltM0JKVWZIaFBwakFwS1ZZZlRLeXJOMEZDZEVFYWY4RTdtVy1BeG1zYUVDTTFlU0cwbnZDLWFmRTBVU0t5Nl9QeU1mdDlva0tLOUdUM2RHTWlzeDllbW1QcUdRUkpESTJ2ZlJDcUx0Q0lJT1N1eGl3?oc=5",
+        "publisher": "ad-hoc-news.de"
+      },
+      {
+        "title": "Ford-Rückruf: 2.360 Fahrzeuge könnten betroffen sein",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YalFwM2xMRDRqaU9iNkFaOUQ4UHVXaDJKemVHVVBBOEZ2MmpBWjU2YlNHdkI0RWRsX1c5bG8yOE1QbUk4ZnpEOExKY1I3bXpqWkNkWENIWWNmM3ZGSFU0dzMwd0dTLUJyNlZNWjl6SVFSZ2NXeEE?oc=5",
+        "publisher": "Netz Trends"
+      },
+      {
+        "title": "Brandgefahr bei E-Autos und Hybriden im Fokus: Audi brennt beim Laden in Ditzingen",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41empWUWdocnNPYzRTSjk3OGN2R0FqR1hiNld6SmdnVVlkWUdia2Y1aC1SaHNyTWF1anoyeERzdUl4V3hCbTVwR0k5ZnNlUlptR3ZMVkluMWU?oc=5",
+        "publisher": "Presseportal"
+      },
+      {
+        "title": "Microsoft warnt vor mehr IT-Ausfällen durch KI und Softwarefehler",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xdS1QR19QRHV4UkFJaTduLXFTUGNIT1lUSk1yRHpJeWNaQXU3MHB2aU96R05XVmdIQnBLbTBvS1p4NVNtYmdiSmJJTFFYblhPMG5LREFWWGNWM0dmN3g2TXdGYlV0eWxqUHc?oc=5",
+        "publisher": "SuaraGarut.ID"
+      }
+    ]
+  },
+  "article": {
+    "title": "Rückruf wegen gefährlicher Takata-Airbags Tausende Opel- und Škoda-Fahrzeuge betroffen",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOXQ0NXBWcXhZeldzeEw1UmthNTZDUmJXRm15Q3RZdWI3dTJsLWFYNXQ1RmFKWXNiMktNdFBVN3JLUzNfRjRURXBpWFpIejlfNnZ5ckx0MGN3U2hoTW1tMHBPcHYwVHhYSlRKOFhROVR1NjREeTZ2NkdONndDWURLMlNBUHhlQXFxaUlLczNxR2MwS1phRjhIVnJGcUFmdjBMSERlSklPRmhRQnJmMm5PYmtrTTBOUlY0Rkt5cjZ1NDY0b0VvNXk3QmQzU3FGckpPeFN1YVdzT0ZtWnYyMU53ZUdVZw?oc=5",
+    "summary": "Rückruf wegen gefährlicher Takata-Airbags Tausende Opel- und Škoda-Fahrzeuge betroffen Ruhr Nachrichten",
+    "published": "2026-11-24T04:50:00+00:00",
+    "publisher": "Ruhr Nachrichten",
+    "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  "draft": {
+    "headline": "Rückruf wegen gefährlicher Takata-Airbags Tausende Opel- und Škoda-Fahrzeuge betroffen",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nRückruf wegen gefährlicher Takata-Airbags Tausende Opel- und Škoda-Fahrzeuge betroffen\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Airbag. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOXQ0NXBWcXhZeldzeEw1UmthNTZDUmJXRm15Q3RZdWI3dTJsLWFYNXQ1RmFKWXNiMktNdFBVN3JLUzNfRjRURXBpWFpIejlfNnZ5ckx0MGN3U2hoTW1tMHBPcHYwVHhYSlRKOFhROVR1NjREeTZ2NkdONndDWURLMlNBUHhlQXFxaUlLczNxR2MwS1phRjhIVnJGcUFmdjBMSERlSklPRmhRQnJmMm5PYmtrTTBOUlY0Rkt5cjZ1NDY0b0VvNXk3QmQzU3FGckpPeFN1YVdzT0ZtWnYyMU53ZUdVZw?oc=5\nQuelle: Ruhr Nachrichten",
+    "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+  }
+}
