@@ -1,0 +1,48 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-27",
+  "headline": "AC-Laden: 22-kW-Säule heißt nicht 22 kW im Auto",
+  "editorial_type": "Technik-Erklärbeitrag; keine aktuelle Testmeldung",
+  "illustration": "battery",
+  "caption": "22 kW an der Säule. Nur 11 kW im Auto. Muss da etwas kaputt sein? 🔌🚗\n\nNicht unbedingt: Beim AC-Laden wird Wechselstrom erst im Fahrzeug in Gleichstrom umgewandelt. Das erklärt Volkswagen in seiner Übersicht der Ladearten.\n\nWie viel Leistung das Auto dabei verarbeiten kann, begrenzt sein Bordladegerät. Der ADAC weist darauf hin, dass viele E-Autos an einer 22-kW-AC-Säule nur 11 kW nutzen können.\n\nEinfaches Beispiel, kein Messwert: Hat dein Auto maximal 11 kW AC-Ladeleistung, macht eine 22-kW-Säule daraus kein 22-kW-Auto. Die tatsächlich erreichte Leistung kann auch darunter liegen.\n\nUnser Praxis-Tipp vor dem Wallbox- oder Kabelkauf: Die AC-Ladeleistung deiner konkreten Fahrzeugausstattung prüfen. Auch Ladestation und Kabel müssen dazu passen. Eine hohe DC-Schnellladeleistung im Prospekt sagt nicht, wie schnell das Auto mit Wechselstrom lädt.\n\nKennst du die maximale AC-Ladeleistung deines Autos?\n\nTechnik-Erklärbeitrag, keine neue Testmeldung und keine eigenen Messwerte. Quellen: Volkswagen Nutzfahrzeuge (ohne Veröffentlichungsdatum); ADAC, 07.08.2025.\n\n#Elektromobilität #ACLaden #Wallbox #Ladetechnik #TechMasterNews",
+  "slides": [
+    {
+      "title": "22-kW-Säule. 11-kW-Auto?",
+      "text": "Beim AC-Laden begrenzt auch das Bordladegerät die Leistung. Eine stärkere Säule hebt das AC-Limit des Autos nicht an."
+    },
+    {
+      "title": "Die Umwandlung sitzt im Auto.",
+      "text": "Wechselstrom wird beim AC-Laden im Fahrzeug in Gleichstrom umgewandelt. Beim DC-Laden geschieht das außerhalb des Autos."
+    },
+    {
+      "title": "AC-Wert vor dem Kauf prüfen.",
+      "text": "Unser Tipp: Fahrzeugausstattung, Ladestation und Kabel abgleichen. DC-Schnellladeleistung ist keine AC-Ladeleistung. Kennst du dein AC-Limit?"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Volkswagen Nutzfahrzeuge: Lade- und Steckerarten",
+      "published": null,
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladeloesungen-gewerbekunden.html/__layer/layers/elektromobilit_t/ladeloesungen/lade--und-steckerarten/master.layer",
+      "supports": "Hersteller-Primärquelle: AC-Umwandlung im Fahrzeug, DC-Umwandlung außerhalb; fahrzeugseitige AC-Begrenzung. Keine alten ID-Modellwerte als aktuelle Modellliste übernommen."
+    },
+    {
+      "title": "ADAC: Steckertypen und Ladekabel",
+      "published": "2025-08-07",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-ladekabel-steckertypen/",
+      "supports": "Unabhängiger Abgleich: viele Bordlader nutzen an 22-kW-AC-Säulen nur 11 kW; Kabelausführungen nach Phasen und Stromstärke. Keine pauschale Maximalleistung aller AC-Säulen oder alte Preiswerte übernommen."
+    }
+  ],
+  "editorial_notes": "11/22-kW-Vergleich ist ein hypothetisches technisches Beispiel, kein Test und keine allgemeine Fahrzeugbehauptung. Kaufhinweise sind eigene Einordnung. Tatsächliche Leistung kann durch weitere Bedingungen niedriger sein.",
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Batteriezeichnung; keine Fremdfotos, Logos oder kopierten Diagramme.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool unverifiziert."
+}

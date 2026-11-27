@@ -1,0 +1,15 @@
+22 kW an der Säule. Nur 11 kW im Auto. Muss da etwas kaputt sein? 🔌🚗
+
+Nicht unbedingt: Beim AC-Laden wird Wechselstrom erst im Fahrzeug in Gleichstrom umgewandelt. Das erklärt Volkswagen in seiner Übersicht der Ladearten.
+
+Wie viel Leistung das Auto dabei verarbeiten kann, begrenzt sein Bordladegerät. Der ADAC weist darauf hin, dass viele E-Autos an einer 22-kW-AC-Säule nur 11 kW nutzen können.
+
+Einfaches Beispiel, kein Messwert: Hat dein Auto maximal 11 kW AC-Ladeleistung, macht eine 22-kW-Säule daraus kein 22-kW-Auto. Die tatsächlich erreichte Leistung kann auch darunter liegen.
+
+Unser Praxis-Tipp vor dem Wallbox- oder Kabelkauf: Die AC-Ladeleistung deiner konkreten Fahrzeugausstattung prüfen. Auch Ladestation und Kabel müssen dazu passen. Eine hohe DC-Schnellladeleistung im Prospekt sagt nicht, wie schnell das Auto mit Wechselstrom lädt.
+
+Kennst du die maximale AC-Ladeleistung deines Autos?
+
+Technik-Erklärbeitrag, keine neue Testmeldung und keine eigenen Messwerte. Quellen: Volkswagen Nutzfahrzeuge (ohne Veröffentlichungsdatum); ADAC, 07.08.2025.
+
+#Elektromobilität #ACLaden #Wallbox #Ladetechnik #TechMasterNews
