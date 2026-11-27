@@ -103,7 +103,7 @@ def render(path: Path, video=False):
         media.append(name)
     if video:
         for i, slide in enumerate(post["slides"], 1):
-            card(slide["title"], slide["text"], i, len(post["slides"]), 1920).save(path.parent / f"scene-{i:02}.png")
+            card(slide["title"], slide["text"], i, len(post["slides"]), 1920, illustration=post.get("illustration", "battery")).save(path.parent / f"scene-{i:02}.png")
         # Relative generated filenames only; subprocess does not invoke a shell.
         listing = []
         for i in range(1, len(post["slides"]) + 1):
