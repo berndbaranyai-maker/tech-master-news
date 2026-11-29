@@ -1,0 +1,45 @@
+{
+  "status": "PENDING_REVIEW",
+  "selection": {
+    "score": 22,
+    "signals": [
+      "rückruf",
+      "brandgefahr"
+    ],
+    "alternatives": [
+      {
+        "title": "Ford-Rückruf: 1.257 Fahrzeuge zur Prüfung der Bremsscheiben",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhZ09DUVVqR1lBckNfX2ZOT0tDclhxbzFzMTNENDhOWENJT2hWa1ZaNmNpTmFzNENBc1JWUVBnQ2I2aVFFWV9NV0dSWjNrS2h3ZWNTR0VRaDI4S3htaHdyLUtrOFZfVVJFY2Z5Si1SSGFLcGhkSTFhTw?oc=5",
+        "publisher": "Netz Trends"
+      },
+      {
+        "title": "Ford Edge-Rückruf: Noch ein Modell mit Takata-Airbag-Ärger",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTdYdVhLdWhkTkxMRHpGSDB6aFF4cFpkS3FzN3A5UTlWOFdtSG1LcUhlN0FJUmREcmFhb1JaNE1BMXZlYzliVlJHV2lRR3NlQkdsMDlXZDM0NFNsRWJQT2txMXNSZmlTVU5sNTBNSWhpakRZRDRKTUFBbmk0dlUyZ2lpU0FDSGhiUl82LWV5Nm9qTXhHX0ZLWFJHdFFmNGZjM1RlTUdnMA?oc=5",
+        "publisher": "Auto Motor und Sport"
+      },
+      {
+        "title": "Indian Chief und Chief Bobber: Rückruf wegen ABS-Warnleuchte",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYUI4bmsyVy1TMGpqSTZVZEVBdWtMUFI2MmVtNG5PNDdsMzJrQW56aExQLVFlNGp1RFVuY3JaYmFXNWF0MGpMRkVzc2V0ODZvWVFveHFEM19Xanl1SVdDQy1jbGFqUUpUd0drQjZXYVk3Q29RYmllUVRYLXROcWJsTHRkZVNYdk0?oc=5",
+        "publisher": "Tuningblog"
+      },
+      {
+        "title": "Rückruf bei Honda: Ist Ihr Fahrzeug betroffen?",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUU0SFZNUGU0YmhoYjY3aUh2R1d0TXBFb1V0NHpzelg4Qk1YeV96X0tCNzdTMG91b0ZGUjFLcldaUzJiMU5MVFdqZEstc2U2U0UwUEJzOVR2WHpqUGl4Q20yV25RLXJiTm5RTk1Da3pFMlNJVUZ4QnQwTzJweURVOEFWUHktdw?oc=5",
+        "publisher": "Autobild.de"
+      }
+    ]
+  },
+  "article": {
+    "title": "HiFi- und Audio-Hersteller startet Rückruf: Brandgefahr bei Bluetooth-Lautsprecher",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcG1MWjQ5dEdsMldnWWhtd3NQQTExVHFlM3ZTSWZGVldTVjVNSUNqNDNjaUkyUXlUUE1TNnpCNlFDX0lOY3QtN2VVTlBwbjhXdkFRMFdwaVZpVUVETjMtTzlSb21xaTgxb0FjN094RUNMaEo0dWlxTWw3cmZENDkzYVhWcUs4aGZsVnQtTy1jOEVCYzN4RENLNlo0ZW5Sd2tJbjBrVGo0UXNuam9aeDZiY2I2UEhsaFVlZmNCWVM1UmY?oc=5",
+    "summary": "HiFi- und Audio-Hersteller startet Rückruf: Brandgefahr bei Bluetooth-Lautsprecher extratipp.com",
+    "published": "2026-11-28T18:53:01+00:00",
+    "publisher": "extratipp.com",
+    "rss_feed": "https://news.google.com/rss/search?q=%28%22R%C3%BCckruf%22+OR+%22Brandgefahr%22+OR+%22Softwarefehler%22+OR+%22Bremsproblem%22%29+%28Auto+OR+Fahrzeug%29+when%3A3d&hl=de&gl=DE&ceid=DE%3Ade"
+  },
+  "draft": {
+    "headline": "HiFi- und Audio-Hersteller startet Rückruf: Brandgefahr bei Bluetooth-Lautsprecher",
+    "caption": "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\nHiFi- und Audio-Hersteller startet Rückruf: Brandgefahr bei Bluetooth-Lautsprecher\n\nRückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?\n\nRedaktioneller Fokus: Rückruf, Brandgefahr. Details, betroffene Modelle und technische Folgen müssen anhand der Originalquelle geprüft werden.\n\nOriginalmeldung prüfen: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcG1MWjQ5dEdsMldnWWhtd3NQQTExVHFlM3ZTSWZGVldTVjVNSUNqNDNjaUkyUXlUUE1TNnpCNlFDX0lOY3QtN2VVTlBwbjhXdkFRMFdwaVZpVUVETjMtTzlSb21xaTgxb0FjN094RUNMaEo0dWlxTWw3cmZENDkzYVhWcUs4aGZsVnQtTy1jOEVCYzN4RENLNlo0ZW5Sd2tJbjBrVGo0UXNuam9aeDZiY2I2UEhsaFVlZmNCWVM1UmY?oc=5\nQuelle: extratipp.com",
+    "video_hook": "Rückruf: Was müssen Werkstätten und Autofahrer jetzt wissen?"
+  }
+}
