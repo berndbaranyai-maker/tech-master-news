@@ -1,10 +1,7 @@
 name: Tech-Master tägliche News-Entwürfe
 on:
   workflow_dispatch:
-  schedule:
-    # GitHub-Cron läuft in UTC. Der Gate-Job wählt je nach Sommerzeit einen Lauf aus.
-    - cron: '30 5 * * *'
-    - cron: '30 6 * * *'
+  # Bis auf ausdrücklichen Nutzerwiderruf pausiert; keine Zeitpläne.
 permissions:
   contents: write
 concurrency:
@@ -12,6 +9,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   schedule_gate:
+    # Auch manuelle Starts bleiben während der Pause ohne Ausführung.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     outputs:
       run: ${{ steps.check.outputs.run }}
