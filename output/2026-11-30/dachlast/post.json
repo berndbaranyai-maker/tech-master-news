@@ -1,0 +1,55 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-30",
+  "headline": "Dachlast: Träger und leere Box zählen mit",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag; keine neue Testmeldung",
+  "illustration": "roofbox",
+  "caption": "Dachbox voll? Entscheidend sind nicht nur die Liter. 🧳🚗\n\nDie zulässige Dachlast ist kein reines Gepäckbudget: Dachträger und leere Box zählen bereits mit.\n\nHerstellerhinweis: Thule nennt drei Grenzen, die zusammenpassen müssen – Fahrzeugdach, Dachträger und Dachbox. Von der Dachlast des Autos werden zunächst die Gewichte von Träger und Box abgezogen.\n\nEigenes Rechenbeispiel, keine Fahrzeugdaten: 80 kg Dachlast minus 6 kg Träger minus 19 kg Box ergeben 55 kg rechnerisches Gepäckbudget. Weniger kann zulässig sein, wenn Träger oder Box niedrigere Grenzen setzen. Auch Gesamtgewicht und Achslasten müssen eingehalten werden.\n\nUnabhängiger Abgleich: TÜV SÜD erinnert in seiner Mitteilung vom 29.10.2026 daran, dass alle Gewichte zusammen die Dachlast einhalten müssen. Der ADAC beschreibt dieselbe Berechnung.\n\nUnser Praxis-Tipp vor der Winterreise: Werte in den Anleitungen nachsehen, Träger und leere Box mitrechnen, Gepäck wiegen und auch in der Box sichern. Nach den ersten Kilometern die Befestigungen gemäß Anleitung kontrollieren.\n\nWiegst du dein Dachgepäck oder packst du nach Gefühl?\n\nSaisonaler Technik-Erklärbeitrag, keine neue Testmeldung. Quellen: Thule (ohne Veröffentlichungsdatum), TÜV SÜD (29.10.2026), ADAC (29.07.2026).\n\n#Dachbox #Dachlast #Autotechnik #Winterreise #TechMasterNews",
+  "slides": [
+    {
+      "title": "Dachlast ist nicht nur Gepäck.",
+      "text": "Träger und leere Dachbox zählen bereits mit. Auch die eigenen Belastungsgrenzen von Träger und Box müssen eingehalten werden."
+    },
+    {
+      "title": "80 − 6 − 19 = 55 kg",
+      "text": "Eigenes Beispiel: Dachlast minus Träger minus leere Box. 55 kg sind nur das rechnerische Gepäckbudget; andere Grenzen können es weiter senken."
+    },
+    {
+      "title": "Wiegen statt schätzen.",
+      "text": "Unser Tipp: Anleitungen prüfen, Gewichte addieren, Gepäck sichern. Gesamtgewicht und Achslasten beachten. Wiegst du dein Dachgepäck?"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thule: Sicher packen mit einer Dachbox",
+      "published": null,
+      "url": "https://www.thule.com/de-de/articles/tips/how-to-pack-safely-with-a-roof-box",
+      "supports": "Hersteller-Primärquelle: drei getrennte Grenzen, Dachlast minus Trägergewicht minus Boxgewicht. Kein pauschales Marken-Zuladungsversprechen übernommen."
+    },
+    {
+      "title": "TÜV SÜD: Mit Sicherheit mehr Stauraum",
+      "published": "2026-10-29",
+      "url": "https://www.tuvsud.com/de-de/presse-und-medien/2026/oktober/dachboxen-sicherheit",
+      "supports": "Unabhängiger Abgleich: Dachlast inklusive Träger und Box, Sicherung der Ladung in der Box, Kontrolle nach ersten Kilometern."
+    },
+    {
+      "title": "ADAC: Dachlast",
+      "published": "2026-07-29",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/ladungssicherung/dachlast/",
+      "supports": "Berechnung Gepäckbudget; Boxtragfähigkeit gesondert beachten; Gesamtgewicht und Achslasten einhalten."
+    }
+  ],
+  "calculation": "Eigenes hypothetisches Beispiel, keine Messung oder Modellangabe: 80 kg − 6 kg − 19 kg = 55 kg. Weitere Belastungsgrenzen separat prüfen.",
+  "editorial_notes": "Keine Fahrzeugfreigabe, keine pauschale Erhöhung oder statische Dachlast empfohlen. Praxistipp eigenes redaktionelles Fazit. Aktueller Entwurf am 30.11.2026, nicht rückdatiert auf ausgebliebenen Lauf vom 29.11.",
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und selbst gezeichnete schematische Dachbox; keine Fremdfotos, Logos oder kopierten Illustrationen.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool unverifiziert."
+}
