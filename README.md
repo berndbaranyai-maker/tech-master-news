@@ -14,10 +14,10 @@ GitHub Actions kann einige Minuten später starten.
 1. **News finden** (`config/feeds.json`): RSS-Feeds (electrive, Google-News-Suchen zu Batterie, Laden, Antrieb, Assistenz …).
    Positive Begriffe (Durchbruch, Weltpremiere, effizienter …) zählen mehr, negative (Rückruf, Unfall, Insolvenz …) schließen Meldungen aus.
    Schon gepostete Themen werden erkannt und übersprungen.
-2. **Text schreiben** (`tech_master/writer.py`): Die KI (OpenAI, `gpt-5.4-mini`) wählt die beste Meldung und schreibt Headline,
+2. **Text schreiben** (`tech_master/writer.py`): Claude (Anthropic API, `claude-opus-5-5`) wählt die beste Meldung und schreibt Headline,
    3 Fakten, „Warum das zählt“, Caption und Hashtags. Sie darf **nur Fakten aus der Quelle** verwenden. Passt nichts, wird an diesem Tag nicht gepostet.
 3. **Grafiken** (`tech_master/design.py`): eigenes Design, keine fremden Fotos/Logos. Schrift Inter (OFL-Lizenz, `assets/fonts`).
-4. **Video** (`tech_master/video.py`): Skript → Sprachausgabe (OpenAI TTS, Ersatz: Edge-TTS) → Frames mit Untertiteln → FFmpeg.
+4. **Video** (`tech_master/video.py`): Skript → Sprachausgabe (Edge-TTS, Stimme de-AT-JonasNeural, kostenlos) → Frames mit Untertiteln → FFmpeg.
    Die ersten 6 Bauteile sind fertig geschrieben (`config/components.json`), danach schreibt die KI die Skripte.
 5. **Veröffentlichen** (`tech_master/instagram.py`): Medien werden über GitHub Pages öffentlich bereitgestellt
    (Instagram lädt Bilder nur per URL), dann über die Instagram API mit Instagram-Login gepostet.
@@ -35,7 +35,7 @@ GitHub Actions kann einige Minuten später starten.
 | Secret | Pflicht | Inhalt |
 |---|---|---|
 | `INSTAGRAM_ACCESS_TOKEN` | ja | langlebiger Instagram-Token (60 Tage gültig) |
-| `OPENAI_API_KEY` | ja | für Texte und Sprecherstimme |
+| `ANTHROPIC_API_KEY` | ja | Claude-API-Schlüssel (console.anthropic.com) für Texte und Skripte |
 | `GH_PAT` | empfohlen | Fine-grained Token mit „Secrets: Read and write“ für dieses Repo – damit verlängert sich der Instagram-Token jeden Montag automatisch |
 | `INSTAGRAM_USER_ID` | nein | wird sonst automatisch ermittelt |
 

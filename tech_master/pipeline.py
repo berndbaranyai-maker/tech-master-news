@@ -255,7 +255,7 @@ def run_daily(publish_allowed: bool = True) -> dict:
               "why_it_matters": "Entwurf ohne KI-Text – nicht veröffentlichen.",
               "caption": f"{article['title']}\n\nQuelle: {article['publisher']}", "hashtags": []}
         status = "DRAFT" if CHANNEL.get("require_ai_for_publish", True) else "READY"
-        report["reason"] = "OPENAI_API_KEY fehlt – nur Entwurf, keine Veröffentlichung."
+        report["reason"] = "ANTHROPIC_API_KEY fehlt – nur Entwurf, keine Veröffentlichung."
 
     post = normalize_post(ai, article)
     slides = design.news_carousel(post, folder)
@@ -301,7 +301,7 @@ def run_weekly(publish_allowed: bool = True) -> dict:
     script = item.get("script")
     if not script:
         if not writer.ai_available():
-            report["reason"] = f"Für '{item['component']}' gibt es kein fertiges Skript und keinen OPENAI_API_KEY."
+            report["reason"] = f"Für '{item['component']}' gibt es kein fertiges Skript und keinen ANTHROPIC_API_KEY."
             write_json(folder / "reel.json", report)
             print(report["reason"])
             return report

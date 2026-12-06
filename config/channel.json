@@ -6,17 +6,44 @@
   "publish": true,
   "require_ai_for_publish": true,
   "graph_api_version": "v25.0",
-  "openai_model": "gpt-5.4-mini",
-  "openai_tts_model": "gpt-4o-mini-tts",
-  "openai_tts_voice": "onyx",
+  "claude_model": "claude-opus-5-5",
+  "claude_effort": "medium",
   "edge_tts_voice": "de-AT-JonasNeural",
-  "base_hashtags": ["#kfztechnik", "#autotechnik", "#techmaster"],
+  "base_hashtags": [
+    "#kfztechnik",
+    "#autotechnik",
+    "#techmaster"
+  ],
   "colors": {
-    "bg": [10, 17, 30],
-    "panel": [18, 31, 52],
-    "accent": [0, 214, 201],
-    "accent2": [255, 176, 32],
-    "text": [244, 248, 252],
-    "muted": [150, 170, 195]
+    "bg": [
+      10,
+      17,
+      30
+    ],
+    "panel": [
+      18,
+      31,
+      52
+    ],
+    "accent": [
+      0,
+      214,
+      201
+    ],
+    "accent2": [
+      255,
+      176,
+      32
+    ],
+    "text": [
+      244,
+      248,
+      252
+    ],
+    "muted": [
+      150,
+      170,
+      195
+    ]
   }
 }

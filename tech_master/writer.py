@@ -1,4 +1,4 @@
-"""Texte mit OpenAI erzeugen: News-Post und Bauteil-Erklärskript (strukturierte JSON-Ausgabe)."""
+"""Texte mit Claude (Anthropic API) erzeugen: News-Post und Bauteil-Erklärskript (strukturierte JSON-Ausgabe)."""
 from __future__ import annotations
 
 import json
@@ -80,19 +80,29 @@ typische Defekte/Symptome, Tipp. Caption mit kurzer Zusammenfassung und Frage an
 
 
 def ai_available() -> bool:
-    return bool(os.getenv("OPENAI_API_KEY"))
+    return bool(os.getenv("ANTHROPIC_API_KEY"))
 
 
 def _structured(instructions: str, payload: dict, name: str, schema: dict) -> dict:
-    from openai import OpenAI
+    """Claude mit erzwungenem JSON-Schema aufrufen (structured outputs)."""
+    import anthropic
 
-    response = OpenAI().responses.create(
-        model=os.getenv("OPENAI_MODEL") or CHANNEL["openai_model"],
-        instructions=instructions,
-        input=json.dumps(payload, ensure_ascii=False),
-        text={"format": {"type": "json_schema", "name": name, "schema": schema, "strict": True}},
+    response = anthropic.Anthropic().beta.messages.create(
+        model=os.getenv("CLAUDE_MODEL") or CHANNEL["claude_model"],
+        max_tokens=16000,
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
+        system=instructions,
+        messages=[{"role": "user", "content": json.dumps(payload, ensure_ascii=False)}],
+        output_config={"effort": CHANNEL.get("claude_effort", "medium"),
+                       "format": {"type": "json_schema", "schema": schema}},
     )
-    return json.loads(response.output_text)
+    if response.stop_reason == "refusal":
+        raise RuntimeError(f"Claude hat abgelehnt ({name})")
+    if response.stop_reason == "max_tokens":
+        raise RuntimeError(f"Antwort abgeschnitten ({name})")
+    text = next(b.text for b in response.content if b.type == "text")
+    return json.loads(text)
 
 
 def write_news_post(candidates: list[dict]) -> dict:

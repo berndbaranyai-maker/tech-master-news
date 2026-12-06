@@ -54,7 +54,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: News auswählen, Text schreiben, Karussell rendern
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -m tech_master.pipeline --mode daily ${{ inputs.draft && '--draft' || '' }}
       - name: Medien für Instagram bereitstellen (GitHub Pages)
         id: pages_upload

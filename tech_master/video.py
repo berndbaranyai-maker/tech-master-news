@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import asyncio
-import os
 import re
 import shutil
 import subprocess
@@ -37,20 +36,6 @@ def duration(path: Path) -> float:
 
 # ---------------------------------------------------------------- Sprachausgabe
 
-def tts_openai(text: str, path: Path) -> None:
-    from openai import OpenAI
-
-    with OpenAI().audio.speech.with_streaming_response.create(
-        model=CHANNEL["openai_tts_model"],
-        voice=CHANNEL["openai_tts_voice"],
-        input=text,
-        instructions="Sprich Hochdeutsch mit leicht österreichischer Färbung, ruhig, freundlich und klar, "
-                     "wie ein erfahrener Kfz-Meister, der etwas erklärt. Zügiges Tempo.",
-        response_format="mp3",
-    ) as response:
-        response.stream_to_file(path)
-
-
 def tts_edge(text: str, path: Path) -> None:
     import edge_tts
 
@@ -59,8 +44,7 @@ def tts_edge(text: str, path: Path) -> None:
 
 def speak(text: str, path: Path) -> Path:
     errors = []
-    engines = [tts_openai] if os.getenv("OPENAI_API_KEY") else []
-    engines.append(tts_edge)
+    engines = [tts_edge]
     for engine in engines:
         try:
             engine(text, path)
