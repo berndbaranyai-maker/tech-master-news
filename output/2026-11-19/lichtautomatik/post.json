@@ -1,0 +1,53 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-19",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag; Deutschland",
+  "headline": "Lichtautomatik bei Nebel: Auto ist keine Sichtkontrolle",
+  "illustration": "light",
+  "caption": "Licht auf „Auto“ – und im Nebel trotzdem schlecht sichtbar? 🌫️💡\n\nDie Lichtautomatik erkennt Nebel nicht immer zuverlässig. Der ADAC warnt: Das Abblendlicht schaltet sich dann möglicherweise nicht selbst ein. Tagfahrlicht allein reicht bei erheblich schlechter Sicht nicht; bei vielen Autos bleiben dabei die Rückleuchten aus.\n\nFür Deutschland gilt: Behindern Nebel, Schnee oder Regen die Sicht erheblich, ist auch tagsüber Abblendlicht vorgeschrieben (§ 17 StVO).\n\nDie Nebelschlussleuchte hat eine strengere Regel: nur bei Nebel und weniger als 50 Metern Sicht. Bei dieser Sichtweite sind höchstens 50 km/h erlaubt – je nach Bedingungen auch weniger (§ 3 StVO). Bei besserer Sicht wieder ausschalten, damit sie niemanden blendet.\n\nUnser Praxis-Tipp: Vor der nächsten Nebelfahrt den Lichtschalter und die Kontrollanzeigen im eigenen Auto kennenlernen.\n\nVerlässt du dich auf „Auto“ oder kontrollierst du das Licht bewusst?\n\nSaisonaler Technik-Erklärbeitrag. Quellen: ADAC, 29.10.2026; StVO §§ 17 und 3, geprüft am 19.11.2026. Keine Hersteller- oder Messwerte.\n\n#Autotechnik #Lichtautomatik #Nebel #Verkehrssicherheit #TechMasterNews",
+  "slides": [
+    {
+      "title": "Nebel? „Auto“ kann irren.",
+      "text": "Die Lichtautomatik erkennt Nebel nicht immer. Tagfahrlicht allein reicht bei erheblich schlechter Sicht nicht aus."
+    },
+    {
+      "title": "Abblendlicht auch am Tag.",
+      "text": "In Deutschland gilt: Behindern Nebel, Schnee oder Regen die Sicht erheblich, ist Abblendlicht vorgeschrieben. § 17 StVO"
+    },
+    {
+      "title": "Nebelschlusslicht: Unter 50 m.",
+      "text": "Nebelschlussleuchte: nur bei Nebel unter 50 m Sicht. Dann höchstens 50 km/h, nötigenfalls weniger. Bei besserer Sicht wieder ausschalten."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADAC: Das richtige Licht im Herbst",
+      "published": "2026-10-29",
+      "url": "https://presse.adac.de/meldungen/adac-ev/technik/das-richtige-licht-im-herbst.html",
+      "supports": "Grenzen der Lichtautomatik, Rückleuchten bei Tagfahrlicht, Nebelschlussleuchte und Ausschalten bei besserer Sicht."
+    },
+    {
+      "title": "StVO § 17 Beleuchtung",
+      "published": null,
+      "url": "https://www.gesetze-im-internet.de/stvo_2013/__17.html",
+      "supports": "Absatz 3: Abblendlicht bei erheblicher Sichtbehinderung auch tagsüber; Nebelschlussleuchte ausschließlich bei Nebel unter 50 m Sicht."
+    },
+    {
+      "title": "StVO § 3 Geschwindigkeit",
+      "published": null,
+      "url": "https://www.gesetze-im-internet.de/stvo_2013/__3.html",
+      "supports": "Absatz 1: unter 50 m Sicht durch Nebel, Schnee oder Regen höchstens 50 km/h, falls keine geringere Geschwindigkeit geboten. Keine Publikationsdaten der einzelnen Normseiten ausgewiesen."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und selbst gezeichnete schematische Leuchte. Keine Fremdmedien.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool unverifiziert."
+}

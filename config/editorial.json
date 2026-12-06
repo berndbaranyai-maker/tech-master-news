@@ -1,0 +1,16 @@
+{
+  "brand": "Tech Master News",
+  "instagram": "woo.tech.master",
+  "metricool_brand_id": "7856768",
+  "language": "de",
+  "timezone": "Europe/Berlin",
+  "topics": ["Autos", "E-Mobilität", "Verbrennungsmotoren", "Hybridantriebe", "Ladetechnik", "Fahrzeugtechnik"],
+  "daily_posts": 1,
+  "weekly_reels": 1,
+  "approval": "explicit_per_post_in_chat",
+  "publish_without_approval": false,
+  "source_policy": "Read original sources; check important claims against another reliable source. Link sources and dates. Label evergreen explainers. Never turn RSS snippets into verified news.",
+  "media_policy": "Original graphics or proven licensed media. Real MP4 required for Reels. Silent text videos are labelled as such.",
+  "scheduler": "ChatGPT tasks prepare daily content and Friday video; legacy GitHub workflows only archive research drafts.",
+  "publication_status": "BLOCKED_MEDIA_UPLOAD_NOT_VERIFIED"
+}

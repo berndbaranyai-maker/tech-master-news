@@ -1,3 +1,75 @@
+# Tech Master News — Recherche, Medien und manuelle Freigabe
+
+Für **@woo.tech.master**: täglich ein deutscher Beitrag zu Autos, E-Mobilität,
+Verbrennungsmotoren und verwandter Technik; zusätzlich ein Reel pro Woche.
+
+## Aktueller Stand (06.11.2026)
+
+- Zwei aktive ChatGPT-Aufgaben bereiten täglich Beiträge und freitags ein Video vor.
+- Vorhandene GitHub-Workflows sammeln weiterhin RSS-Rechercheentwürfe. Das sind
+  zusätzliche Rechercheeingänge, keine finalen Beiträge und kein Publisher.
+- `tech_master.render` erzeugt eigene 1080×1350-Karten und tatsächliche
+  1080×1920-MP4s mit lesbaren Texten (H.264, AAC-Stille, 30 fps, ohne Fremdmaterial).
+- `tech_master.review` bindet eine ausdrückliche Freigabe an den genauen Text und
+  die Mediendateien; Änderungen machen die Freigabe ungültig.
+- [Erste Freigabe mit Carousel und echtem 35-Sekunden-Reel](output/2026-11-06/freigabe/FREIGABE.md).
+- Instagram ist im ChatGPT-Metricool-Connector verbunden. **Der Medienupload ist
+  noch nicht verifiziert. Es gibt keinen unbeaufsichtigten Publisher.**
+- Kein Beitrag wurde freigegeben, eingeplant oder veröffentlicht.
+
+## Ablauf für die betreuende ChatGPT-Aufgabe
+
+1. `config/editorial.json` lesen; RSS nur zur Themenfindung nutzen.
+2. Originalartikel lesen, zentrale Aussagen nachprüfen, Quellen und Daten in
+   `post.json` festhalten. Ungeprüfte RSS-Platzhalter nicht veröffentlichen.
+3. Einen neuen datierten Beitragsordner anlegen; nicht ältere Beiträge überschreiben.
+   Struktur wie `output/2026-11-06/freigabe/carousel/post.json` verwenden.
+4. Medien erzeugen, prüfen und mit der vollständigen Caption und Quellen zeigen:
+   „Darf ich diesen Beitrag so veröffentlichen?“ Keine Antwort bedeutet keine Freigabe.
+5. Erst nach ausdrücklicher Zustimmung zu diesem Beitrag die Entscheidung notieren.
+6. Unmittelbar vor Übergabe `assert_publishable` prüfen. **Dieses lokale Prüfmodul
+   ersetzt keine technische Freigabesperre in Metricool.** Der Connector muss die
+   Nutzerentscheidung respektieren; keine optionalen/automatischen Freigaben.
+7. Medien über einen verfügbaren Upload nach Metricool übertragen. Lokale Pfade
+   und private GitHub-Seiten sind keine abrufbaren Medien-URLs. Solange dieser
+   Schritt fehlt, Blocker melden und nicht zur Veröffentlichung einplanen.
+8. Erst mit verifiziertem Upload den freigegebenen Beitrag über den verbundenen
+   Metricool-Connector übergeben. Erfolgreiches Ergebnis mit ID/UUID, Inhalt und
+   Status unter `publication` im Beitrag speichern. Bei unbekanntem Ergebnis
+   zuerst vorhandene Metricool-Posts abgleichen, niemals blind doppelt senden.
+9. Geplant ist nicht veröffentlicht: erst den bestätigten Status entsprechend melden.
+
+## Lokal ausführen
+
+Python 3.11+, FFmpeg und DejaVu Sans müssen installiert sein.
+
+```bash
+python -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python -m tech_master.render PFAD/post.json
+.venv/bin/python -m tech_master.render PFAD/post.json --video
+```
+
+Nur nach tatsächlich erteilter Nutzerfreigabe:
+
+```bash
+.venv/bin/python -m tech_master.review PFAD/post.json approve --reviewer 'Kontoinhaber – ausdrückliche Chatfreigabe'
+.venv/bin/python -m tech_master.review PFAD/post.json check
+```
+
+Diese Befehle veröffentlichen nichts. Nicht zu Testzwecken auf echten Beiträgen
+freigeben; die Tests verwenden eigene temporäre Dateien.
+
+## Noch offen bis zur vollständigen Veröffentlichungskette
+
+Ein funktionierender Upload für erzeugte Medien in den Metricool-Connector muss
+verifiziert werden. Ein Ende-zu-Ende-Publishingtest darf erst nach Freigabe eines
+konkreten Beitrags stattfinden. Für einen GitHub-eigenen Publisher wären zusätzlich
+separate API-Zugangsdaten nötig; die ChatGPT-Verbindung gewährt sie nicht.
+
+## Bestehender RSS-Starter (Referenz)
+
 # Tech-Master News Automation — Starter v0.2
 
 Automatisierte **Recherche und Entwurfserstellung** für @woo.tech.master.

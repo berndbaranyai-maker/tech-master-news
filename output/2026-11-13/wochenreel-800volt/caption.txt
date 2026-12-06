@@ -1,0 +1,12 @@
+800 Volt = halbe Ladezeit? So einfach ist es nicht. 🔌⚡
+
+Eine höhere Spannung kann hohe Ladeleistungen erleichtern. Für deinen Ladestopp zählen aber auch Ladekurve, Batteriebedingungen und passende Infrastruktur.
+
+Unser Tipp: Vergleiche gemessene Ladezeiten im selben Ladebereich, etwa von 10 auf 80 Prozent, statt nur maximale kW-Werte oder Volt-Zahlen.
+
+Was ist dir wichtiger: mehr Reichweite oder kürzere Ladepausen?
+
+Technik-Erklärvideo, kein eigener Fahrzeugtest. Das Physik-Beispiel im Clip ist keine Ladezeitprognose.
+Quellen: ADAC Ladevergleich (12.11.2026), ADAC 400/800 Volt (02.12.2025), Hyundai E-GMP-Plattformerklärung (ohne eindeutig ausgewiesenes Veröffentlichungsdatum).
+
+#Elektromobilität #800Volt #Schnellladen #Autotechnik #TechMasterNews

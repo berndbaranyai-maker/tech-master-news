@@ -1,0 +1,49 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-24",
+  "headline": "AdBlue bei Frost: Gefroren heißt nicht automatisch unbrauchbar",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag; keine aktuelle Nachricht",
+  "illustration": "engine",
+  "caption": "AdBlue gefroren? Das bedeutet nicht automatisch: unbrauchbar. ❄️🚗\n\nDie Harnstofflösung für die SCR-Abgasreinigung kann bei rund minus elf Grad gefrieren. Herstellerhinweis: Volvo erklärt, dass sie nach dem Auftauen wiederverwendet werden kann. Der ADAC bestätigt das und nennt etwa minus 11,5 Grad als Gefrierpunkt.\n\nWichtig ist der Unterschied zwischen Gefrieren und Verunreinigen: Schon geringe Mengen anderer Stoffe können AdBlue unbrauchbar machen oder das SCR-System schädigen.\n\nUnser Praxis-Tipp für den Nachfüllvorrat: Im dicht verschlossenen Originalgebinde lagern und die Temperatur- sowie Lagerhinweise auf dem Produkt beachten. Keine alten Diesel- oder Ölkanister zum Umfüllen verwenden. Nichts beimischen, um den Gefrierpunkt zu verändern.\n\nWas im Fahrzeug bei Frost zu beachten ist, steht in der jeweiligen Betriebsanleitung. Warnmeldungen nicht einfach als Kälte-Effekt abtun.\n\nFüllst du AdBlue selbst nach oder überlässt du das der Werkstatt?\n\nSaisonaler Technik-Erklärbeitrag, keine neue Testmeldung und keine eigenen Messwerte. Quellen: Volvo V40 Support, aktualisiert 08.06.2023; ADAC, 18.03.2025.\n\n#AdBlue #Dieseltechnik #Abgasreinigung #Wintercheck #TechMasterNews",
+  "slides": [
+    {
+      "title": "AdBlue gefroren. Jetzt kaputt?",
+      "text": "Bei rund minus elf Grad kann AdBlue gefrieren. Nach dem Auftauen ist die Lösung wiederverwendbar, bestätigen Volvo und ADAC."
+    },
+    {
+      "title": "Sauberkeit ist entscheidend.",
+      "text": "Andere Stoffe können AdBlue unbrauchbar machen und das SCR-System schädigen. Keine alten Diesel- oder Ölkanister zum Umfüllen verwenden."
+    },
+    {
+      "title": "Vorrat richtig lagern.",
+      "text": "Originalgebinde dicht verschließen, Lagerhinweise beachten, nichts beimischen. Für das Fahrzeug gilt die Betriebsanleitung. Warnmeldungen ernst nehmen."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Volvo V40: Handhabung von AdBlue",
+      "published": "2023-06-08",
+      "date_type": "aktualisiert",
+      "url": "https://www.volvocars.com/de/support/car/v40/article/68fea87c9373bd00c0a801511421ccdc/",
+      "supports": "Hersteller-Primärquelle: Gefrieren bei -11 °C, Wiederverwendbarkeit nach Auftauen, dicht verschlossene Originalverpackung und Lagertemperatur. Keine Garantie für Fahrzeugfunktion bei Frost abgeleitet."
+    },
+    {
+      "title": "ADAC: So filtern SCR-Systeme Diesel-Abgase",
+      "published": "2025-03-18",
+      "url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/funktion-scr-system-adblue/",
+      "supports": "Unabhängiger Abgleich: Gefrierpunkt -11,5 °C und Wiederverwendbarkeit nach Auftauen ohne Qualitätsverlust; Verunreinigungsrisiko; keine alten Diesel-/Ölkanister; Systemwarnungen beachten."
+    }
+  ],
+  "editorial_notes": "Unterschiedliche Temperaturangaben ausdrücklich benannt, rund minus elf Grad als Näherung. Praxistipp nichts beimischen aus Verunreinigungsverbot abgeleitet. Keine Tauzeit oder Startgarantie behauptet. VDA-Seite gesichtet, wegen älterer allgemeiner Aussagen nicht für aktuelle Systemtechnik herangezogen.",
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Motorzeichnung; keine Fremdfotos, Logos oder Messdiagramme.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool unverifiziert."
+}

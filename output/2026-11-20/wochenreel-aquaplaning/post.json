@@ -1,0 +1,66 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "REEL",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-20",
+  "headline": "Aquaplaning: Warum ABS und ESP kein Schutzschild sind",
+  "editorial_type": "Technik-Erklärvideo mit aktueller ADAC-Mitteilung als Anlass",
+  "duration_seconds": 42,
+  "audio": "Stummes Text-Reel; AAC-Stille, keine Sprecheraufnahme. Sprechertext separat vorbereitet.",
+  "caption": "ESP an – und trotzdem Aquaplaning? 🌧️🚗\n\nEin Wasserfilm kann den Kontakt zur Straße unterbrechen. ABS und ESP verhindern das Aufschwimmen nicht; bei verbleibender Haftung kann ESP unter Umständen stabilisieren.\n\nUnser Tipp: Bei Wasser auf der Fahrbahn frühzeitig Tempo reduzieren, Abstand vergrößern und Reifen regelmäßig prüfen.\n\nHast du schon einmal Aquaplaning erlebt?\n\n42 Sekunden Technik erklärt, ohne Sprecheraufnahme. Keine eigenen Messwerte. Quellen: ADAC Hessen-Thüringen, 18.11.2026; Continental, Veröffentlichungsdatum nicht ausgewiesen.\n\n#Aquaplaning #Autotechnik #Fahrsicherheit #Assistenzsysteme #TechMasterNews",
+  "slides": [
+    {
+      "title": "ESP an. Grip weg?",
+      "text": "Aquaplaning kann auch mit Assistenzsystemen auftreten. Ein Wasserfilm kann den Kontakt zwischen Reifen und Straße unterbrechen."
+    },
+    {
+      "title": "Wasser statt Straßenkontakt.",
+      "text": "Kann das Profil Wasser nicht schnell genug abführen, schwimmt der Reifen auf. Lenk- und Bremskräfte werden dadurch eingeschränkt."
+    },
+    {
+      "title": "Elektronik braucht Haftung.",
+      "text": "ABS und ESP verhindern Aquaplaning nicht. Haben andere Räder noch Grip, kann ESP unter Umständen stabilisieren."
+    },
+    {
+      "title": "Frühzeitig Tempo reduzieren.",
+      "text": "Bei Wasser auf der Fahrbahn langsamer fahren und Abstand vergrößern. Nicht auf Assistenzsysteme als Schutz vor Aquaplaning vertrauen."
+    },
+    {
+      "title": "Wenn das Auto aufschwimmt.",
+      "text": "Gas behutsam zurücknehmen. Nicht hektisch lenken oder bremsen. Automatik und E-Auto: aktuelle Fahrstufe beibehalten. Bei akuter Kollisionsgefahr bremsen."
+    },
+    {
+      "title": "Technik hilft. Physik bleibt.",
+      "text": "Vorbeugend: Reifen prüfen und Tempo an die Nässe anpassen. Hast du schon einmal Aquaplaning erlebt?"
+    }
+  ],
+  "speaker_script": [
+    "ESP an, also sicher vor Aquaplaning? Leider nein. Ein Wasserfilm kann den Kontakt zwischen Reifen und Straße unterbrechen.",
+    "Das passiert, wenn das Profil das Wasser nicht schnell genug verdrängt. Dann fehlen Kräfte zum Lenken und Bremsen.",
+    "ABS und ESP verhindern das Aufschwimmen nicht. Haben andere Räder noch Haftung, kann ESP unter Umständen stabilisieren.",
+    "Darum: Bei Wasser auf der Fahrbahn frühzeitig langsamer fahren und mehr Abstand halten. Technik ersetzt die angepasste Geschwindigkeit nicht.",
+    "Schwimmt das Auto auf: Gas behutsam zurücknehmen, hektische Manöver vermeiden. Bei Automatik und E-Auto die Fahrstufe beibehalten. Bei akuter Kollisionsgefahr bremsen.",
+    "Reifen regelmäßig prüfen und das Tempo der Nässe anpassen. Hast du schon einmal Aquaplaning erlebt?"
+  ],
+  "sources": [
+    {
+      "title": "ADAC Hessen-Thüringen: Aquaplaning",
+      "published": "2026-11-18",
+      "url": "https://presse.adac.de/regionalclubs/hessen-thueringen/aquaplaning-im-herbst.html",
+      "supports": "Aktueller Anlass, Mechanismus, Grenzen ABS/ESP, behutsames Gaswegnehmen bei Automatik/E-Auto, Kollisionsgefahr-Ausnahme."
+    },
+    {
+      "title": "Continental: Aquaplaning",
+      "published": null,
+      "url": "https://www.continental-tires.com/tire-knowledge/aquaplaning/",
+      "supports": "Hersteller-Primärquelle: Wasserfilm und Kontaktverlust, angepasstes Tempo, Abstand, Reifenprüfung, keine abrupten Manöver, Notbremsung bei drohender Kollision."
+    }
+  ],
+  "media": [
+    "reel.mp4"
+  ],
+  "rights": "Eigene Textszenen und schematische Batterie des vorhandenen Renderers; keine Fremdfotos, Musik oder Stimmen.",
+  "publication_blocker": "Konkrete Freigabe fehlt; Medienupload zu Metricool nicht verifiziert."
+}

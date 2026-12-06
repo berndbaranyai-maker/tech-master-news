@@ -1,0 +1,75 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "REEL",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-27",
+  "headline": "ABS: Warum das Bremspedal pulsieren kann",
+  "editorial_type": "Technik-Erklärreel; keine neue Testmeldung",
+  "duration_seconds": 42,
+  "illustration": "brake",
+  "audio": "Stummer Textclip, AAC-Stille. Sprechertext und SRT separat vorbereitet; keine Stimme oder Musik im MP4.",
+  "caption": "Warum pulsiert das Bremspedal beim ABS-Eingriff? 🚗🛑\n\nDas System regelt den Bremsdruck, wenn ein Rad zu blockieren droht. Das kann am Pedal spürbar sein.\n\nBei einer Gefahrenbremsung mit funktionierendem ABS das Bremspedal kräftig gedrückt halten – nicht wegen des Regelpulsierens erschreckt loslassen. Nicht jede Bremsvibration ist allerdings ein ABS-Eingriff: Ungewöhnliche Probleme und Warnanzeigen prüfen lassen.\n\nUnser Tipp: Das Bremsgefühl in einem betreuten Fahrsicherheitstraining kennenlernen.\n\nHast du den ABS-Eingriff schon einmal gespürt?\n\n42 Sekunden Technik erklärt, stummer Textclip ohne Sprecheraufnahme. Keine eigenen Messwerte und keine neue Testmeldung. Quellen: Bosch und Ford (ohne Veröffentlichungsdatum); HUK-COBURG, aktualisiert 18.02.2026.\n\n#Autotechnik #ABS #Bremstechnik #Fahrsicherheit #TechMasterNews",
+  "slides": [
+    {
+      "title": "Bremspedal pulsiert?",
+      "text": "Bei einer starken Bremsung kann das ABS eingreifen. Ein pulsierendes Pedal kann dabei zur normalen Regelung gehören."
+    },
+    {
+      "title": "Ein Rad droht zu blockieren.",
+      "text": "Raddrehzahlsensoren liefern Informationen. Das ABS senkt den Bremsdruck am betroffenen Rad und erhöht ihn anschließend wieder."
+    },
+    {
+      "title": "Bremsen und lenken.",
+      "text": "Die Regelung soll das Blockieren verhindern und die Lenkfähigkeit unterstützen. Sie hebt die Grenzen der Reifenhaftung nicht auf."
+    },
+    {
+      "title": "Nicht erschreckt loslassen.",
+      "text": "Bei einer Gefahrenbremsung mit funktionierendem ABS: Bremspedal kräftig gedrückt halten. Nicht wegen des Regelpulsierens den Bremsdruck lösen."
+    },
+    {
+      "title": "Pulsieren ist keine Diagnose.",
+      "text": "Nicht jede Vibration ist automatisch ein ABS-Eingriff. Ungewöhnliche Bremsprobleme oder Warnanzeigen fachkundig prüfen lassen."
+    },
+    {
+      "title": "Das Gefühl kennenlernen.",
+      "text": "Unser Tipp: Betriebsanleitung lesen und ein betreutes Fahrsicherheitstraining nutzen. Hast du schon einmal den ABS-Eingriff gespürt?"
+    }
+  ],
+  "speaker_script": [
+    "Das Bremspedal pulsiert bei einer starken Bremsung? Das kann das ABS sein. Dieser Eingriff kann sich ungewohnt anfühlen.",
+    "Droht ein Rad zu blockieren, senkt das System dort den Bremsdruck. Dreht es wieder freier, erhöht es den Druck erneut.",
+    "So unterstützt ABS die Lenkfähigkeit beim Bremsen. Zusätzliche Reifenhaftung kann es aber nicht herzaubern.",
+    "Bei einer Gefahrenbremsung mit funktionierendem ABS das Pedal kräftig gedrückt halten. Nicht aus Schreck wegen des Pulsierens loslassen.",
+    "Aber: Nicht jede Vibration ist automatisch normal. Ungewöhnliche Bremsprobleme und Warnanzeigen gehören fachkundig geprüft.",
+    "Unser Tipp: Anleitung lesen und das Bremsgefühl im betreuten Fahrsicherheitstraining kennenlernen. Hast du ABS schon einmal gespürt?"
+  ],
+  "sources": [
+    {
+      "title": "Bosch Mobility: Antiblockiersystem",
+      "published": null,
+      "url": "https://www.bosch-mobility.com/de/loesungen/bremssysteme/antiblockiersystem/",
+      "supports": "Primärquelle: Raddrehzahlsensorik, radweise Bremsdruckregelung, Pedalpulsieren und Lenkfähigkeit. Keine garantierte Bremswegverkürzung oder Regelhäufigkeit übernommen."
+    },
+    {
+      "title": "Ford: Hinweise zum Fahren mit ABS",
+      "published": null,
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G1957641&Uid=G2082626&buildtype=web&countryCode=DEU&div=f&languageCode=de&moidRef=G539564&userMarket=DEU&vFilteringEnabled=False&variantid=7589",
+      "supports": "Hersteller-Primärquelle: ABS kann Pulsieren verursachen; Pedal gedrückt halten; Grenzen und Störung prüfen lassen. Keine konkrete Fahrzeugausstattung auf alle Autos übertragen."
+    },
+    {
+      "title": "HUK-COBURG: Gefahrenbremsung",
+      "published": "2026-02-18",
+      "date_type": "aktualisiert",
+      "url": "https://www.huk.de/fahrzeuge/ratgeber/verkehrssicherheit/gefahrenbremsung.html",
+      "supports": "Vom Systemhersteller unabhängiger Abgleich: kräftiger Pedaldruck bei Gefahrenbremsung mit ABS, Druck nicht reduzieren; betreutes Fahrsicherheitstraining empfohlen."
+    }
+  ],
+  "editorial_notes": "Abgrenzung zu früherem Aquaplaning-Reel: Fokus auf ABS-Regelvorgang und Pedalgefühl. Ungewöhnliche Vibrationen nicht pauschal als normal diagnostiziert. Kein Test im öffentlichen Verkehr empfohlen.",
+  "media": [
+    "reel.mp4"
+  ],
+  "rights": "Eigene Textszenen und schematische Bremsscheiben; keine Fremdaufnahmen, Musik, Stimmen oder Logos.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool unverifiziert."
+}

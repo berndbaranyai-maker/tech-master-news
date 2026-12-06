@@ -1,0 +1,48 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-28",
+  "headline": "Winterdiesel: Filtrierbarkeit statt pauschaler Frostgarantie",
+  "editorial_type": "Saisonaler Technik-Erklärbeitrag; keine aktuelle Testmeldung",
+  "illustration": "engine",
+  "caption": "Winterdiesel: Warum bei Frost oft der Filter zum Problem wird. ❄️⛽\n\nBei Kälte können im Diesel Paraffinpartikel entstehen. Verstopfen sie den Kraftstofffilter, bekommt der Motor nicht mehr ausreichend Kraftstoff.\n\nHerstellerangabe: Aral erläutert die saisonale Anpassung der Kälteeigenschaften und verweist auf den CFPP-Test zur Filtrierbarkeit. Für regulären Winterdiesel nennt Aral einen Normgrenzwert von minus 20 Grad. Das ist ein Prüfwert, keine pauschale Startgarantie für jedes Auto.\n\nUnabhängiger Abgleich: Laut ADAC wird in Deutschland von Mitte November bis Ende Februar Winterdiesel angeboten. Der Club empfiehlt, rechtzeitig zu tanken und dabei möglichst wenig Sommerdiesel im Tank zu behalten.\n\nUnser Praxis-Tipp für Wenigfahrer: Prüfe vor Frost, wann du zuletzt getankt hast. Kraftstoff im Tank wird durch den Kalenderwechsel nicht nachträglich winterfest. Auch die Wartungsvorgaben für den Kraftstofffilter beachten. Fließverbesserer nur mit Freigabe des Fahrzeugherstellers verwenden.\n\nIst dein Diesel täglich unterwegs oder steht er manchmal wochenlang?\n\nSaisonaler Technik-Erklärbeitrag, keine neue Testmeldung und keine eigenen Messwerte. Quellen: Aral PKW-Diesel (ohne Veröffentlichungsdatum); ADAC, 08.01.2026.\n\n#Winterdiesel #Dieseltechnik #Autotechnik #Wintercheck #TechMasterNews",
+  "slides": [
+    {
+      "title": "Frost? Der Filter zählt mit.",
+      "text": "Bei Kälte können Paraffinpartikel im Diesel entstehen. Setzen sie den Kraftstofffilter zu, kann die Versorgung des Motors ausfallen."
+    },
+    {
+      "title": "Prüfwert ist keine Startgarantie.",
+      "text": "Die Kälteeigenschaften werden saisonal angepasst. Der CFPP beschreibt die Filtrierbarkeit im Test, nicht das Startverhalten jedes Fahrzeugs."
+    },
+    {
+      "title": "Wenig gefahren? Tank prüfen.",
+      "text": "Unser Tipp: Vor Frost den letzten Tankzeitpunkt prüfen. Rechtzeitig Winterdiesel tanken und Filterwartung beachten. Additive nur nach Herstellerfreigabe."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aral: PKW-Diesel, Kältestabilität",
+      "published": null,
+      "url": "https://www.aral.de/de/global/retail/tanken/unsere-kraftstoffe/aral-pkw-diesel.html",
+      "supports": "Hersteller-Primärquelle: saisonale Anpassung gemäß DIN EN 590 und CFPP-Filtrierbarkeit; Normgrenzwert -20 °C. Produktspezifisches -22-Grad-Werbeversprechen nicht als allgemeine Garantie übernommen."
+    },
+    {
+      "title": "ADAC: Winterdiesel",
+      "published": "2026-01-08",
+      "url": "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/winterdiesel/",
+      "supports": "Unabhängiger Abgleich: Paraffinteilchen verstopfen Filter, saisonales Angebot Mitte November bis Februar, rechtzeitiges Tanken mit wenig Sommerdieselrest, Filterwartung und Herstellerfreigabe für Additive."
+    }
+  ],
+  "editorial_notes": "Keine Panne diagnostiziert, keine individuelle Frost- oder Startgarantie. CFPP als Prüfwert eingeordnet, nicht als Gefrierpunkt. Kalenderwechsel-Aussage und Wenigfahrer-Tipp eigene Einordnung auf Basis des Sommerdieselrest-Hinweises.",
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png"
+  ],
+  "rights": "Eigene Textgrafiken und schematische Motorzeichnung; keine Fremdfotos, Logos oder Messdiagramme.",
+  "publication_blocker": "Konkrete Nutzerfreigabe fehlt; öffentlicher Medienupload zu Metricool unverifiziert."
+}

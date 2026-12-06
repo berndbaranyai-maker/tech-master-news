@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,000
+Das Bremspedal pulsiert bei einer starken Bremsung? Das kann das ABS sein. Dieser Eingriff kann sich ungewohnt anfühlen.
+
+2
+00:00:07,000 --> 00:00:14,000
+Droht ein Rad zu blockieren, senkt das System dort den Bremsdruck. Dreht es wieder freier, erhöht es den Druck erneut.
+
+3
+00:00:14,000 --> 00:00:21,000
+So unterstützt ABS die Lenkfähigkeit beim Bremsen. Zusätzliche Reifenhaftung kann es aber nicht herzaubern.
+
+4
+00:00:21,000 --> 00:00:28,000
+Bei einer Gefahrenbremsung mit funktionierendem ABS das Pedal kräftig gedrückt halten. Nicht aus Schreck wegen des Pulsierens loslassen.
+
+5
+00:00:28,000 --> 00:00:35,000
+Aber: Nicht jede Vibration ist automatisch normal. Ungewöhnliche Bremsprobleme und Warnanzeigen gehören fachkundig geprüft.
+
+6
+00:00:35,000 --> 00:00:42,000
+Unser Tipp: Anleitung lesen und das Bremsgefühl im betreuten Fahrsicherheitstraining kennenlernen. Hast du ABS schon einmal gespürt?

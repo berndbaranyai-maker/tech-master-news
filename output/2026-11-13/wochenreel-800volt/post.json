@@ -1,0 +1,61 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "REEL",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-13",
+  "headline": "800 Volt heißt nicht automatisch halbe Ladezeit",
+  "editorial_type": "Technik-Erklärvideo mit aktuellem ADAC-Ladevergleich als Anlass",
+  "duration_seconds": 35,
+  "audio": "Stummes Text-Reel. Sprechertext separat vorbereitet, nicht eingesprochen. AAC-Spur enthält Stille.",
+  "caption": "800 Volt = halbe Ladezeit? So einfach ist es nicht. 🔌⚡\n\nEine höhere Spannung kann hohe Ladeleistungen erleichtern. Für deinen Ladestopp zählen aber auch Ladekurve, Batteriebedingungen und passende Infrastruktur.\n\nUnser Tipp: Vergleiche gemessene Ladezeiten im selben Ladebereich, etwa von 10 auf 80 Prozent, statt nur maximale kW-Werte oder Volt-Zahlen.\n\nWas ist dir wichtiger: mehr Reichweite oder kürzere Ladepausen?\n\nTechnik-Erklärvideo, kein eigener Fahrzeugtest. Das Physik-Beispiel im Clip ist keine Ladezeitprognose.\nQuellen: ADAC Ladevergleich (12.11.2026), ADAC 400/800 Volt (02.12.2025), Hyundai E-GMP-Plattformerklärung (ohne eindeutig ausgewiesenes Veröffentlichungsdatum).\n\n#Elektromobilität #800Volt #Schnellladen #Autotechnik #TechMasterNews",
+  "slides": [
+    {
+      "title": "800 Volt. Halbe Ladezeit?",
+      "text": "800 Volt klingt nach doppelt so schnell. Doch die Spannung allein verrät dir nicht, wie kurz dein Ladestopp wird."
+    },
+    {
+      "title": "Mehr Spannung. Weniger Strom.",
+      "text": "Bei gleicher elektrischer Leistung braucht doppelte Spannung nur die halbe Stromstärke. Das ist Physik, keine gemessene Ladezeit."
+    },
+    {
+      "title": "Die Ladekurve zählt.",
+      "text": "Für die Pause zählt die Leistung über den gesamten Ladevorgang. Ein hoher Spitzenwert wird nicht dauerhaft gehalten."
+    },
+    {
+      "title": "Auto und Säule müssen passen.",
+      "text": "Batterie, Temperatur und Ladesäule beeinflussen das Ergebnis. Auch die Kompatibilität mit der Ladestation hängt vom konkreten Modell ab."
+    },
+    {
+      "title": "Vergleiche Zeit statt Schlagworte.",
+      "text": "Unser Tipp: Vergleiche gemessene Ladezeiten für denselben Ladebereich. Was zählt für dich mehr: Reichweite oder kurze Ladepausen?"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADAC: Schnellladen und Langstrecke 2026",
+      "published": "2026-11-12",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/schnellladen-langstrecke-ladekurven-2026/",
+      "supports": "Ladeleistung ändert sich im Verlauf; vergleichbare Messungen und Ladebereich sind entscheidend; Temperatur und Akkufüllstand relevant."
+    },
+    {
+      "title": "ADAC: 400 oder 800 Volt",
+      "published": "2025-12-02",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/elektroauto/elektroauto-400-oder-800-volt/",
+      "supports": "Höhere Spannung ermöglicht hohe Leistung bei geringerer Stromstärke; modellabhängige Ladeinfrastrukturkompatibilität. Keine Modellpreise oder veralteten Listenwerte übernommen."
+    },
+    {
+      "title": "Hyundai: E-GMP-Plattformerklärung",
+      "published": null,
+      "url": "https://www.hyundai.news/de/articles/press-releases/hyundai-motor-group-entwickelt-neue-elektrofahrzeug-plattform-e-gmp.html",
+      "supports": "Hersteller-Primärquelle zu 400/800-V-Kompatibilität als technischem Implementierungsmerkmal; ADAC zum unabhängigen Abgleich. Keine alten Leistungs-/Reichweitenversprechen übernommen."
+    }
+  ],
+  "calculation": "P = U × I. Bei konstantem P gilt I=P/U. Doppelte Spannung halbiert im idealisierten Vergleich den Strom, nicht automatisch die Ladedauer.",
+  "media": [
+    "reel.mp4"
+  ],
+  "rights": "Eigene Textszenen und schematische Batteriezeichnung; keine fremden Fotos, Musik, Logos oder Sprecheraufnahme.",
+  "publication_blocker": "Individuelle Freigabe fehlt. Medienupload zu Metricool nicht verifiziert."
+}

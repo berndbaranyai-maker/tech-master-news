@@ -1,0 +1,62 @@
+{
+  "account": "woo.tech.master",
+  "language": "de",
+  "format": "POST",
+  "status": "PENDING_REVIEW",
+  "sources_checked": true,
+  "checked_at": "2026-11-07",
+  "headline": "Winterreifen: Gesetzliches Minimum und Sicherheitsempfehlung",
+  "illustration": "tread",
+  "caption": "Winterreifen: 1,6 mm gesetzliches Minimum – aber reicht das für den Winter? 🛞\n\nFür Pkw in Deutschland verlangt § 36 StVZO mindestens 1,6 mm im Hauptprofil. Das ist die gesetzliche Untergrenze, keine Zusage für gute Wintereigenschaften.\n\nDas LKA Rheinland-Pfalz empfiehlt in seiner Meldung vom 06.11.2026 aus Sicherheitsgründen mindestens 4 mm. Der ADAC untersuchte fünf Winterreifenmodelle mit künstlich auf 4 und 2 mm reduziertem Profil: Zwischen diesen Stufen verschlechterten sich die Leistungen deutlich, besonders beim Aquaplaning. Das sind Testergebnisse unter den jeweiligen Versuchsbedingungen, keine pauschale Bremswegformel für jedes Auto.\n\nUnser Tipp: Vor der nächsten Winterfahrt die Profiltiefe messen und bei knappem Profil den Wechsel rechtzeitig planen. Das gilt unabhängig vom Antrieb – auch beim E-Auto.\n\nWann hast du das Profil zuletzt geprüft?\n\nQuellen: LKA Rheinland-Pfalz (06.11.2026), ADAC „Millimeter, die entscheiden“ (08.09.2026), § 36 Abs. 3 StVZO. Angaben beziehen sich auf Deutschland.\n\n#Autotechnik #Winterreifen #Reifenprofil #Verkehrssicherheit #TechMasterNews",
+  "sources": [
+    {
+      "title": "LKA Rheinland-Pfalz: Bei Schnee und Glätte sicher unterwegs",
+      "published": "2026-11-06",
+      "url": "https://www.presseportal.de/blaulicht/pm/29763/6385385",
+      "supports": "Aktueller Anlass und Empfehlung mindestens 4 mm."
+    },
+    {
+      "title": "ADAC: Millimeter, die entscheiden",
+      "published": "2026-09-08",
+      "url": "https://presse.adac.de/meldungen/adac-ev/technik/millimeter-die-entscheiden.html",
+      "supports": "Fünf Winterreifenmodelle, maschinell auf 4 und 2 mm abgetragen, deutlicher Leistungsabfall dazwischen. Keine unabhängige Replikation des Tests behauptet."
+    },
+    {
+      "title": "§ 36 Absatz 3 StVZO",
+      "published": null,
+      "url": "https://www.gesetze-im-internet.de/stvzo_2012/__36.html",
+      "supports": "Mindestens 1,6 mm im Hauptprofil über den gesamten Umfang; Hauptprofil mittlere etwa 3/4 der Laufflächenbreite."
+    }
+  ],
+  "slides": [
+    {
+      "title": "1,6 mm? Für den Winter knapp.",
+      "text": "Gesetzliches Minimum und Sicherheitsempfehlung sind zwei verschiedene Dinge. Für Pkw in Deutschland."
+    },
+    {
+      "title": "1,6 mm: die Untergrenze.",
+      "text": "§ 36 StVZO verlangt mindestens 1,6 mm im Hauptprofil über den gesamten Umfang. Das garantiert keine guten Wintereigenschaften."
+    },
+    {
+      "title": "4 mm: die Empfehlung.",
+      "text": "Das LKA Rheinland-Pfalz empfiehlt mindestens 4 mm aus Sicherheitsgründen. Meldung vom 06.11.2026 – keine neue gesetzliche Grenze."
+    },
+    {
+      "title": "Was der ADAC gemessen hat.",
+      "text": "Fünf Winterreifenmodelle, künstlich auf 4 und 2 mm abgetragen. Dazwischen deutlich schlechtere Leistungen, besonders beim Aquaplaning."
+    },
+    {
+      "title": "Vor der Winterfahrt messen.",
+      "text": "Profil prüfen und den Wechsel rechtzeitig planen. Wann hast du zuletzt nachgemessen? Quellen und Testeinordnung in der Caption."
+    }
+  ],
+  "media": [
+    "slide-01.png",
+    "slide-02.png",
+    "slide-03.png",
+    "slide-04.png",
+    "slide-05.png"
+  ],
+  "rights": "Eigene Textgrafiken, keine fremden Fotos, Logos oder Artikelabbildungen.",
+  "publication_blocker": "Media upload to Metricool not verified; no publishing without explicit approval."
+}
