@@ -5,3 +5,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .DS_Store
+# Build-Ergebnisse (Videos nur als Actions-Artefakt, nicht im Repo)
+build/
+site/
+output/**/*.mp4

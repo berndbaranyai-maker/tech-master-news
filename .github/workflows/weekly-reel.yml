@@ -1,0 +1,96 @@
+name: Tech-Master wöchentliches Bauteil-Reel
+on:
+  schedule:
+    # Sonntag 18:03 Uhr Wien: Winterzeit (UTC+1) bzw. Sommerzeit (UTC+2); das Gate wählt den passenden Lauf.
+    - cron: '3 17 * * 0'
+    - cron: '3 16 * * 0'
+  workflow_dispatch:
+    inputs:
+      draft:
+        description: 'Nur Video erzeugen, nicht auf Instagram posten'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: tech-master
+  cancel-in-progress: false
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          offset="$(TZ=Europe/Vienna date +%z)"
+          run=false
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then run=true
+          elif [[ "$SCHEDULE" == "3 17 * * 0" && "$offset" == "+0100" ]]; then run=true
+          elif [[ "$SCHEDULE" == "3 16 * * 0" && "$offset" == "+0200" ]]; then run=true
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
+  reel:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m unittest discover -s tests -v
+      - name: Bauteil wählen, Skript schreiben, Reel rendern
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python -m tech_master.pipeline --mode weekly ${{ inputs.draft && '--draft' || '' }}
+      - name: Medien für Instagram bereitstellen (GitHub Pages)
+        id: pages_upload
+        if: hashFiles('site/**') != ''
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Pages veröffentlichen
+        id: deployment
+        if: steps.pages_upload.outcome == 'success'
+        uses: actions/deploy-pages@v4
+      - name: Reel auf Instagram posten
+        if: steps.deployment.outcome == 'success'
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          MEDIA_BASE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python -m tech_master.pipeline --mode publish --kind reel
+      - name: Ergebnis und Historie sichern
+        if: always()
+        run: |
+          git config user.name 'tech-master-bot'
+          git config user.email 'tech-master-bot@users.noreply.github.com'
+          git add data/state.json output/
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: wöchentliches Reel [skip ci]'
+            git pull --rebase --autostash
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tech-master-reel-${{ github.run_number }}
+          path: |
+            output/
+            site/
+          if-no-files-found: ignore
+          retention-days: 60

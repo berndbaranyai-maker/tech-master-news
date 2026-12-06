@@ -1,0 +1,167 @@
+{
+  "_info": "Reihenfolge der Bauteile für das wöchentliche Reel. Einträge mit 'script' sind fertig geschrieben; bei Einträgen nur mit 'component' schreibt die KI das Skript.",
+  "queue": [
+    {
+      "component": "Lambdasonde",
+      "script": {
+        "component": "Lambdasonde",
+        "hook": "Ein kleiner Sensor im Auspuff entscheidet, wie viel Sprit dein Motor verbrennt. Das ist die Lambdasonde.",
+        "cover_text": "Der Sensor, der deinen Verbrauch steuert",
+        "segments": [
+          {"heading": "Aufgabe", "voice": "Die Lambdasonde misst, wie viel Restsauerstoff im Abgas steckt. Daraus erkennt das Motorsteuergerät, ob das Gemisch zu fett oder zu mager ist, und korrigiert die Einspritzmenge laufend.", "bullets": ["Misst Restsauerstoff im Abgas", "Meldet fett oder mager", "Regelt die Einspritzmenge"]},
+          {"heading": "So funktioniert sie", "voice": "Im Inneren sitzt eine Keramik aus Zirkoniumdioxid. Ist sie heiß, entsteht je nach Sauerstoffunterschied zwischen Abgas und Außenluft eine Spannung. Eine Heizung bringt die Sonde nach dem Kaltstart schnell auf Betriebstemperatur.", "bullets": ["Keramik aus Zirkoniumdioxid", "Spannung durch O2-Unterschied", "Beheizt für schnellen Start"]},
+          {"heading": "Typische Defekte", "voice": "Mit der Zeit altert die Sonde durch Ruß, Öl oder Zusätze im Kraftstoff. Sie reagiert dann träge. Die Folgen: höherer Verbrauch, unruhiger Leerlauf, Motorkontrollleuchte und im schlimmsten Fall ein beschädigter Katalysator.", "bullets": ["Höherer Verbrauch", "Motorkontrollleuchte", "Kat kann leiden"]},
+          {"heading": "Tipp", "voice": "Moderne Autos haben meist zwei Sonden: eine vor und eine hinter dem Kat. Leuchtet die Motorkontrollleuchte, lass den Fehlerspeicher auslesen, statt auf Verdacht Teile zu tauschen.", "bullets": ["Meist zwei Sonden verbaut", "Erst Fehlerspeicher lesen", "Nicht auf Verdacht tauschen"]}
+        ],
+        "outro": "Folge Tech-Master, nächste Woche erklären wir das nächste Bauteil.",
+        "caption": "Bauteil der Woche: die Lambdasonde 🔧\n\nSie misst den Restsauerstoff im Abgas und sorgt dafür, dass dein Motor genau so viel Kraftstoff bekommt, wie er braucht. Wird sie träge, steigen Verbrauch und Emissionen.\n\nHattest du schon mal einen Lambdasonden-Fehler im Speicher? Schreib es in die Kommentare!",
+        "hashtags": ["#lambdasonde", "#kfz", "#autowerkstatt", "#motortechnik", "#carmechanic", "#autoexplained"]
+      }
+    },
+    {
+      "component": "Turbolader",
+      "script": {
+        "component": "Turbolader",
+        "hook": "Wie holt ein kleiner Motor so viel Leistung raus? Die Antwort dreht sich bis zu zweihunderttausend Mal pro Minute: der Turbolader.",
+        "cover_text": "Mehr Leistung aus weniger Hubraum",
+        "segments": [
+          {"heading": "Aufgabe", "voice": "Der Turbolader drückt mehr Luft in die Zylinder. Mehr Luft heißt, es kann mehr Kraftstoff verbrannt werden. So bringt ein kleiner Motor die Leistung eines großen und verbraucht im Alltag oft weniger.", "bullets": ["Presst mehr Luft in den Motor", "Mehr Leistung pro Hubraum", "Basis für Downsizing"]},
+          {"heading": "So funktioniert er", "voice": "Das Abgas treibt ein Turbinenrad an. Auf derselben Welle sitzt ein Verdichterrad, das Frischluft ansaugt und verdichtet. Weil verdichtete Luft heiß wird, kühlt sie ein Ladeluftkühler, bevor sie in den Motor strömt.", "bullets": ["Abgas treibt die Turbine", "Verdichter auf gleicher Welle", "Ladeluftkühler kühlt die Luft"]},
+          {"heading": "Typische Defekte", "voice": "Die Welle läuft in einem Ölfilm. Fehlt Öl oder ist es verschmutzt, leiden die Lager. Warnzeichen sind pfeifende Geräusche, blauer Rauch, Ölverlust oder plötzlich fehlende Leistung mit Notlauf.", "bullets": ["Pfeifen oder Heulen", "Blauer Rauch, Ölverlust", "Leistungsverlust, Notlauf"]},
+          {"heading": "Tipp", "voice": "Gönn dem Turbo Ölwechsel nach Vorgabe und fahr kalt nicht gleich Vollgas. Nach langer Volllastfahrt hilft es, die letzten Kilometer ruhig zu fahren, damit er abkühlen kann.", "bullets": ["Ölwechsel nach Vorgabe", "Kalt nicht voll belasten", "Nach Volllast ruhig ausrollen"]}
+        ],
+        "outro": "Folge Tech-Master für jede Woche ein neues Bauteil, einfach erklärt.",
+        "caption": "Bauteil der Woche: der Turbolader 🌀\n\nAbgas treibt eine Turbine an, die Frischluft verdichtet. So holt ein kleiner Motor erstaunlich viel Leistung raus. Mit gutem Öl und etwas Gefühl beim Kaltstart hält er lange.\n\nFährst du einen Turbo? Wie viele Kilometer hat er schon drauf?",
+        "hashtags": ["#turbolader", "#turbo", "#motortechnik", "#kfz", "#cartech", "#autoexplained"]
+      }
+    },
+    {
+      "component": "Dieselpartikelfilter",
+      "script": {
+        "component": "Dieselpartikelfilter",
+        "hook": "Ohne ihn käme aus jedem Diesel schwarzer Ruß. Heute schauen wir uns den Dieselpartikelfilter an.",
+        "cover_text": "Warum Kurzstrecke ihm schadet",
+        "segments": [
+          {"heading": "Aufgabe", "voice": "Der Dieselpartikelfilter fängt die Rußpartikel aus dem Abgas auf. Moderne Filter halten den allergrößten Teil davon zurück, deshalb bleibt das Endrohr bei aktuellen Dieseln sauber.", "bullets": ["Fängt Rußpartikel auf", "Hält den Großteil zurück", "Sauberes Endrohr"]},
+          {"heading": "So funktioniert er", "voice": "Der Filter besteht aus einem keramischen Wabenkörper. Die Kanäle sind wechselseitig verschlossen, das Abgas muss durch die porösen Wände. Der Ruß bleibt hängen und wird bei hoher Temperatur regelmäßig zu Asche verbrannt. Das nennt man Regeneration.", "bullets": ["Keramischer Wabenkörper", "Abgas strömt durch die Wände", "Ruß wird verbrannt"]},
+          {"heading": "Typische Probleme", "voice": "Bei viel Kurzstrecke wird der Filter nie heiß genug, die Regeneration bricht ab und er setzt sich zu. Dann leuchtet die Warnleuchte, der Motor geht in den Notlauf. Auch Asche sammelt sich über die Jahre an.", "bullets": ["Kurzstrecke verstopft ihn", "Warnleuchte und Notlauf", "Asche sammelt sich an"]},
+          {"heading": "Tipp", "voice": "Fahr regelmäßig zwanzig Minuten am Stück auf Landstraße oder Autobahn. Leuchtet die Filter-Warnleuchte, nicht ignorieren. Und nutze das vorgeschriebene Low-SAPS-Motoröl, das bildet weniger Asche.", "bullets": ["Regelmäßig längere Fahrten", "Warnleuchte ernst nehmen", "Richtiges Motoröl nutzen"]}
+        ],
+        "outro": "Folge Tech-Master, nächste Woche gibt es das nächste Bauteil.",
+        "caption": "Bauteil der Woche: der Dieselpartikelfilter 🧱\n\nEin Keramik-Wabenkörper fängt den Ruß auf und verbrennt ihn regelmäßig. Sein größter Feind: ständige Kurzstrecke.\n\nWie oft fährst du längere Strecken mit deinem Diesel?",
+        "hashtags": ["#dpf", "#dieselpartikelfilter", "#diesel", "#kfz", "#abgastechnik", "#carmaintenance"]
+      }
+    },
+    {
+      "component": "Zweimassenschwungrad",
+      "script": {
+        "component": "Zweimassenschwungrad",
+        "hook": "Warum vibriert dein Auto beim Anfahren kaum, obwohl der Motor ständig ruckelt? Dank des Zweimassenschwungrads.",
+        "cover_text": "Der unsichtbare Vibrationskiller",
+        "segments": [
+          {"heading": "Aufgabe", "voice": "Ein Verbrennungsmotor liefert seine Kraft in Stößen, mit jeder Zündung ein Ruck. Das Zweimassenschwungrad schluckt diese Drehschwingungen, bevor sie ins Getriebe gelangen. Das schont Bauteile und sorgt für Ruhe im Innenraum.", "bullets": ["Dämpft Drehschwingungen", "Schont das Getriebe", "Weniger Dröhnen"]},
+          {"heading": "So funktioniert es", "voice": "Statt einer Schwungscheibe gibt es zwei Massen. Eine sitzt am Motor, eine an der Kupplung. Dazwischen arbeiten Bogenfedern in einem Fettbett. Sie lassen die beiden Hälften leicht gegeneinander verdrehen und fangen die Stöße ab.", "bullets": ["Zwei getrennte Massen", "Bogenfedern dazwischen", "Hälften verdrehen sich leicht"]},
+          {"heading": "Typische Defekte", "voice": "Mit der Zeit verschleißen Federn und Lager. Typisch sind Klappern im Leerlauf, Rasseln beim Abstellen des Motors, Rupfen beim Anfahren oder Vibrationen bei niedriger Drehzahl.", "bullets": ["Klappern im Leerlauf", "Rasseln beim Abstellen", "Vibrationen untertourig"]},
+          {"heading": "Tipp", "voice": "Dauerhaftes Fahren mit sehr niedriger Drehzahl belastet das Schwungrad stark. Schalte lieber einen Gang runter. Und wird die Kupplung getauscht, sollte das Schwungrad gleich mit geprüft werden.", "bullets": ["Nicht ständig untertourig", "Lieber runterschalten", "Bei Kupplungstausch prüfen"]}
+        ],
+        "outro": "Folge Tech-Master für jede Woche ein Bauteil in einer Minute.",
+        "caption": "Bauteil der Woche: das Zweimassenschwungrad ⚙️\n\nZwei Massen, verbunden über Bogenfedern, schlucken die Drehschwingungen des Motors. Wer oft untertourig fährt, verkürzt sein Leben.\n\nHast du schon mal das typische Klappern gehört?",
+        "hashtags": ["#zweimassenschwungrad", "#zms", "#kupplung", "#kfz", "#antriebstechnik", "#carmechanic"]
+      }
+    },
+    {
+      "component": "Hochvoltbatterie im E-Auto",
+      "script": {
+        "component": "Hochvoltbatterie",
+        "hook": "Das teuerste Bauteil im Elektroauto wiegt oft mehrere hundert Kilo. Schauen wir rein in die Hochvoltbatterie.",
+        "cover_text": "So ist der E-Auto-Akku aufgebaut",
+        "segments": [
+          {"heading": "Aufgabe", "voice": "Die Hochvoltbatterie speichert die Energie für den Elektromotor. Sie arbeitet meist mit rund vierhundert oder achthundert Volt. Ihre Kapazität bestimmt, wie weit das Auto mit einer Ladung kommt.", "bullets": ["Speichert die Fahrenergie", "Meist 400 oder 800 Volt", "Bestimmt die Reichweite"]},
+          {"heading": "Aufbau", "voice": "Je nach Bauform sind rund hundert bis mehrere tausend Lithium-Ionen-Zellen zu Modulen und einem Pack verschaltet. Ein Batteriemanagementsystem überwacht jede Zellspannung und die Temperatur. Eine Flüssigkeitskühlung hält den Akku im Wohlfühlbereich.", "bullets": ["Zellen, Module, Pack", "Batteriemanagement wacht", "Kühlung regelt Temperatur"]},
+          {"heading": "Alterung", "voice": "Jeder Akku verliert langsam Kapazität. Hohe Temperaturen, dauerhaft hundert Prozent Ladestand und sehr häufiges Schnellladen beschleunigen das. Viele Hersteller geben acht Jahre Garantie auf einen Großteil der Kapazität.", "bullets": ["Kapazität sinkt langsam", "Hitze und 100 % stressen", "Oft 8 Jahre Garantie"]},
+          {"heading": "Tipp", "voice": "Im Alltag reicht es meist, bis achtzig Prozent zu laden, und für lange Fahrten voll. Ganz wichtig: Arbeiten am Hochvoltsystem nur durch geschultes Fachpersonal. Die orangen Kabel sind tabu.", "bullets": ["Alltag: bis 80 % laden", "Langstrecke: ruhig voll", "Orange Kabel nur für Profis"]}
+        ],
+        "outro": "Folge Tech-Master, nächste Woche wartet das nächste Bauteil.",
+        "caption": "Bauteil der Woche: die Hochvoltbatterie 🔋\n\nViele Zellen, ein wachsames Batteriemanagement und eine aktive Kühlung. So funktioniert das Herz jedes E-Autos. Und ja: Arbeiten an den orangen Kabeln gehören nur in Profihände.\n\nBis wie viel Prozent lädst du im Alltag?",
+        "hashtags": ["#elektroauto", "#hochvolt", "#akku", "#emobility", "#evbattery", "#kfztechnik"]
+      }
+    },
+    {
+      "component": "Bremssattel und Bremsscheibe",
+      "script": {
+        "component": "Scheibenbremse",
+        "hook": "Von hundert auf null in wenigen Sekunden: Das schafft die Scheibenbremse. So funktioniert sie.",
+        "cover_text": "Wie dein Auto wirklich anhält",
+        "segments": [
+          {"heading": "Aufgabe", "voice": "Die Bremse wandelt Bewegungsenergie durch Reibung in Wärme um. An der Vorderachse leistet sie den Großteil der Arbeit, weil sich beim Bremsen das Gewicht nach vorn verlagert.", "bullets": ["Bewegung wird zu Wärme", "Vorderachse bremst am meisten", "Gewicht verlagert sich"]},
+          {"heading": "So funktioniert sie", "voice": "Trittst du aufs Pedal, baut die Hydraulik Druck auf. Im Bremssattel drücken Kolben die Beläge von beiden Seiten gegen die Scheibe. Innenbelüftete Scheiben haben Kanäle, damit die Hitze schneller abgeführt wird.", "bullets": ["Hydraulik baut Druck auf", "Kolben pressen die Beläge", "Belüftete Scheibe kühlt"]},
+          {"heading": "Warnzeichen", "voice": "Quietschen oder Schleifen, ein pulsierendes Pedal, ein Ziehen zur Seite oder ein längerer Bremsweg sind Warnsignale. Viele Autos melden abgefahrene Beläge über einen Verschleißkontakt im Cockpit.", "bullets": ["Schleifen oder Quietschen", "Pedal pulsiert", "Auto zieht zur Seite"]},
+          {"heading": "Tipp", "voice": "Bremsflüssigkeit zieht Wasser und sollte laut Herstellervorgabe, meist alle zwei Jahre, gewechselt werden. Arbeiten an der Bremse gehören in die Fachwerkstatt, hier geht es um deine Sicherheit.", "bullets": ["Bremsflüssigkeit wechseln", "Meist alle 2 Jahre", "Arbeiten nur vom Profi"]}
+        ],
+        "outro": "Folge Tech-Master für jede Woche ein Bauteil, einfach erklärt.",
+        "caption": "Bauteil der Woche: die Scheibenbremse 🛑\n\nHydraulik, Kolben, Beläge und eine belüftete Scheibe verwandeln Tempo in Wärme. Warnzeichen wie Schleifen oder ein pulsierendes Pedal solltest du nie ignorieren.\n\nWann hast du zuletzt deine Bremsflüssigkeit wechseln lassen?",
+        "hashtags": ["#bremse", "#bremsscheibe", "#kfz", "#fahrsicherheit", "#brakes", "#autowerkstatt"]
+      }
+    },
+    {
+      "component": "Thermostat"
+    },
+    {
+      "component": "Zündkerze"
+    },
+    {
+      "component": "Raddrehzahlsensor (ABS-Sensor)"
+    },
+    {
+      "component": "Abgasrückführungsventil (AGR)"
+    },
+    {
+      "component": "SCR-Katalysator und AdBlue"
+    },
+    {
+      "component": "Steuerkette und Zahnriemen"
+    },
+    {
+      "component": "Wärmepumpe im Elektroauto"
+    },
+    {
+      "component": "Stoßdämpfer"
+    },
+    {
+      "component": "Lichtmaschine"
+    },
+    {
+      "component": "Common-Rail-Injektor"
+    },
+    {
+      "component": "Doppelkupplungsgetriebe"
+    },
+    {
+      "component": "Radarsensor für Abstandsregeltempomat"
+    },
+    {
+      "component": "Starterbatterie (12 Volt)"
+    },
+    {
+      "component": "Ladeanschluss CCS und Ladekommunikation"
+    },
+    {
+      "component": "Wasserpumpe"
+    },
+    {
+      "component": "Elektrische Servolenkung"
+    },
+    {
+      "component": "Katalysator (Dreiwege-Kat)"
+    },
+    {
+      "component": "Reifendruck-Kontrollsystem (RDKS)"
+    },
+    {
+      "component": "Nockenwellenverstellung"
+    },
+    {
+      "component": "Rekuperation im Elektroauto"
+    }
+  ]
+}

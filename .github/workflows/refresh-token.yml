@@ -1,0 +1,39 @@
+name: Tech-Master Instagram-Token verlängern
+on:
+  schedule:
+    - cron: '17 4 * * 1'   # jeden Montag
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests Pillow
+      - name: Token verlängern und als Secret speichern
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$INSTAGRAM_ACCESS_TOKEN" ]; then echo "Kein INSTAGRAM_ACCESS_TOKEN gesetzt."; exit 0; fi
+          python - <<'PY'
+          import os
+          from tech_master.instagram import refresh_token
+          body = refresh_token(os.environ["INSTAGRAM_ACCESS_TOKEN"])
+          print(f"::add-mask::{body['access_token']}")
+          days = int(body.get("expires_in", 0)) // 86400
+          print(f"Token verlängert, gültig noch {days} Tage.")
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              f.write(f"NEW_TOKEN={body['access_token']}\n")
+          PY
+          if [ -n "$GH_TOKEN" ]; then
+            gh secret set INSTAGRAM_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$NEW_TOKEN"
+            echo "Secret INSTAGRAM_ACCESS_TOKEN aktualisiert."
+          else
+            echo "::warning::GH_PAT fehlt – neuer Token konnte nicht gespeichert werden. Siehe README."
+          fi
