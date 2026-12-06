@@ -1,7 +1,10 @@
-"""Täglich Kfz-Feeds lesen, einen geprüften Entwurf vorbereiten, lokal ablegen.
+"""Tech-Master: tägliche positive Kfz-Technik-News und wöchentliches Bauteil-Reel für Instagram.
 
-ACHTUNG: Kein Social-Media-Publishing. Beiträge bleiben bis zur Quellenprüfung
-und bewusster Freigabe ENTWURF. RSS-Texte allein gelten NICHT als Faktencheck.
+Modi:
+  --mode daily     News sammeln, KI-Post schreiben, Karussell rendern  → output/<datum>/news.json
+  --mode weekly    Nächstes Bauteil wählen, Skript + Reel erzeugen     → output/<datum>/reel.json
+  --mode publish   Fertige Inhalte des Tages über die Instagram API veröffentlichen
+Medien für Instagram landen zusätzlich in site/media/<datum>/ (wird über GitHub Pages öffentlich ausgeliefert).
 """
 from __future__ import annotations
 
@@ -11,53 +14,35 @@ import html
 import json
 import os
 import re
+import shutil
+import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from . import design, writer
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / "data" / "state.json"
 OUT = ROOT / "output"
+SITE = ROOT / "site"
 CONFIG = ROOT / "config" / "feeds.json"
-LOCAL_TIMEZONE = ZoneInfo("Europe/Vienna")
-
-EDITORIAL_PRIORITY = {
-    "rückruf": 10,
-    "fahrstopp": 10,
-    "brandgefahr": 9,
-    "batteriebrand": 9,
-    "softwarefehler": 8,
-    "sicherheitsrisiko": 8,
-    "airbag": 7,
-    "brems": 7,
-    "hauptuntersuchung": 7,
-    "tüv": 7,
-    "werkstatt": 6,
-    "diagnose": 6,
-    "reparatur": 5,
-    "defekt": 5,
-    "störanfällig": 5,
-    "warnleuchte": 5,
-}
-
-EDITORIAL_PENALTIES = {
-    "flotte": -4,
-    "ladeangebot": -4,
-    "förderprogramm": -3,
-    "marktanteil": -3,
-    "ladepark": -3,
-    "schiff": -4,
-    "bus": -2,
-    "steuer": -2,
-    "stellen": -2,
-    "finanzierung": -2,
-}
+COMPONENTS = ROOT / "config" / "components.json"
+CHANNEL = design.CHANNEL
+LOCAL_TIMEZONE = ZoneInfo(CHANNEL.get("timezone", "Europe/Vienna"))
 
 TITLE_STOPWORDS = {
-    "als", "aus", "bei", "das", "der", "die", "ein", "eine", "einer", "erneut",
-    "für", "gilt", "mehr", "mit", "nach", "noch", "und", "von", "was", "wegen",
+    "als", "aus", "bei", "das", "der", "die", "ein", "eine", "einer", "erneut", "für", "gilt",
+    "mehr", "mit", "nach", "noch", "und", "von", "was", "wegen", "neue", "neuer", "neues",
 }
+HARD_EXCLUDE = -8  # Summe negativer Signale, ab der eine Meldung nie gewählt wird
+
+
+# ---------------------------------------------------------------- Hilfsfunktionen
+
+def today() -> str:
+    return datetime.now(LOCAL_TIMEZONE).strftime("%Y-%m-%d")
 
 
 def clean_text(value: str, limit: int = 1000) -> str:
@@ -72,325 +57,361 @@ def strip_publisher_suffix(title: str, publisher: str) -> str:
 
 
 def stable_key(article: dict) -> str:
-    # Identische URLs werden wiedererkannt; keine Textpassagen ungeprüft kopieren.
     basis = article.get("url") or article.get("title", "")
     return hashlib.sha256(basis.encode("utf-8")).hexdigest()
 
 
-def editorial_signals(article: dict) -> list[str]:
-    title = article.get("title", "").casefold()
-    return [term for term in EDITORIAL_PRIORITY if term in title]
+def term_hits(text: str, terms: dict) -> dict:
+    """Begriffe als Wortanfang finden (max. 4 Zeichen Endung), z. B. 'rückruf' → 'Rückrufe'."""
+    text = text.casefold()
+    return {t: w for t, w in terms.items() if re.search(rf"\b{re.escape(t)}\w{{0,4}}\b", text)}
 
 
-def rank(article: dict, topics: list[str]) -> int:
-    text = (article["title"] + " " + article["summary"]).casefold()
-    title = article["title"].casefold()
-    topic_score = sum(1 for term in topics if term.casefold() in text)
-    priority_score = sum(weight for term, weight in EDITORIAL_PRIORITY.items() if term in title)
-    penalty_score = sum(weight for term, weight in EDITORIAL_PENALTIES.items() if term in title)
-    return topic_score + priority_score + penalty_score + (2 if article.get("published") else 0)
+def negative_score(article: dict, config: dict) -> int:
+    text = f"{article['title']} {article.get('summary', '')}"
+    return sum(term_hits(text, config.get("negative_terms", {})).values())
 
 
-def story_key(article: dict) -> str:
-    """Gleiche Meldungen aus Direktfeed und Google News zusammenführen."""
-    title = strip_publisher_suffix(article.get("title", ""), article.get("publisher", ""))
-    normalized = re.sub(r"[^a-z0-9äöüß]+", " ", title.casefold()).strip()
-    return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+def rank(article: dict, config: dict) -> int:
+    text = f"{article['title']} {article.get('summary', '')}"
+    topics = sum(1 for t in config["topics"] if t.casefold() in text.casefold())
+    positive = sum(term_hits(text, config.get("positive_terms", {})).values())
+    return topics + positive + negative_score(article, config) + (2 if article.get("body") else 0)
 
 
 def story_tokens(article: dict) -> set[str]:
     title = strip_publisher_suffix(article.get("title", ""), article.get("publisher", ""))
     tokens = re.findall(r"[a-z0-9äöüß]+", title.casefold())
-    normalized = {token[:-1] if token.endswith("s") and len(token) > 5 else token for token in tokens}
-    return {token for token in normalized if len(token) > 2 and token not in TITLE_STOPWORDS}
+    normalized = {t[:-1] if t.endswith("s") and len(t) > 5 else t for t in tokens}
+    return {t for t in normalized if len(t) > 2 and t not in TITLE_STOPWORDS}
 
 
 def stories_similar(left: dict, right: dict) -> bool:
-    if story_key(left) == story_key(right):
+    a, b = story_tokens(left), story_tokens(right)
+    if a and a == b:
         return True
-    left_tokens, right_tokens = story_tokens(left), story_tokens(right)
-    shared = left_tokens & right_tokens
-    union = left_tokens | right_tokens
+    shared, union = a & b, a | b
     return len(shared) >= 3 and bool(union) and len(shared) / len(union) >= 0.4
 
 
-def select_shortlist(articles: list[dict], limit: int = 5) -> list[dict]:
-    """Neben dem Sieger möglichst verschiedene redaktionelle Blickwinkel zeigen."""
-    selected = []
-    themes = set()
-    for article in articles:
-        signals = editorial_signals(article)
-        theme = next((signal for signal in signals if signal != "rückruf"), "allgemein")
-        if not selected or theme not in themes:
-            selected.append(article)
-            themes.add(theme)
-        if len(selected) == limit:
-            return selected
-    for article in articles:
-        if article not in selected:
-            selected.append(article)
-        if len(selected) == limit:
-            break
-    return selected
-
-
 def load_state() -> dict:
-    if STATE.exists():
-        return json.loads(STATE.read_text(encoding="utf-8"))
-    return {"seen": [], "latest": None}
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    state.setdefault("seen", [])
+    state.setdefault("posted", [])
+    state.setdefault("reels_done", [])
+    return state
 
 
-def read_feeds(config: dict) -> list[dict]:
+def save_state(state: dict) -> None:
+    state["seen"] = list(dict.fromkeys(state["seen"]))[-3000:]
+    state["posted"] = state["posted"][-400:]
+    state.pop("latest", None)
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def write_json(path: Path, data: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- Quellen
+
+def read_feeds(config: dict, report: dict | None = None) -> list[dict]:
     from calendar import timegm
     import feedparser
 
     now = datetime.now(timezone.utc).timestamp()
-    articles = []
+    articles, health = [], []
     for url in config["rss"]:
+        entry_count = 0
         try:
-            parsed = feedparser.parse(
-                url,
-                agent=config.get("user_agent", "TechMasterNews/0.2 (independent draft research)"),
-            )
+            parsed = feedparser.parse(url, agent=config.get("user_agent", "TechMasterNews/1.0"))
             status = getattr(parsed, "status", None)
             if isinstance(status, int) and status >= 400:
-                print(f"WARNUNG: RSS-Feed antwortet mit HTTP {status} ({url})")
+                health.append({"feed": url, "ok": False, "info": f"HTTP {status}"})
                 continue
-            if getattr(parsed, "bozo", False):
-                raw_error = str(getattr(parsed, "bozo_exception", "unbekannter Parsefehler"))
-                error = re.sub(r"\s+", " ", raw_error).strip()[:240] or "unbekannter Parsefehler"
-                print(f"WARNUNG: RSS-Feed ist fehlerhaft ({url}): {error}")
-            if not parsed.entries:
-                print(f"WARNUNG: Keine Beiträge aus {url}")
-                continue
-            for entry in parsed.entries[: config.get("max_items_per_feed", 35)]:
+            for entry in parsed.entries[: config.get("max_items_per_feed", 40)]:
                 published_tm = entry.get("published_parsed") or entry.get("updated_parsed")
-                published = datetime.fromtimestamp(timegm(published_tm), tz=timezone.utc).isoformat() if published_tm else None
-                if published_tm and (now - timegm(published_tm)) / 3600 > config.get("max_age_hours", 72):
+                if published_tm and (now - timegm(published_tm)) / 3600 > config.get("max_age_hours", 48):
                     continue
-                target = entry.get("link", "")
-                publisher = clean_text(entry.get("source", {}).get("title", ""), 120) if isinstance(entry.get("source"), dict) else ""
+                published = (datetime.fromtimestamp(timegm(published_tm), tz=timezone.utc).isoformat()
+                             if published_tm else None)
+                link = entry.get("link", "")
+                source = entry.get("source")
+                publisher = clean_text(source.get("title", ""), 120) if isinstance(source, dict) else ""
                 publisher = publisher or clean_text(parsed.feed.get("title", "Unbekannt"), 120)
                 title = strip_publisher_suffix(clean_text(entry.get("title", ""), 220), publisher)
-                if not title or not target.startswith("https://"):
+                if not title or not link.startswith("https://"):
                     continue
-                articles.append({
-                    "title": title,
-                    "url": target,
-                    "summary": clean_text(entry.get("summary", "")),
-                    "published": published,
-                    "publisher": publisher,
-                    "rss_feed": url,
-                })
+                body = ""
+                if entry.get("content"):
+                    body = clean_text(" ".join(c.get("value", "") for c in entry["content"]), 8000)
+                articles.append({"title": title, "url": link, "summary": clean_text(entry.get("summary", "")),
+                                 "body": body, "published": published, "publisher": publisher})
+                entry_count += 1
+            health.append({"feed": url, "ok": bool(parsed.entries), "entries": entry_count})
         except Exception as exc:
-            print(f"WARNUNG: RSS-Feed nicht erreichbar ({url}): {exc}")
-    # Zuerst nach redaktionellem Nutzen sortieren, dann nahe Dubletten entfernen.
-    ranked = sorted(
-        articles,
-        key=lambda a: (
-            rank(a, config["topics"]),
-            not a["url"].startswith("https://news.google.com/"),
-            a.get("published") or "",
-        ),
-        reverse=True,
-    )
-    unique = []
+            health.append({"feed": url, "ok": False, "info": str(exc)[:200]})
+    if report is not None:
+        report["feeds"] = health
+    ranked = sorted(articles, key=lambda a: (rank(a, config), not a["url"].startswith("https://news.google.com/"),
+                                              a.get("published") or ""), reverse=True)
+    unique: list[dict] = []
     for article in ranked:
         if not any(stories_similar(article, existing) for existing in unique):
             unique.append(article)
     return unique
 
 
-def draft_post(article: dict) -> dict:
-    """Die KI formuliert nur auf Basis des vorliegenden RSS-Eintrags.
-
-    Kein Artikelvolltext, kein unabhängiger Quellenabgleich: Freigabe ist Pflicht.
-    """
-    signals = editorial_signals(article)
-    focus = ", ".join(signal.capitalize() for signal in signals[:3]) if signals else "Kfz-Technik"
-    hook = (
-        f"{signals[0].capitalize()}: Was müssen Werkstätten und Autofahrer jetzt wissen?"
-        if signals
-        else "Was bedeutet diese Meldung konkret für Werkstätten und Autofahrer?"
-    )
-    draft = {
-        "headline": article["title"][:100],
-        "caption": (
-            "TECH-MASTER | NEWS-ENTWURF (noch nicht faktengeprüft)\n\n"
-            f"{article['title']}\n\n"
-            f"{hook}\n\n"
-            f"Redaktioneller Fokus: {focus}. Details, betroffene Modelle und technische Folgen "
-            "müssen anhand der Originalquelle geprüft werden.\n\n"
-            f"Originalmeldung prüfen: {article['url']}\n"
-            f"Quelle: {article['publisher']}"
-        ),
-        "video_hook": hook,
-    }
-    if not os.getenv("OPENAI_API_KEY"):
-        print("OPENAI_API_KEY fehlt: Nur einfacher Quellen-Entwurf erstellt.")
-        return draft
-    from openai import OpenAI
-    model = os.getenv("OPENAI_MODEL", "gpt-5.4-mini")
-    prompt = {
-        "artikel": article,
-        "regel": "Nutze ausschließlich Fakten aus Titel und RSS-Zusammenfassung. "
-                 "Unterstelle keine technischen Daten, die nicht genannt werden. "
-                 "Formuliere sachlich auf Deutsch für Kfz-Techniker und interessierte Autofahrer. "
-                 "Kein Clickbait, keine unbelegten Zahlen, keine fremden Textpassagen kopieren. "
-                 "Mache bei dünner Quellenlage klar, dass ein Faktencheck noch aussteht. "
-                 "Antworte ausschließlich als gültiges JSON-Objekt mit "
-                 "headline (max 100 Zeichen), caption (max 1500 Zeichen), video_hook."
-    }
+def fetch_body(article: dict, user_agent: str) -> str:
+    """Artikeltext der Originalseite holen (nur Absätze), damit die KI auf Fakten aus dem Text zugreift."""
+    if article.get("body") or article["url"].startswith("https://news.google.com/"):
+        return article.get("body", "")
     try:
-        response = OpenAI().responses.create(
-            model=model,
-            instructions="Du arbeitest als vorsichtiger Redakteur für Kfz-Technik. Nur belegbare Aussagen.",
-            input=json.dumps(prompt, ensure_ascii=False),
-        )
-        raw = response.output_text.strip()
-        parsed = json.loads(raw)
-        if all(isinstance(parsed.get(k), str) and parsed[k].strip() for k in draft):
-            draft.update({k: parsed[k].strip() for k in draft})
-            draft["caption"] += f"\n\nQuelle zur manuellen Prüfung: {article['url']}"
-    except Exception as exc:
-        print(f"WARNUNG: KI-Aufbereitung fehlgeschlagen ({exc}); Basisentwurf verwendet.")
-    return draft
+        import requests
+
+        resp = requests.get(article["url"], headers={"User-Agent": user_agent}, timeout=20)
+        if resp.status_code >= 400 or "html" not in resp.headers.get("content-type", ""):
+            return ""
+        paragraphs = re.findall(r"<p[^>]*>(.*?)</p>", resp.text, flags=re.S | re.I)
+        text = " ".join(clean_text(p, 2000) for p in paragraphs)
+        return text[:8000]
+    except Exception:
+        return ""
 
 
-def create_shortlist(articles: list[dict], topics: list[str], destination: Path) -> None:
-    """Die stärksten Themen mit Auswahlgrund für die redaktionelle Prüfung notieren."""
-    lines = [
-        "# Themenauswahl",
-        "",
-        "**Status:** Automatisch priorisiert – Originalquellen und technische Aussagen prüfen.",
-        "",
-    ]
-    for index, article in enumerate(articles, 1):
-        signals = editorial_signals(article)
-        focus = ", ".join(signal.capitalize() for signal in signals) if signals else "allgemeiner Technikbezug"
-        lines.extend([
-            f"## {index}. {article['title']}",
-            "",
-            f"- **Quelle:** {article['publisher']}",
-            f"- **Auswahlgrund:** {focus}",
-            f"- **Priorität:** {rank(article, topics)}",
-            f"- **Originalmeldung:** {article['url']}",
-            "",
-        ])
-    destination.write_text("\n".join(lines), encoding="utf-8")
+def pick_candidates(articles: list[dict], state: dict, config: dict) -> list[dict]:
+    seen = set(state["seen"])
+    recent_titles = [{"title": p["title"]} for p in state["posted"][-60:] if p.get("title")]
+    out = []
+    for a in articles:
+        if stable_key(a) in seen or negative_score(a, config) <= HARD_EXCLUDE or rank(a, config) <= 0:
+            continue
+        if any(stories_similar(a, r) for r in recent_titles):
+            continue
+        out.append(a)
+        if len(out) >= config.get("candidates_for_ai", 8):
+            break
+    return out
 
 
-def create_card(title: str, destination: Path) -> None:
-    """Eigene Textgrafik 1080×1350; keinerlei fremdes Fotomaterial."""
-    from PIL import Image, ImageDraw, ImageFont
+# ---------------------------------------------------------------- Täglicher Post
 
-    canvas = Image.new("RGB", (1080, 1350), (11, 22, 39))
-    draw = ImageDraw.Draw(canvas)
-    draw.rounded_rectangle((60, 65, 1020, 1285), radius=42, fill=(20, 40, 65), outline=(44, 91, 129), width=3)
-    draw.rectangle((100, 140, 125, 260), fill=(28, 195, 210))
-    font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-    try:
-        headline_font = ImageFont.truetype(font_path, 68)
-        brand_font = ImageFont.truetype(font_path, 48)
-        small_font = ImageFont.truetype(font_path, 30)
-    except OSError:
-        headline_font = brand_font = small_font = ImageFont.load_default()
-    draw.text((155, 155), "TECH-MASTER", font=brand_font, fill=(234, 247, 255))
-    draw.text((100, 325), "KFZ | TECHNIK-NEWS", font=small_font, fill=(47, 218, 225))
-    words = title.split()
-    lines, line = [], ""
-    for word in words:
-        candidate = (line + " " + word).strip()
-        if draw.textbbox((0, 0), candidate, font=headline_font)[2] > 815 and line:
-            lines.append(line)
-            line = word
-        else:
-            line = candidate
-    if line:
-        lines.append(line)
-    y = 445
-    for line in lines[:7]:
-        draw.text((100, y), line, font=headline_font, fill=(255, 255, 255))
-        y += 94
-    draw.rounded_rectangle((100, 1110, 980, 1210), radius=18, fill=(171, 87, 20))
-    draw.text((129, 1139), "ENTWURF - QUELLENCHECK OFFEN", font=small_font, fill="white")
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(destination)
+def normalize_post(post: dict, article: dict) -> dict:
+    facts = [writer.clamp(f, 130) for f in post.get("facts", []) if str(f).strip()][:3]
+    source_date = ""
+    if article.get("published"):
+        source_date = datetime.fromisoformat(article["published"]).astimezone(LOCAL_TIMEZONE).strftime("%d.%m.%Y")
+    return {
+        "category": writer.clamp(post.get("category", ""), 24),
+        "headline": writer.clamp(post["headline"], 90),
+        "subline": writer.clamp(post.get("subline", ""), 160),
+        "facts": facts,
+        "why_it_matters": writer.clamp(post.get("why_it_matters", ""), 380),
+        "source": ", ".join(x for x in [article["publisher"], source_date] if x),
+        "caption": writer.build_caption(post.get("caption", ""), post.get("hashtags", [])),
+    }
 
 
-def create_video_script(article: dict, draft: dict, destination: Path) -> None:
-    # Wöchentliches Skript, noch KEIN fertiges Video (geplant für Ausbauphase 2).
-    text = f"""# Tech-Master: wöchentliches Erklärvideo (Konzept)
-
-**Status:** ENTWURF – technische und rechtliche Prüfung erforderlich.
-
-**Thema:** {draft['headline']}
-
-**Einstieg (0–10 s):** {draft['video_hook']}
-
-**Teil 1 (10–25 s):** Was wurde laut Quelle angekündigt?
-
-**Teil 2 (25–50 s):** Technisches Prinzip anhand bestätigter Daten erklären.
-
-**Teil 3 (50–70 s):** Bedeutung für Werkstätten und Autofahrer.
-
-**Abschluss (70–90 s):** Fazit, offene Fragen und Quelle nennen.
-
-**Zu prüfen:** Alle technischen Details, Herstellerangaben, Bildrechte und Terminologie.
-
-**Quelle:** {article['url']}
-"""
-    destination.write_text(text, encoding="utf-8")
-
-
-def run(mode: str) -> bool:
+def run_daily(publish_allowed: bool = True) -> dict:
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     state = load_state()
-    if mode == "weekly":
-        if not state.get("latest"):
-            print("Noch kein täglicher Entwurf. Bitte zuerst den Daily-Workflow starten.")
-            return False
-        article = state["latest"]["article"]
-        draft = state["latest"]["draft"]
-        day_dir = OUT / datetime.now(LOCAL_TIMEZONE).strftime("%Y-%m-%d")
-        day_dir.mkdir(parents=True, exist_ok=True)
-        create_video_script(article, draft, day_dir / "wochenvideo-skript.md")
-        print(f"Video-Konzept erstellt: {day_dir}")
-        return True
+    day = today()
+    folder = OUT / day
+    report: dict = {"date": day, "kind": "news", "status": "NO_CONTENT"}
+    articles = read_feeds(config, report)
+    candidates = pick_candidates(articles, state, config)
+    report["candidates"] = [{"title": a["title"], "publisher": a["publisher"], "score": rank(a, config)}
+                            for a in candidates]
+    if not candidates:
+        report["reason"] = "Keine passende neue positive Meldung gefunden – heute kein Post, nichts erfunden."
+        write_json(folder / "news.json", report)
+        print(report["reason"])
+        return report
+    for a in candidates[:5]:
+        a["body"] = fetch_body(a, config.get("user_agent", "TechMasterNews/1.0"))
 
-    articles = read_feeds(config)
-    seen = set(state.get("seen", []))
-    novel = [a for a in articles if stable_key(a) not in seen]
-    if not novel:
-        print("Keine neue, ausreichend aktuelle Meldung gefunden; keine Inhalte erfunden.")
-        return False
-    candidate = novel[0]
-    draft = draft_post(candidate)
-    path = OUT / datetime.now(LOCAL_TIMEZONE).strftime("%Y-%m-%d")
-    path.mkdir(parents=True, exist_ok=True)
-    shortlist = select_shortlist(novel)
-    create_shortlist(shortlist, config["topics"], path / "themenauswahl.md")
-    selection = {
-        "score": rank(candidate, config["topics"]),
-        "signals": editorial_signals(candidate),
-        "alternatives": [
-            {"title": article["title"], "url": article["url"], "publisher": article["publisher"]}
-            for article in shortlist[1:]
-        ],
-    }
-    (path / "news-entwurf.json").write_text(json.dumps({"status": "PENDING_REVIEW", "selection": selection, "article": candidate, "draft": draft}, indent=2, ensure_ascii=False), encoding="utf-8")
-    (path / "caption.txt").write_text(draft["caption"], encoding="utf-8")
-    create_card(draft["headline"], path / "beitrag-entwurf.png")
-    state["seen"] = (list(state.get("seen", [])) + [stable_key(candidate)])[-2000:]
-    state["latest"] = {"article": candidate, "draft": draft}
-    STATE.parent.mkdir(parents=True, exist_ok=True)
-    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Entwurf erstellt: {path}\n{candidate['title']}\n{candidate['url']}")
-    return True
+    if writer.ai_available():
+        try:
+            ai = writer.write_news_post(candidates)
+        except Exception as exc:
+            report.update(status="FAILED", reason=f"KI-Fehler: {exc}")
+            write_json(folder / "news.json", report)
+            print(report["reason"])
+            return report
+        idx = ai.get("chosen_index", -1)
+        if not isinstance(idx, int) or not 0 <= idx < len(candidates) or len(ai.get("facts", [])) < 3:
+            report["reason"] = f"KI fand keine geeignete Meldung: {ai.get('reason', '')}"
+            write_json(folder / "news.json", report)
+            print(report["reason"])
+            return report
+        article = candidates[idx]
+        status = "READY"
+    else:
+        article = candidates[0]
+        ai = {"category": "Technik", "headline": article["title"], "subline": article.get("summary", "")[:140],
+              "facts": [article["title"], "Details siehe Originalquelle.", "Automatischer Entwurf ohne KI."],
+              "why_it_matters": "Entwurf ohne KI-Text – nicht veröffentlichen.",
+              "caption": f"{article['title']}\n\nQuelle: {article['publisher']}", "hashtags": []}
+        status = "DRAFT" if CHANNEL.get("require_ai_for_publish", True) else "READY"
+        report["reason"] = "ANTHROPIC_API_KEY fehlt – nur Entwurf, keine Veröffentlichung."
+
+    post = normalize_post(ai, article)
+    slides = design.news_carousel(post, folder)
+    media_dir = SITE / "media" / day
+    media_dir.mkdir(parents=True, exist_ok=True)
+    for s in slides:
+        shutil.copy2(s, media_dir / s.name)
+    (folder / "caption.txt").write_text(post["caption"], encoding="utf-8")
+    state["seen"].append(stable_key(article))
+    save_state(state)
+    report.update(status=status if publish_allowed else "DRAFT", article=article | {"body": ""}, post=post,
+                  ai_reason=ai.get("reason", ""), media=[f"media/{day}/{s.name}" for s in slides])
+    write_json(folder / "news.json", report)
+    print(f"News-Post vorbereitet ({report['status']}): {post['headline']}")
+    return report
+
+
+# ---------------------------------------------------------------- Wöchentliches Reel
+
+def next_component(state: dict) -> dict | None:
+    queue = json.loads(COMPONENTS.read_text(encoding="utf-8"))["queue"]
+    done = set(state["reels_done"])
+    for item in queue:
+        if item["component"] not in done:
+            return item
+    if not queue:
+        return None
+    # Alle Bauteile durch: von vorne, Skripte neu von der KI schreiben lassen.
+    state["reels_done"] = []
+    return {"component": queue[0]["component"]}
+
+
+def run_weekly(publish_allowed: bool = True) -> dict:
+    state = load_state()
+    day = today()
+    folder = OUT / day
+    report: dict = {"date": day, "kind": "reel", "status": "FAILED"}
+    item = next_component(state)
+    if not item:
+        report["reason"] = "Keine Bauteile in config/components.json"
+        write_json(folder / "reel.json", report)
+        return report
+    script = item.get("script")
+    if not script:
+        if not writer.ai_available():
+            report["reason"] = f"Für '{item['component']}' gibt es kein fertiges Skript und keinen ANTHROPIC_API_KEY."
+            write_json(folder / "reel.json", report)
+            print(report["reason"])
+            return report
+        script = writer.write_component_script(item["component"], item.get("notes", ""))
+    from . import video
+
+    workdir = ROOT / "build" / f"reel-{day}"
+    media_dir = SITE / "media" / day
+    try:
+        reel = video.build_reel(script, workdir, media_dir / "reel.mp4")
+        cover = design.reel_cover(script, media_dir / "reel-cover.jpg")
+    except Exception as exc:
+        report["reason"] = f"Video-Erstellung fehlgeschlagen: {exc}"
+        write_json(folder / "reel.json", report)
+        print(report["reason"])
+        return report
+    shutil.copy2(cover, folder / "reel-cover.jpg")
+    shutil.copy2(reel, folder / "reel.mp4")  # per .gitignore nicht im Repo, aber im Actions-Artefakt
+    caption = writer.build_caption(script["caption"], script.get("hashtags", []))
+    (folder / "reel-caption.txt").write_text(caption, encoding="utf-8")
+    state["reels_done"].append(item["component"])
+    save_state(state)
+    report.update(status="READY" if publish_allowed else "DRAFT", component=item["component"], script=script,
+                  caption=caption, duration_s=round(video.duration(reel), 1),
+                  media={"video": f"media/{day}/reel.mp4", "cover": f"media/{day}/reel-cover.jpg"})
+    write_json(folder / "reel.json", report)
+    print(f"Reel erstellt: {item['component']} ({report['duration_s']} s)")
+    return report
+
+
+# ---------------------------------------------------------------- Veröffentlichen
+
+def wait_public(urls: list[str], timeout: int = 300) -> None:
+    import requests
+
+    deadline = time.time() + timeout
+    pending = list(urls)
+    while pending:
+        pending = [u for u in pending if requests.head(u, timeout=20, allow_redirects=True).status_code != 200]
+        if not pending:
+            return
+        if time.time() > deadline:
+            raise RuntimeError(f"Medien nicht öffentlich erreichbar: {pending}")
+        time.sleep(10)
+
+
+def run_publish(kind: str, base_url: str | None = None) -> int:
+    from .instagram import Instagram
+
+    day = today()
+    path = OUT / day / ("news.json" if kind == "news" else "reel.json")
+    if not path.exists():
+        print(f"Nichts zu veröffentlichen ({path.name} fehlt).")
+        return 0
+    report = json.loads(path.read_text(encoding="utf-8"))
+    if report.get("status") != "READY":
+        print(f"Status {report.get('status')} – keine Veröffentlichung. {report.get('reason', '')}")
+        return 0
+    if not CHANNEL.get("publish", False):
+        print("Veröffentlichung in config/channel.json deaktiviert (publish=false).")
+        return 0
+    if not os.getenv("INSTAGRAM_ACCESS_TOKEN"):
+        print("INSTAGRAM_ACCESS_TOKEN fehlt – Inhalt bleibt als Entwurf liegen.")
+        return 0
+    base = (base_url or os.getenv("MEDIA_BASE_URL", "")).rstrip("/")
+    if not base.startswith("https://"):
+        print("MEDIA_BASE_URL fehlt – ohne öffentliche Medien-URL kann Instagram nichts abrufen.")
+        return 1
+    state = load_state()
+    try:
+        ig = Instagram()
+        if kind == "news":
+            urls = [f"{base}/{m}" for m in report["media"]]
+            wait_public(urls)
+            media_id = ig.post_carousel(urls, report["post"]["caption"])
+            title = report["post"]["headline"]
+        else:
+            video_url, cover_url = f"{base}/{report['media']['video']}", f"{base}/{report['media']['cover']}"
+            wait_public([video_url, cover_url])
+            media_id = ig.post_reel(video_url, report["caption"], cover_url)
+            title = report["component"]
+    except Exception as exc:
+        report.update(status="PUBLISH_FAILED", error=str(exc))
+        write_json(path, report)
+        print(f"FEHLER beim Veröffentlichen: {exc}")
+        return 1
+    permalink = ig.permalink(media_id)
+    report.update(status="PUBLISHED", media_id=media_id, permalink=permalink,
+                  published_at=datetime.now(LOCAL_TIMEZONE).isoformat())
+    write_json(path, report)
+    state["posted"].append({"date": day, "kind": kind, "title": title, "media_id": media_id, "permalink": permalink})
+    save_state(state)
+    print(f"Veröffentlicht: {title} → {permalink or media_id}")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser()
+    p.add_argument("--mode", choices=["daily", "weekly", "publish"], default="daily")
+    p.add_argument("--kind", choices=["news", "reel"], default="news", help="nur für --mode publish")
+    p.add_argument("--draft", action="store_true", help="nur erzeugen, nie veröffentlichen")
+    p.add_argument("--base-url", default=None)
+    args = p.parse_args(argv)
+    if args.mode == "daily":
+        run_daily(publish_allowed=not args.draft)
+        return 0
+    if args.mode == "weekly":
+        return 0 if run_weekly(publish_allowed=not args.draft)["status"] in {"READY", "DRAFT"} else 1
+    return run_publish(args.kind, args.base_url)
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser()
-    p.add_argument("--mode", choices=["daily", "weekly"], default="daily")
-    args = p.parse_args()
-    run(args.mode)
+    sys.exit(main())

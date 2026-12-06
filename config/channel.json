@@ -1,0 +1,49 @@
+{
+  "brand": "TECH-MASTER",
+  "handle": "@woo.tech.master",
+  "tagline": "Kfz-Technik. Einfach erklärt.",
+  "timezone": "Europe/Vienna",
+  "publish": true,
+  "require_ai_for_publish": true,
+  "graph_api_version": "v25.0",
+  "claude_model": "claude-opus-5-5",
+  "claude_effort": "medium",
+  "edge_tts_voice": "de-AT-JonasNeural",
+  "base_hashtags": [
+    "#kfztechnik",
+    "#autotechnik",
+    "#techmaster"
+  ],
+  "colors": {
+    "bg": [
+      10,
+      17,
+      30
+    ],
+    "panel": [
+      18,
+      31,
+      52
+    ],
+    "accent": [
+      0,
+      214,
+      201
+    ],
+    "accent2": [
+      255,
+      176,
+      32
+    ],
+    "text": [
+      244,
+      248,
+      252
+    ],
+    "muted": [
+      150,
+      170,
+      195
+    ]
+  }
+}
